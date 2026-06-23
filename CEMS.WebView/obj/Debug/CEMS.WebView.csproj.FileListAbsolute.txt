@@ -1,0 +1,206 @@
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.MSDAOSP.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.MSDASC.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.MSORUNLib.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.otkloadr.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.ResolveComReference.cache
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.WebView.dll.config
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.WebView.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.WebView.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.IPresenter.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.Resolver.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\DataAccess.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\IDataAccess.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\Utility.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\IBusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\BusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.DataAccessResolver.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.IPresenter.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.Resolver.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\DataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\IDataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\IBusinessComponent.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\BusinessComponent.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\bin\CEMS.DataAccessResolver.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.WebView.dll.config
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.WebView.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.WebView.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.DTO.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.IPresenter.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.Resolver.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\DataAccess.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\IDataAccess.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\Utility.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\IBusinessComponent.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\BusinessComponent.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.DataAccessResolver.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.DTO.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.IPresenter.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.Resolver.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\DataAccess.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\IDataAccess.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\Utility.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.Presenter.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\IBusinessComponent.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\BusinessComponent.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\CEMS.DataAccessResolver.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.csprojResolveAssemblyReference.cache
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.MSDAOSP.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.MSDASC.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.MSORUNLib.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\Interop.otkloadr.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.ResolveComReference.cache
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\obj\Debug\CEMS.WebView.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\PdfViewer.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.WebView\bin\PdfViewer.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.WebView.dll.config
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.WebView.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.WebView.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DTO.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.IPresenter.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.Resolver.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\DataAccess.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IDataAccess.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\Utility.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IBusinessComponent.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\BusinessComponent.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DataAccessResolver.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DTO.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.IPresenter.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.Resolver.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\DataAccess.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IDataAccess.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\Utility.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IBusinessComponent.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\BusinessComponent.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DataAccessResolver.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csprojResolveAssemblyReference.cache
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSDAOSP.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSDASC.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSORUNLib.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.otkloadr.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.ResolveComReference.cache
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.WebView.dll.config
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.WebView.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.WebView.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DTO.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.IPresenter.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.Resolver.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\DataAccess.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IDataAccess.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\Utility.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IBusinessComponent.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\BusinessComponent.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DataAccessResolver.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DTO.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.IPresenter.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.Resolver.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\DataAccess.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IDataAccess.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\Utility.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\IBusinessComponent.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\BusinessComponent.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\bin\CEMS.DataAccessResolver.pdb
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csprojResolveAssemblyReference.cache
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSDAOSP.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSDASC.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSORUNLib.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\Interop.otkloadr.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.ResolveComReference.cache
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.CoreCompileInputs.cache
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.dll
+D:\harya\MyBiskitWebAPI\MFPLPortal_Prod\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.WebView.dll.config
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.WebView.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.WebView.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.DTO.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.IPresenter.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.Resolver.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\DataAccess.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\IDataAccess.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\Utility.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\IBusinessComponent.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\BusinessComponent.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.DataAccessResolver.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.DTO.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.IPresenter.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.Resolver.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\DataAccess.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\IDataAccess.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\Utility.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.Presenter.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\IBusinessComponent.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\BusinessComponent.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\bin\CEMS.DataAccessResolver.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csprojAssemblyReference.cache
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSDAOSP.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\Interop.MSDASC.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\Interop.otkloadr.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.ResolveComReference.cache
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.CoreCompileInputs.cache
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.CopyComplete
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.WebView\obj\Debug\CEMS.WebView.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.WebView.dll.config
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.WebView.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.WebView.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.DTO.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.IPresenter.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.Presenter.Resolver.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\DataAccess.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\IDataAccess.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\Utility.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.Presenter.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\IBusinessComponent.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\BusinessComponent.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.DataAccessResolver.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.DTO.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.IPresenter.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.Presenter.Resolver.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\DataAccess.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\IDataAccess.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\Utility.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.Presenter.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\IBusinessComponent.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.BusinessComponent.Resolver.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\BusinessComponent.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\bin\CEMS.DataAccessResolver.pdb
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\CEMS.WebView.csprojAssemblyReference.cache
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\Interop.MSDAOSP.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\Interop.MSDASC.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\Interop.otkloadr.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.ResolveComReference.cache
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.CoreCompileInputs.cache
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\CEMS.WebView.csproj.CopyComplete
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\CEMS.WebView.dll
+E:\ServerProject\Morde_Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\CEMS.WebView.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\CEMS.WebView.csprojAssemblyReference.cache
+F:\Projects\Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\Interop.MSDAOSP.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.WebView\obj\Debug\Interop.MSDASC.dll

@@ -1,0 +1,13 @@
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\CEMS.DataAccessResolver.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\CEMS.DataAccessResolver.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\DataAccess.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\IDataAccess.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\Utility.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\DataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\IDataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\bin\Release\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\obj\Release\CEMS.DataAccessResolver.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\obj\Release\CEMS.DataAccessResolver.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DataAccessResolver\obj\Release\CEMS.DataAccessResolver.pdb

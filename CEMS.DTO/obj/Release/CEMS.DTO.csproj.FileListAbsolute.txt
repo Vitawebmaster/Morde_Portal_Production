@@ -1,0 +1,7 @@
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Release\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Release\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Release\Utility.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Release\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\obj\Release\CEMS.DTO.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\obj\Release\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\obj\Release\CEMS.DTO.pdb

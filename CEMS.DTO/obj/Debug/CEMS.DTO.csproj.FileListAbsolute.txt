@@ -1,0 +1,78 @@
+D:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+D:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+D:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\Utility.dll
+D:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\Utility.pdb
+D:\CEMS_NewAcrhitech\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+D:\CEMS_NewAcrhitech\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+D:\CEMS_NewAcrhitech\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+E:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+E:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+E:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\Utility.dll
+E:\CEMS_NewAcrhitech\CEMS.DTO\bin\Debug\Utility.pdb
+E:\CEMS_NewAcrhitech\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+E:\CEMS_NewAcrhitech\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+E:\CEMS_NewAcrhitech\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+D:\CEMS_2\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+D:\CEMS_2\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+D:\CEMS_2\CEMS.DTO\bin\Debug\Utility.dll
+D:\CEMS_2\CEMS.DTO\bin\Debug\Utility.pdb
+D:\CEMS_2\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+D:\CEMS_2\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+H:\work\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+H:\work\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+H:\work\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.dll
+H:\work\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.pdb
+H:\work\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+H:\work\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+H:\work\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+D:\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+D:\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+D:\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.dll
+D:\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.pdb
+D:\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+D:\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+D:\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\bin\Debug\Utility.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.DTO\bin\Debug\EPPlus.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\bin\Debug\Utility.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\bin\Debug\EPPlus.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\bin\Debug\Utility.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.csprojResolveAssemblyReference.cache
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\bin\Debug\Utility.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\bin\Debug\EPPlus.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\bin\Debug\Utility.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.csprojAssemblyReference.cache
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.csproj.CoreCompileInputs.cache
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.csproj.CopyComplete
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.DTO\obj\Debug\CEMS.DTO.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\bin\Debug\CEMS.DTO.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\bin\Debug\CEMS.DTO.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\bin\Debug\Utility.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\bin\Debug\EPPlus.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\bin\Debug\Utility.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\obj\Debug\CEMS.DTO.csprojAssemblyReference.cache
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\obj\Debug\CEMS.DTO.csproj.CoreCompileInputs.cache
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\obj\Debug\CEMS.DTO.csproj.CopyComplete
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\obj\Debug\CEMS.DTO.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.DTO\obj\Debug\CEMS.DTO.pdb

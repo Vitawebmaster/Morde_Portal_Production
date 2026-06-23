@@ -1,0 +1,191 @@
+﻿        <!--body wrapper start-->
+      <div class="wrapper" ng-controller="CemsAppModule.SurveyControllers.SurveyPublishController as vm">
+    <!-- Customer Feedback  form start -->
+    <div class="row">
+        <div class="col-md-12">
+            <section class="panel">
+                <header class="panel-heading" style="font-size:20px">
+                    Survey Name:-{{SurveyData.SurveyName}}
+                    <span class="tools pull-right">
+                        <!-- <button class="btn btn-primary" type="button" onClick="window.location.href='Assign.html'" >Assign To</button> -->
+                        <!--<button class="btn btn-primary" type="button" onClick="window.location.href='CustomerFeedback.html'" >Create</button>-->
+                        <br />
+                    </span>
+                </header>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <label><strong>Start Date:-</strong></label>
+                                <label> {{SurveyData.StartDate | date:'dd-MMM-yyyy'}}</label>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <label><strong>End Date:-</strong></label>
+                                <label>{{SurveyData.EndDate | date:'dd-MMM-yyyy'}}</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label><strong>Details</strong></label>
+                                <label style="width:500px;" id="txtDetails">{{SurveyData.Details}}</label>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <div ng-if="vm.checkNull(SurveyData.SurveyQuestion)">
+                <section class="panel">
+                    <header class="panel-heading" style="font-size:20px">
+                        Survey Questions List
+                        <span class="tools pull-right">
+                            <br />
+                            <br />
+                        </span>
+                    </header>
+                    <div class="panel-body">
+
+                        <div id="dynamic-table_wrapper" class="dataTables_wrapper form-inline" role="grid">
+                            <div class="row-fluid">
+                                <div class="span6">
+                                    <div id="dynamic-table_length" class="dataTables_length">
+                                        <label>
+                                            <select class="form-control" size="1" aria-controls="dynamic-table" ng-model="numberOfItemsToShow" name="numberofitems" ng-change="vm.setItemsPerPage(numberOfItemsToShow)" ng-options="items as items for items in itemsPerPageList"></select>&nbsp; records per page
+                                        </label>
+                                    </div>
+                                </div><div class="span6"><div class="dataTables_filter" id="dynamic-table_filter"><label>Search:<input type="text" placeholder="Enter Search Text" ng-model="search" class="form-control" aria-controls="dynamic-table"></label></div></div>
+                            </div>
+
+                            <table class="table table-bordered table-striped" id="dynamic-table">
+                                <thead>
+                                    <tr>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('ID')" style="color:#808080; text-decoration:none">
+                                                Question Id<span ng-show="predicate == 'ID' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'ID' && reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('Question')" style="color:#808080; text-decoration:none">
+                                                Question<span ng-show="predicate == 'Question' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'Question' && reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('IsMandotry')" style="color: #808080; text-decoration: none">
+                                                IsMandotry<span ng-show="predicate == 'IsMandotry' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'IsMandotry' && reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('ControlTypeName')" style="color:#808080; text-decoration:none">
+                                                ControlTypeName<span ng-show="predicate == 'ControlTypeName' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'ControlTypeName' &&  reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('CreatedAt')" style="color:#808080; text-decoration:none">
+                                                CreatedAt<span ng-show="predicate == 'CreatedAt' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'CreatedAt' &&  reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr dir-paginate="surveyQuestion in SurveyData.SurveyQuestion | filter: search | orderBy:predicate: reverse|itemsPerPage:$parent.itemsPerPage">
+                                        <td>{{surveyQuestion.ID}}</td>
+                                        <td>{{surveyQuestion.Question}}</td>
+                                        <td>{{surveyQuestion.IsMandotry}}</td>
+                                        <td>{{surveyQuestion.ControlTypeName}}</td>
+                                        <td>{{surveyQuestion.CreatedAt| date:'dd-MMM-yyyy'}}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <!-- pager -->
+                            <div class="col-md-12 text-center">
+                                <dir-pagination-controls class="pagination-sm pull-right" max-size="$parent.maxPageNumbers"
+                                                         direction-links="true"
+                                                         boundary-links="true">
+                                </dir-pagination-controls>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+            <section class="panel">
+                <header class="panel-heading" style="font-size:20px">
+                    Assign Survey
+                </header>
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label><strong>Assign To</strong></label>
+                                <div class="form-group">
+                                    <select class="form-control m-bot15" ng-model="selectedSurveyAssignmentId" ng-options="options.Id as options.AssignTo for options in SurveyAssignmentList" required>
+                                        <option value="">Select Assignment</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label><strong> State</strong></label>
+                                <div class="form-group">
+                                    <select class="form-control m-bot15" ng-model="selectedSurveyStateId" ng-options="options.Region_Code as options.State for options in StateList" required>
+                                        <option value="">Select State</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label><strong> City</strong></label>
+                                <div class="form-group">
+                                    <select class="form-control m-bot15" ng-model="selectedSurveyCityId" ng-options="options.CityCode as options.City for options in CityList" required>
+                                        <option value="">Select City</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addStateAndAssignTo()" />
+                    <div ng-if="vm.checkNull(PublishSurveyDisplayModelList)">
+                        <table class="table table-bordered table-striped" id="dynamic-table">
+                            <tr>
+                                <th>
+                                    AssignTo
+                                </th>
+                                <th>
+                                    State
+                                </th>
+                                <th>
+                                    Remove
+                                </th>
+                            </tr>
+                            <tr ng-repeat="txtcontrols in PublishSurveyDisplayModelList">
+                                <td>{{txtcontrols.AssignTo}}</td>
+                                <td>{{txtcontrols.State}}</td>
+                                <td>
+                                    <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeStateAndAssignTo(txtcontrols.Id)" />
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="row">
+                        <span class="pull-right">
+                            <button class="btn btn-primary" type="button" ng-click="vm.save()" style="margin-right:20px">Submit</button>
+                        </span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <!-- Leave applied list end -->
+</div>
+        <!--body wrapper end-->

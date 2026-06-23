@@ -1,0 +1,70 @@
+﻿/*CSS For Fix Length */
+.main-container { width:1150px !important; }
+
+@media (min-width: 100%) {
+.main-container { width:100% !important; }
+.panel { width:100% !important;}
+.col-md-1 {
+    width: 100px !important; display:inline-block;
+}
+.col-md-2 {
+    width: 135px !important; display:inline-block;
+}
+.col-md-3 {
+    width: 220px !important; display:inline-block;
+}
+.col-md-4 {
+    width: 300px !important; display:inline-block;
+}
+.col-md-6 {
+    width: 350px !important; display:inline-block;
+}
+.col-md-7 {
+    width: 400px !important; display:inline-block;
+}
+}
+
+@media (max-width: 991px) {
+.main-container { width:940px !important; }
+.panel { width:940px !important;}
+.col-md-1 {
+    width: 100px !important; display:inline-block;
+}
+.col-md-2 {
+    width: 150px !important; display:inline-block;
+}
+.col-md-3 {
+    width: 220px !important; display:inline-block;
+}
+.col-md-4 {
+    width: 300px !important; display:inline-block;
+}
+.col-md-6 {
+    width: 350px !important; display:inline-block;
+}
+.col-md-7 {
+    width: 400px !important; display:inline-block;
+}
+}
+
+@media (max-width: 600px) {
+.main-container { width:100% !important; }
+.col-md-1 {
+    width: 100px !important; display:inline-block;
+}
+.col-md-2 {
+    width: 150px !important; display:inline-block;
+}
+.col-md-3 {
+    width: 220px !important; display:inline-block;
+}
+.col-md-4 {
+    width: 300px !important; display:inline-block;
+}
+.col-md-6 {
+    width: 350px !important; display:inline-block;
+}
+.col-md-7 {
+    width: 400px !important; display:inline-block;
+}
+}

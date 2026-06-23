@@ -1,0 +1,70 @@
+﻿        <!--body wrapper start-->
+     <div class="wrapper" ng-controller="CemsAppModule.SurveyControllers.SurveyHeaderSaveController as vm">
+    <!-- Customer Feedback  form start -->
+    <div class="row">
+        <div class="col-md-12">
+            <section class="panel">
+                <header class="panel-heading" style="font-size:20px">
+                    Header Data
+                    <span class="tools pull-right">
+                        <!-- <button class="btn btn-primary" type="button" onClick="window.location.href='Assign.html'" >Assign To</button> -->
+                        <!--<button class="btn btn-primary" type="button" onClick="window.location.href='CustomerFeedback.html'" >Create</button>-->
+                        <br />
+                    </span>
+                </header>
+                <form name="SurveyForm" class="form" novalidate>
+                    <div class="panel-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <h4><label class="required"><strong>Survey Name</strong></label></h4>
+                                    <input type="text" class="form-control" name="SurveyName" placeholder="Enter Survey Name" ng-model="surveyHeader.SurveyName" ng-required="!surveyHeader.SurveyName">
+                                    <span class="error" ng-if="SurveyForm.SurveyName.$touched && SurveyForm.SurveyName.$invalid">The Survey Name is required.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                    <br><br>
+                                    <label><strong>Start Date</strong></label>&nbsp;
+                                    <input type="date" class="form-control" name="StartDate" placeholder="Enter Created Date" ng-model="surveyHeader.StartDate">
+
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="form-group">
+                                    <br><br>
+                                    <label><strong>End Date</strong></label>&nbsp;
+                                    <input type="date" class="form-control" name="EndDate" placeholder="Enter End Date" ng-model="surveyHeader.EndDate">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label><strong>Details</strong></label>
+                                    <textarea id="txtDetails" class="form-control" ng-model="surveyHeader.Details"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <span class="pull-right">
+                                <input class="btn btn-primary" type="button" value="Save" ng-click="vm.save()" style="margin-right: 18px;" />
+                            </span>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </div>
+    <!-- Leave applied list end -->
+</div>
+<script>
+    $(document).ready(function () {
+        $("#StartDate").datepick({ dateFormat: 'dd M yyyy' });//txtBillDate
+        //  $("#ctl00_ContentPlaceHolder1_txtDeliveryDate").datepick({ dateFormat: 'dd M yyyy' });
+        $("#EndDate").datepick({ dateFormat: 'dd M yyyy' });
+    });
+</script>
+        <!--body wrapper end-->

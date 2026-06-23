@@ -1,0 +1,3924 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8CDB4D15-3C65-4DF5-A703-6FBAA42E6BBD}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CEMS.WebView</RootNamespace>
+    <AssemblyName>CEMS.WebView</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TypeScriptToolsVersion>2.0</TypeScriptToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit">
+      <HintPath>..\..\..\dll\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML">
+      <HintPath>C:\Users\PC5\Desktop\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml">
+      <HintPath>..\..\..\dll\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus">
+      <HintPath>E:\SoftWare\dll\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=0.86.0.518, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\SharpZipLib.0.86.0\lib\20\ICSharpCode.SharpZipLib.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>E:\dll\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="PdfViewer">
+      <HintPath>..\..\..\..\RefrenceCOdes\Pdf-Test-Site\Bin\PdfViewer.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.DataVisualization.Design" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AccessModuleMaster.aspx" />
+    <Content Include="AccountStatement.aspx" />
+    <Content Include="AccountStatementUpload.aspx" />
+    <Content Include="AccountStatementUploadReport.aspx" />
+    <Content Include="AdavaceRequestPaymentStatus.aspx" />
+    <Content Include="AdminAddHoliday.aspx" />
+    <Content Include="AdminLeave.aspx" />
+    <Content Include="AdvanceApprovalNew.aspx" />
+    <Content Include="AdvanceRequest.aspx" />
+    <Content Include="AllClaims.aspx" />
+    <Content Include="AllReport.aspx" />
+    <Content Include="AllReportsForDealers.aspx" />
+    <Content Include="App\CemsApp.js" />
+    <Content Include="App\CemsApp.js.map" />
+    <Content Include="App\CemsApp.Route.js" />
+    <Content Include="App\CemsApp.Route.js.map" />
+    <Content Include="App\Constants.js" />
+    <Content Include="App\Constants.js.map" />
+    <Content Include="App\Contracts\CommonContracts.js" />
+    <Content Include="App\Contracts\CommonContracts.js.map" />
+    <Content Include="App\Contracts\HttpFactoryContracts.js" />
+    <Content Include="App\Contracts\HttpFactoryContracts.js.map" />
+    <Content Include="App\Contracts\Survey\SurveyContracts.js" />
+    <Content Include="App\Contracts\Survey\SurveyContracts.js.map" />
+    <Content Include="App\Controllers\Survey\SurveyControllers.js" />
+    <Content Include="App\Controllers\Survey\SurveyControllers.js.map" />
+    <Content Include="App\Model\Survey\SurveyModels.js" />
+    <Content Include="App\Model\Survey\SurveyModels.js.map" />
+    <Content Include="App\Services\AsyncHttpFactory.js" />
+    <Content Include="App\Services\AsyncHttpFactory.js.map" />
+    <Content Include="App\Services\CommonServices.js" />
+    <Content Include="App\Services\CommonServices.js.map" />
+    <Content Include="App\Services\Survey\SurveyService.js" />
+    <Content Include="App\Services\Survey\SurveyService.js.map" />
+    <Content Include="App\Views\HtmlPages\SurveyCancelPage.html" />
+    <Content Include="App\Views\HtmlPages\SurveyEdit.html" />
+    <Content Include="App\Views\HtmlPages\SurveyMgmtList.html" />
+    <Content Include="App\Views\HtmlPages\SurveyNew.html" />
+    <Content Include="App\Views\HtmlPages\SurveyPublish.html" />
+    <Content Include="App\Views\HtmlPages\SurveySuccessfull.html" />
+    <Content Include="App\Views\HtmlPages\SurveyTake.html" />
+    <Content Include="App\Views\HtmlPages\SurveyView.html" />
+    <Content Include="App\Views\HtmlPages\View.html" />
+    <Content Include="App\Views\PartialViews\ModalPopUp.html" />
+    <Content Include="App_TakeSurvey\AppConstants.js" />
+    <Content Include="App_TakeSurvey\CemsApp.js" />
+    <Content Include="App_TakeSurvey\CemsApp.Route.js" />
+    <Content Include="App_TakeSurvey\Constants.js" />
+    <Content Include="App_TakeSurvey\Contracts\CommonContracts.js" />
+    <Content Include="App_TakeSurvey\Contracts\HttpFactoryContracts.js" />
+    <Content Include="App_TakeSurvey\Contracts\Survey\SurveyContracts.js" />
+    <Content Include="App_TakeSurvey\Controllers\Survey\SurveyControllers.js" />
+    <Content Include="App_TakeSurvey\Model\Survey\SurveyModels.js" />
+    <Content Include="App_TakeSurvey\Services\AsyncHttpFactory.js" />
+    <Content Include="App_TakeSurvey\Services\CommonServices.js" />
+    <Content Include="App_TakeSurvey\Services\Survey\SurveyService.js" />
+    <Content Include="App_TakeSurvey\Views\HtmlPages\SurveyCancelPage.html" />
+    <Content Include="App_TakeSurvey\Views\HtmlPages\SurveySuccessfull.html" />
+    <Content Include="App_TakeSurvey\Views\HtmlPages\SurveyTake.html" />
+    <Content Include="App_TakeSurvey\Views\PartialViews\ModalPopUp.html" />
+    <Content Include="App_Themes\default\default.css" />
+    <Content Include="App_Themes\default\mpImgs\att.png" />
+    <Content Include="App_Themes\default\mpImgs\err.png" />
+    <Content Include="App_Themes\default\mpImgs\inf.png" />
+    <Content Include="App_Themes\default\mpImgs\suc.png" />
+    <Content Include="ARPaymentReport.aspx" />
+    <Content Include="ARPayments.aspx" />
+    <Content Include="ARPaymentsHelp.aspx" />
+    <Content Include="ASMFeedBack.aspx" />
+    <Content Include="ASMFeedBackList1.aspx" />
+    <Content Include="ASMTargetList.aspx" />
+    <Content Include="AssignLeave.aspx" />
+    <Content Include="BasicPriceList.aspx" />
+    <Content Include="BasicPriceMaster.aspx" />
+    <Content Include="BasicSalesPrice.aspx" />
+    <Content Include="BasicSalesPriceForCustomers.aspx" />
+    <Content Include="BasicSalesPriceForCustomersHelp.aspx" />
+    <Content Include="BasicSalesPriceForCustomersList.aspx" />
+    <Content Include="BasicSalesPriceList.aspx" />
+    <Content Include="BillDoc.aspx" />
+    <Content Include="BillingList.aspx" />
+    <Content Include="bin\AjaxControlToolkit.dll" />
+    <Content Include="bin\BusinessComponent.dll" />
+    <Content Include="bin\BusinessComponent.pdb" />
+    <Content Include="bin\CEMS.BusinessComponent.Resolver.dll" />
+    <Content Include="bin\CEMS.BusinessComponent.Resolver.pdb" />
+    <Content Include="bin\CEMS.DataAccessResolver.dll" />
+    <Content Include="bin\CEMS.DataAccessResolver.pdb" />
+    <Content Include="bin\CEMS.DTO.dll" />
+    <Content Include="bin\CEMS.DTO.pdb" />
+    <Content Include="bin\CEMS.IPresenter.dll" />
+    <Content Include="bin\CEMS.IPresenter.pdb" />
+    <Content Include="bin\CEMS.Presenter.dll" />
+    <Content Include="bin\CEMS.Presenter.pdb" />
+    <Content Include="bin\CEMS.Presenter.Resolver.dll" />
+    <Content Include="bin\CEMS.Presenter.Resolver.pdb" />
+    <Content Include="bin\CEMS.WebView.dll" />
+    <Content Include="bin\CEMS.WebView.pdb" />
+    <Content Include="bin\ClosedXML.dll" />
+    <Content Include="bin\DataAccess.dll" />
+    <Content Include="bin\DataAccess.pdb" />
+    <Content Include="bin\DocumentFormat.OpenXml.dll" />
+    <Content Include="bin\EPPlus.dll" />
+    <Content Include="bin\IBusinessComponent.dll" />
+    <Content Include="bin\IBusinessComponent.pdb" />
+    <Content Include="bin\ICSharpCode.SharpZipLib.dll" />
+    <Content Include="bin\IDataAccess.dll" />
+    <Content Include="bin\IDataAccess.pdb" />
+    <Content Include="bin\itextsharp.dll" />
+    <Content Include="bin\NPOI.dll" />
+    <Content Include="bin\NPOI.OOXML.dll" />
+    <Content Include="bin\NPOI.OpenXml4Net.dll" />
+    <Content Include="bin\NPOI.OpenXmlFormats.dll" />
+    <Content Include="bin\Utility.dll" />
+    <Content Include="bin\Utility.pdb" />
+    <Content Include="CaseManagement.aspx" />
+    <Content Include="CaseManagementAdmin.aspx" />
+    <Content Include="CaseManagementList.aspx" />
+    <Content Include="CFormTracking.aspx" />
+    <Content Include="ChatTest.aspx" />
+    <Content Include="Chat\Controls\Chat.ascx" />
+    <Content Include="Chat\Services\ChatService.asmx" />
+    <Content Include="ChefDemoApproval.aspx" />
+    <Content Include="ChefDemoList.aspx" />
+    <Content Include="ChefDemoRequest.aspx" />
+    <Content Include="ChefDemoView.aspx" />
+    <Content Include="ChefDemoViewList.aspx" />
+    <Content Include="ChequeReceiptAPPayment.aspx" />
+    <Content Include="ChequeReceiptARPayment.aspx" />
+    <Content Include="CityMaster.aspx" />
+    <Content Include="CityType.aspx" />
+    <Content Include="CityTypeMapping.aspx" />
+    <Content Include="Claims.aspx" />
+    <Content Include="ClaimSettlement.aspx" />
+    <Content Include="CMR.aspx" />
+    <Content Include="CMRList.aspx" />
+    <Content Include="CompOff.aspx" />
+    <Content Include="ConcernManagement.aspx" />
+    <Content Include="ConcernManagementAdmin.aspx" />
+    <Content Include="ConcernManagementList.aspx" />
+    <Content Include="ContactPerson.aspx" />
+    <Content Include="Content\font-awesome.css" />
+    <Content Include="Content\font-awesome.min.css" />
+    <Content Include="CPCCustomerGroup.aspx" />
+    <Content Include="CreateASMTarget.aspx" />
+    <Content Include="CreateCaptcha.aspx" />
+    <Content Include="CreateClaimsMaster.aspx" />
+    <Content Include="createCreditNote.aspx" />
+    <Content Include="CreateDebitNote.aspx" />
+    <Content Include="CreateDelivery.aspx" />
+    <Content Include="CreateDistributorFeedBack.aspx" />
+    <Content Include="CreateDistributorForecast.aspx" />
+    <Content Include="CreateDistributorTarget.aspx" />
+    <Content Include="CreateExpenceRpt.aspx" />
+    <Content Include="CreateExpenseReport.aspx" />
+    <Content Include="CreateMyHoliday.aspx" />
+    <Content Include="CreateNationalTarget.aspx" />
+    <Content Include="CreatePhysicalInventory.aspx" />
+    <Content Include="CreateRSFTemplate.aspx" />
+    <Content Include="CreateSalesOrder.aspx" />
+    <Content Include="CreateSalesOrderHelp.aspx" />
+    <Content Include="CreateSalesTeamForecast.aspx" />
+    <Content Include="CreditNote.aspx" />
+    <Content Include="CreditNoteViewPdf.aspx" />
+    <Content Include="CSS\bootstrap-fileupload.min.css" />
+    <Content Include="CSS\bootstrap-material-datetimepicker.css" />
+    <Content Include="CSS\bootstrap-reset.css" />
+    <Content Include="CSS\bootstrap.css" />
+    <Content Include="CSS\bootstrap.min.css" />
+    <Content Include="CSS\Chat.css" />
+    <Content Include="CSS\clndr.css" />
+    <Content Include="CSS\component.css" />
+    <Content Include="CSS\custom-ico-fonts.css" />
+    <Content Include="CSS\Dashboard.css" />
+    <Content Include="CSS\datepicker\jquery.datepick.css" />
+    <Content Include="CSS\jquery-ui-1.10.3.css" />
+    <Content Include="CSS\jquery.stepy.css" />
+    <Content Include="CSS\MainFonts.css" />
+    <Content Include="CSS\owl.carousel.css" />
+    <Content Include="CSS\owl.theme.css" />
+    <Content Include="CSS\style-responsive.css" />
+    <Content Include="CSS\style.css" />
+    <Content Include="CSS\table-responsive.css" />
+    <Content Include="CSS\tempStyleSheet.css" />
+    <Content Include="CSTList.aspx" />
+    <Content Include="CSTMaster.aspx" />
+    <Content Include="CustomerGroup.aspx" />
+    <Content Include="CustomerList.aspx" />
+    <Content Include="CustomerListForMFPL.aspx" />
+    <Content Include="CustomerMaster.aspx" />
+    <Content Include="CustomerMaster1.aspx" />
+    <Content Include="CustomerMasterUpload.aspx" />
+    <Content Include="CustomerProfileMaster.aspx" />
+    <Content Include="CustomerReturnMaster.aspx" />
+    <Content Include="CustomerReturnPDF.aspx" />
+    <Content Include="CustomerReturnReport.aspx" />
+    <Content Include="CustomerType.aspx" />
+    <Content Include="Customer_360.aspx" />
+    <Content Include="DealerAccountStatement.aspx" />
+    <Content Include="DealerAccountStatementPDF.aspx" />
+    <Content Include="DealerContactPerson.aspx" />
+    <Content Include="DealerDetailsMaster.aspx" />
+    <Content Include="DealerDiscountMatrix.aspx" />
+    <Content Include="DealerDiscountMatrixHelp.aspx" />
+    <Content Include="DealerDiscountMatrixList.aspx" />
+    <Content Include="DealerDiscountToCustomer.aspx" />
+    <Content Include="DealerE1Margin.aspx" />
+    <Content Include="DealerE1Price.aspx" />
+    <Content Include="DealerE1PriceList.aspx" />
+    <Content Include="DealerList.aspx" />
+    <Content Include="DealerMarginMaster.aspx" />
+    <Content Include="DealerMaster2.aspx" />
+    <Content Include="DealerPOPayment.aspx" />
+    <Content Include="DealerProductAllocation.aspx" />
+    <Content Include="DealerReplenishment.aspx" />
+    <Content Include="DealerSalesEmployeeAllocation.aspx" />
+    <Content Include="Dealer_360.aspx" />
+    <Content Include="DebitNote.aspx" />
+    <Content Include="DebitNoteMaster.aspx" />
+    <Content Include="DebitNoteViewPdf.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="DeligationMatrix.aspx" />
+    <Content Include="DeligationMatrixList.aspx" />
+    <Content Include="DesignationData.aspx" />
+    <Content Include="Designationhierarchy.aspx" />
+    <Content Include="DetailedSummaryReportForDealers.aspx" />
+    <Content Include="DiscountMatrixMaster.aspx" />
+    <Content Include="DiscountMatrixMasterList.aspx" />
+    <Content Include="DiscountRequest.aspx" />
+    <Content Include="DiscountRequestApproval.aspx" />
+    <Content Include="DiscountRequestList.aspx" />
+    <Content Include="DisplayCustomerReturns.aspx" />
+    <Content Include="DisplayPrimaryInvoice.aspx" />
+    <Content Include="DisplayPurchaseOrdersReport.aspx" />
+    <Content Include="DisplaySecondarySalesInvoice.aspx" />
+    <Content Include="DisplaySecondarySalesOrder.aspx" />
+    <Content Include="DistributorAppointment.aspx" />
+    <Content Include="DistributorAppointmentList.aspx" />
+    <Content Include="DistributorAppointmentNew.aspx" />
+    <Content Include="DistributorAppointmentNewList.aspx" />
+    <Content Include="DistributorFeedBackList.aspx" />
+    <Content Include="DistributorForecastList.aspx" />
+    <Content Include="DistributorMonitringReport1.aspx" />
+    <Content Include="DistributorMonitringReport2.aspx" />
+    <Content Include="DistributorTargetList.aspx" />
+    <Content Include="DistributorTargetMonthlyBreakup2.aspx" />
+    <Content Include="DistributorTargetMonthlyBreakup2List.aspx" />
+    <Content Include="EditTasks.aspx" />
+    <Content Include="ExpenceManagement.aspx" />
+    <Content Include="ExpenceManagementHelp.aspx" />
+    <Content Include="ExpenceReport.aspx" />
+    <Content Include="ExpenseAccountStatement.aspx" />
+    <Content Include="ExpenseApprovalNew.aspx" />
+    <Content Include="ExpenseApproval_BackOffice.aspx" />
+    <Content Include="ExpensePayment.aspx" />
+    <Content Include="ExpenseReportDetails.aspx" />
+    <Content Include="ExpensesDetailedReport.aspx" />
+    <Content Include="ExpMgmntAdmin.aspx" />
+    <Content Include="fonts\css\font-awesome.css" />
+    <Content Include="fonts\css\font-awesome.min.css" />
+    <Content Include="fonts\custom-ico-fonts\custom-ico-font.svg" />
+    <Content Include="fonts\fontawesome-webfont.svg" />
+    <Content Include="fonts\fonts\fontawesome-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-black-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-bold-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-boldit-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-extrabold-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-light-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-lightitalic-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-regitalic-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-regular-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-regularitalic-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-semibold-webfont.svg" />
+    <Content Include="fonts\fonts\proximanova-semibolditalic-webfont.svg" />
+    <Content Include="fonts\Material-Design-Icons.svg" />
+    <Content Include="FoodLimits.aspx" />
+    <Content Include="ForecastAdmin.aspx" />
+    <Content Include="ForecastCountReport.aspx" />
+    <Content Include="FreightMaster.aspx" />
+    <Content Include="FreightMasterList.aspx" />
+    <Content Include="FrequentlyUsedTransactions.aspx" />
+    <Content Include="FunctionalTeam.aspx" />
+    <Content Include="GoodsIssue.aspx" />
+    <Content Include="GoodsIssueReversal.aspx" />
+    <Content Include="GoodsReceipt.aspx" />
+    <Content Include="GoodsReceiptHelp.aspx" />
+    <Content Include="GoodsReceiptReversal.aspx" />
+    <Content Include="GRList.aspx" />
+    <Content Include="Images\1.jpg" />
+    <Content Include="Images\2.jpg" />
+    <Content Include="Images\20-20.png" />
+    <Content Include="Images\3.jpg" />
+    <Content Include="Images\4.jpg" />
+    <Content Include="Images\404-error.png" />
+    <Content Include="Images\500-error.png" />
+    <Content Include="Images\ajax-loader.gif" />
+    <Content Include="Images\alert.png" />
+    <Content Include="Images\arrow-enquire-now.png" />
+    <Content Include="Images\arrow.png" />
+    <Content Include="Images\avatar-mini.jpg" />
+    <Content Include="Images\background.jpg" />
+    <Content Include="Images\checked.png" />
+    <Content Include="Images\chocolate-1.png" />
+    <Content Include="Images\chocolate.png" />
+    <Content Include="Images\copia-logo-02.png" />
+    <Content Include="Images\copia-logo-1.png" />
+    <Content Include="Images\copia-logo-icon-02.png" />
+    <Content Include="Images\copia-logo-icon-1.png" />
+    <Content Include="Images\copia-logo-icon.png" />
+    <Content Include="Images\copia-logo.png" />
+    <Content Include="Images\details_close.png" />
+    <Content Include="Images\details_open.png" />
+    <Content Include="Images\edit-pen-write-icon2.png" />
+    <Content Include="Images\error.png" />
+    <Content Include="Images\images.png" />
+    <Content Include="Images\input-spinner.gif" />
+    <Content Include="Images\loader.png" />
+    <Content Include="Images\loading_image.gif" />
+    <Content Include="Images\lockscreen-bg.jpg" />
+    <Content Include="Images\login-bg-1.jpg" />
+    <Content Include="Images\login-bg-2.jpg" />
+    <Content Include="Images\login-logo.png" />
+    <Content Include="Images\Logo %281%29.png" />
+    <Content Include="Images\Logo %282%29.png" />
+    <Content Include="Images\Logo.png" />
+    <Content Include="Images\minus-blue.png" />
+    <Content Include="Images\minus-brown.png" />
+    <Content Include="Images\minus.png" />
+    <Content Include="Images\Morde-Logo.png" />
+    <Content Include="Images\plus-blue.png" />
+    <Content Include="Images\plus-brown.png" />
+    <Content Include="Images\plus-white.png" />
+    <Content Include="Images\plus.png" />
+    <Content Include="Images\refresh.png" />
+    <Content Include="Images\symbol_help.png" />
+    <Content Include="Images\unchecked.png" />
+    <Content Include="Images\user-avatar.png" />
+    <Content Include="Images\user.png" />
+    <Content Include="Images\View-icon.png" />
+    <Content Include="IncoTerms.aspx" />
+    <Content Include="IndustryType.aspx" />
+    <Content Include="InstrumentBalance.aspx" />
+    <Content Include="InvoiceList.aspx" />
+    <Content Include="InvoiceUploading.aspx" />
+    <Content Include="InvoiceUploadReport.aspx" />
+    <Content Include="js\advanced-datatable\css\demo_page.css" />
+    <Content Include="js\advanced-datatable\css\demo_table.css" />
+    <Content Include="js\advanced-datatable\css\demo_table_jui.css" />
+    <Content Include="js\advanced-datatable\css\jquery.dataTables.css" />
+    <Content Include="js\advanced-datatable\css\jquery.dataTables_themeroller.css" />
+    <Content Include="js\advanced-datatable\images\back_disabled.png" />
+    <Content Include="js\advanced-datatable\images\back_enabled.png" />
+    <Content Include="js\advanced-datatable\images\back_enabled_hover.png" />
+    <Content Include="js\advanced-datatable\images\favicon.ico" />
+    <Content Include="js\advanced-datatable\images\forward_disabled.png" />
+    <Content Include="js\advanced-datatable\images\forward_enabled.png" />
+    <Content Include="js\advanced-datatable\images\forward_enabled_hover.png" />
+    <Content Include="js\advanced-datatable\images\sort_asc.png" />
+    <Content Include="js\advanced-datatable\images\sort_asc_disabled.png" />
+    <Content Include="js\advanced-datatable\images\sort_both.png" />
+    <Content Include="js\advanced-datatable\images\sort_desc copy.png" />
+    <Content Include="js\advanced-datatable\images\sort_desc.png" />
+    <Content Include="js\advanced-datatable\images\sort_desc_disabled.png" />
+    <Content Include="js\advanced-datatable\js\conditionalPaging.js" />
+    <Content Include="js\advanced-datatable\js\jquery.dataTables.js" />
+    <Content Include="js\advanced-datatable\js\jquery.dataTables.min.js" />
+    <Content Include="js\advanced-datatable\js\jquery.js" />
+    <Content Include="js\advanced-datatable\src\api\api.internal.js" />
+    <Content Include="js\advanced-datatable\src\api\api.methods.js" />
+    <Content Include="js\advanced-datatable\src\api\api.static.js" />
+    <Content Include="js\advanced-datatable\src\core\core.ajax.js" />
+    <Content Include="js\advanced-datatable\src\core\core.columns.js" />
+    <Content Include="js\advanced-datatable\src\core\core.constructor.js" />
+    <Content Include="js\advanced-datatable\src\core\core.data.js" />
+    <Content Include="js\advanced-datatable\src\core\core.draw.js" />
+    <Content Include="js\advanced-datatable\src\core\core.filter.js" />
+    <Content Include="js\advanced-datatable\src\core\core.info.js" />
+    <Content Include="js\advanced-datatable\src\core\core.init.js" />
+    <Content Include="js\advanced-datatable\src\core\core.length.js" />
+    <Content Include="js\advanced-datatable\src\core\core.page.js" />
+    <Content Include="js\advanced-datatable\src\core\core.processing.js" />
+    <Content Include="js\advanced-datatable\src\core\core.scrolling.js" />
+    <Content Include="js\advanced-datatable\src\core\core.sizing.js" />
+    <Content Include="js\advanced-datatable\src\core\core.sort.js" />
+    <Content Include="js\advanced-datatable\src\core\core.state.js" />
+    <Content Include="js\advanced-datatable\src\core\core.support.js" />
+    <Content Include="js\advanced-datatable\src\DataTables.js" />
+    <Content Include="js\advanced-datatable\src\ext\ext.classes.js" />
+    <Content Include="js\advanced-datatable\src\ext\ext.paging.js" />
+    <Content Include="js\advanced-datatable\src\ext\ext.sorting.js" />
+    <Content Include="js\advanced-datatable\src\ext\ext.types.js" />
+    <Content Include="js\advanced-datatable\src\model\model.column.js" />
+    <Content Include="js\advanced-datatable\src\model\model.defaults.columns.js" />
+    <Content Include="js\advanced-datatable\src\model\model.defaults.js" />
+    <Content Include="js\advanced-datatable\src\model\model.ext.js" />
+    <Content Include="js\advanced-datatable\src\model\model.row.js" />
+    <Content Include="js\advanced-datatable\src\model\model.search.js" />
+    <Content Include="js\advanced-datatable\src\model\model.settings.js" />
+    <Content Include="js\bootstrap-datepicker\css\datepicker-custom.css" />
+    <Content Include="js\bootstrap-datepicker\css\datepicker.css" />
+    <Content Include="js\bootstrap-datepicker\js\bootstrap-datepicker.js" />
+    <Content Include="js\bootstrap-daterangepicker\date.js" />
+    <Content Include="js\bootstrap-daterangepicker\daterangepicker-bs3.css" />
+    <Content Include="js\bootstrap-daterangepicker\daterangepicker.css" />
+    <Content Include="js\bootstrap-daterangepicker\daterangepicker.js" />
+    <Content Include="js\bootstrap-daterangepicker\examples.html" />
+    <Content Include="js\bootstrap-daterangepicker\moment.js" />
+    <Content Include="js\bootstrap-daterangepicker\moment.min.js" />
+    <Content Include="js\bootstrap-fileupload.min.js" />
+    <Content Include="js\bootstrap-inputmask\bootstrap-inputmask.js" />
+    <Content Include="js\bootstrap-inputmask\bootstrap-inputmask.min.js" />
+    <Content Include="js\bootstrap-material-datetimepicker.js" />
+    <Content Include="js\bootstrap.js" />
+    <Content Include="js\c3-chart\c3-chart.init.js" />
+    <Content Include="js\c3-chart\c3.css" />
+    <Content Include="js\c3-chart\c3.js" />
+    <Content Include="js\c3-chart\c3.min.js" />
+    <Content Include="js\calendar\clndr.js" />
+    <Content Include="js\calendar\clndr.min.js" />
+    <Content Include="js\calendar\evnt.calendar.init.js" />
+    <Content Include="js\calendar\moment-2.2.1.js" />
+    <Content Include="js\chart-js\Chart.js" />
+    <Content Include="js\chart-js\Chart.min.js" />
+    <Content Include="js\chart-js\chartjs.init.js" />
+    <Content Include="js\classie.js" />
+    <Content Include="js\dashboard-chart-init.js" />
+    <Content Include="js\Dashboard.js" />
+    <Content Include="js\data-tables\DT_bootstrap.css" />
+    <Content Include="js\data-tables\DT_bootstrap.js" />
+    <Content Include="js\data-tables\images\sort_asc.png" />
+    <Content Include="js\data-tables\images\sort_both.png" />
+    <Content Include="js\data-tables\images\sort_desc.png" />
+    <Content Include="js\data-tables\jquery.dataTables.js" />
+    <Content Include="js\DistribotorMonitringReport.js" />
+    <Content Include="js\DistributorMonitringReport2.js" />
+    <Content Include="js\dynamic_table_init.js" />
+    <Content Include="js\easypiechart\easypiechart-init.js" />
+    <Content Include="js\easypiechart\easypiechart.js" />
+    <Content Include="js\easypiechart\jquery.easypiechart.js" />
+    <Content Include="js\easypiechart\jquery.easypiechart.min.js" />
+    <Content Include="js\external-dragging-calendar.js" />
+    <Content Include="js\flot-chart\excanvas.js" />
+    <Content Include="js\flot-chart\excanvas.min.js" />
+    <Content Include="js\flot-chart\jquery.colorhelpers.js" />
+    <Content Include="js\flot-chart\jquery.colorhelpers.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.animator.js" />
+    <Content Include="js\flot-chart\jquery.flot.animator.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.canvas.js" />
+    <Content Include="js\flot-chart\jquery.flot.canvas.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.categories.js" />
+    <Content Include="js\flot-chart\jquery.flot.categories.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.crosshair.js" />
+    <Content Include="js\flot-chart\jquery.flot.crosshair.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.errorbars.js" />
+    <Content Include="js\flot-chart\jquery.flot.errorbars.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.fillbetween.js" />
+    <Content Include="js\flot-chart\jquery.flot.fillbetween.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.growraf.js" />
+    <Content Include="js\flot-chart\jquery.flot.image.js" />
+    <Content Include="js\flot-chart\jquery.flot.image.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.js" />
+    <Content Include="js\flot-chart\jquery.flot.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.navigate.js" />
+    <Content Include="js\flot-chart\jquery.flot.navigate.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.pie.js" />
+    <Content Include="js\flot-chart\jquery.flot.pie.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.pie.resize.js" />
+    <Content Include="js\flot-chart\jquery.flot.resize.js" />
+    <Content Include="js\flot-chart\jquery.flot.resize.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.selection.js" />
+    <Content Include="js\flot-chart\jquery.flot.selection.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.spline.js" />
+    <Content Include="js\flot-chart\jquery.flot.stack.js" />
+    <Content Include="js\flot-chart\jquery.flot.stack.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.symbol.js" />
+    <Content Include="js\flot-chart\jquery.flot.symbol.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.threshold.js" />
+    <Content Include="js\flot-chart\jquery.flot.threshold.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.time.js" />
+    <Content Include="js\flot-chart\jquery.flot.time.min.js" />
+    <Content Include="js\flot-chart\jquery.flot.tooltip.js" />
+    <Content Include="js\flot-chart\jquery.flot.tooltip.min.js" />
+    <Content Include="js\flot-chart\jquery.js" />
+    <Content Include="js\flot-chart\jquery.min.js" />
+    <Content Include="js\flot-chart\LICENSE.txt" />
+    <Content Include="js\flot.chart.init.js" />
+    <Content Include="js\fullcalendar\bootstrap-fullcalendar.css" />
+    <Content Include="js\fullcalendar\fullcalendar.css" />
+    <Content Include="js\fullcalendar\fullcalendar.js" />
+    <Content Include="js\fullcalendar\fullcalendar.min.js" />
+    <Content Include="js\fullcalendar\fullcalendar.print.css" />
+    <Content Include="js\fullcalendar\gcal.js" />
+    <Content Include="js\html5shiv.js" />
+    <Content Include="js\icheck-init.js" />
+    <Content Include="js\iCheck\jquery.icheck.js" />
+    <Content Include="js\iCheck\jquery.icheck.min.js" />
+    <Content Include="js\iCheck\skins\all.css" />
+    <Content Include="js\iCheck\skins\flat\aero%402x.png" />
+    <Content Include="js\iCheck\skins\flat\aero.css" />
+    <Content Include="js\iCheck\skins\flat\aero.png" />
+    <Content Include="js\iCheck\skins\flat\blue%402x.png" />
+    <Content Include="js\iCheck\skins\flat\blue.css" />
+    <Content Include="js\iCheck\skins\flat\blue.png" />
+    <Content Include="js\iCheck\skins\flat\flat%402x.png" />
+    <Content Include="js\iCheck\skins\flat\flat.css" />
+    <Content Include="js\iCheck\skins\flat\flat.png" />
+    <Content Include="js\iCheck\skins\flat\green%402x.png" />
+    <Content Include="js\iCheck\skins\flat\green.css" />
+    <Content Include="js\iCheck\skins\flat\green.png" />
+    <Content Include="js\iCheck\skins\flat\grey%402x.png" />
+    <Content Include="js\iCheck\skins\flat\grey.css" />
+    <Content Include="js\iCheck\skins\flat\grey.png" />
+    <Content Include="js\iCheck\skins\flat\orange%402x.png" />
+    <Content Include="js\iCheck\skins\flat\orange.css" />
+    <Content Include="js\iCheck\skins\flat\orange.png" />
+    <Content Include="js\iCheck\skins\flat\pink%402x.png" />
+    <Content Include="js\iCheck\skins\flat\pink.css" />
+    <Content Include="js\iCheck\skins\flat\pink.png" />
+    <Content Include="js\iCheck\skins\flat\purple%402x.png" />
+    <Content Include="js\iCheck\skins\flat\purple.css" />
+    <Content Include="js\iCheck\skins\flat\purple.png" />
+    <Content Include="js\iCheck\skins\flat\red%402x.png" />
+    <Content Include="js\iCheck\skins\flat\red.css" />
+    <Content Include="js\iCheck\skins\flat\red.png" />
+    <Content Include="js\iCheck\skins\flat\yellow%402x.png" />
+    <Content Include="js\iCheck\skins\flat\yellow.css" />
+    <Content Include="js\iCheck\skins\flat\yellow.png" />
+    <Content Include="js\iCheck\skins\flat\_all.css" />
+    <Content Include="js\iCheck\skins\futurico\futurico%402x.png" />
+    <Content Include="js\iCheck\skins\futurico\futurico.css" />
+    <Content Include="js\iCheck\skins\futurico\futurico.png" />
+    <Content Include="js\iCheck\skins\line\aero.css" />
+    <Content Include="js\iCheck\skins\line\blue.css" />
+    <Content Include="js\iCheck\skins\line\green.css" />
+    <Content Include="js\iCheck\skins\line\grey.css" />
+    <Content Include="js\iCheck\skins\line\line%402x.png" />
+    <Content Include="js\iCheck\skins\line\line.css" />
+    <Content Include="js\iCheck\skins\line\line.png" />
+    <Content Include="js\iCheck\skins\line\orange.css" />
+    <Content Include="js\iCheck\skins\line\pink.css" />
+    <Content Include="js\iCheck\skins\line\purple.css" />
+    <Content Include="js\iCheck\skins\line\red.css" />
+    <Content Include="js\iCheck\skins\line\yellow.css" />
+    <Content Include="js\iCheck\skins\line\_all.css" />
+    <Content Include="js\iCheck\skins\minimal\aero%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\aero.css" />
+    <Content Include="js\iCheck\skins\minimal\aero.png" />
+    <Content Include="js\iCheck\skins\minimal\blue%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\blue.css" />
+    <Content Include="js\iCheck\skins\minimal\blue.png" />
+    <Content Include="js\iCheck\skins\minimal\green%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\green.css" />
+    <Content Include="js\iCheck\skins\minimal\green.png" />
+    <Content Include="js\iCheck\skins\minimal\grey%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\grey.css" />
+    <Content Include="js\iCheck\skins\minimal\grey.png" />
+    <Content Include="js\iCheck\skins\minimal\minimal%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\minimal.css" />
+    <Content Include="js\iCheck\skins\minimal\minimal.png" />
+    <Content Include="js\iCheck\skins\minimal\orange%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\orange.css" />
+    <Content Include="js\iCheck\skins\minimal\orange.png" />
+    <Content Include="js\iCheck\skins\minimal\pink%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\pink.css" />
+    <Content Include="js\iCheck\skins\minimal\pink.png" />
+    <Content Include="js\iCheck\skins\minimal\purple%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\purple.css" />
+    <Content Include="js\iCheck\skins\minimal\purple.png" />
+    <Content Include="js\iCheck\skins\minimal\red%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\red.css" />
+    <Content Include="js\iCheck\skins\minimal\red.png" />
+    <Content Include="js\iCheck\skins\minimal\yellow%402x.png" />
+    <Content Include="js\iCheck\skins\minimal\yellow.css" />
+    <Content Include="js\iCheck\skins\minimal\yellow.png" />
+    <Content Include="js\iCheck\skins\minimal\_all.css" />
+    <Content Include="js\iCheck\skins\polaris\polaris%402x.png" />
+    <Content Include="js\iCheck\skins\polaris\polaris.css" />
+    <Content Include="js\iCheck\skins\polaris\polaris.png" />
+    <Content Include="js\iCheck\skins\square\aero%402x.png" />
+    <Content Include="js\iCheck\skins\square\aero.css" />
+    <Content Include="js\iCheck\skins\square\aero.png" />
+    <Content Include="js\iCheck\skins\square\blue%402x.png" />
+    <Content Include="js\iCheck\skins\square\blue.css" />
+    <Content Include="js\iCheck\skins\square\blue.png" />
+    <Content Include="js\iCheck\skins\square\green%402x.png" />
+    <Content Include="js\iCheck\skins\square\green.css" />
+    <Content Include="js\iCheck\skins\square\green.png" />
+    <Content Include="js\iCheck\skins\square\grey%402x.png" />
+    <Content Include="js\iCheck\skins\square\grey.css" />
+    <Content Include="js\iCheck\skins\square\grey.png" />
+    <Content Include="js\iCheck\skins\square\orange%402x.png" />
+    <Content Include="js\iCheck\skins\square\orange.css" />
+    <Content Include="js\iCheck\skins\square\orange.png" />
+    <Content Include="js\iCheck\skins\square\pink%402x.png" />
+    <Content Include="js\iCheck\skins\square\pink.css" />
+    <Content Include="js\iCheck\skins\square\pink.png" />
+    <Content Include="js\iCheck\skins\square\purple%402x.png" />
+    <Content Include="js\iCheck\skins\square\purple.css" />
+    <Content Include="js\iCheck\skins\square\purple.png" />
+    <Content Include="js\iCheck\skins\square\red%402x.png" />
+    <Content Include="js\iCheck\skins\square\red.css" />
+    <Content Include="js\iCheck\skins\square\red.png" />
+    <Content Include="js\iCheck\skins\square\square%402x.png" />
+    <Content Include="js\iCheck\skins\square\square.css" />
+    <Content Include="js\iCheck\skins\square\square.png" />
+    <Content Include="js\iCheck\skins\square\yellow%402x.png" />
+    <Content Include="js\iCheck\skins\square\yellow.css" />
+    <Content Include="js\iCheck\skins\square\yellow.png" />
+    <Content Include="js\iCheck\skins\square\_all.css" />
+    <Content Include="js\iCheck\zepto.icheck.js" />
+    <Content Include="js\iCheck\zepto.icheck.min.js" />
+    <Content Include="js\JavaScript.js" />
+    <Content Include="js\jquery-1.10.2.min.js" />
+    <Content Include="js\jquery-1.9.1.min.js" />
+    <Content Include="js\jquery-migrate-1.2.1.min.js" />
+    <Content Include="js\jquery-multi-select\css\multi-select.css" />
+    <Content Include="js\jquery-multi-select\img\switch.png" />
+    <Content Include="js\jquery-multi-select\img\switch_original.png" />
+    <Content Include="js\jquery-multi-select\js\jquery.multi-select.js" />
+    <Content Include="js\jquery-multi-select\js\jquery.quicksearch.js" />
+    <Content Include="js\jquery-ui-1.10.3.min.js" />
+    <Content Include="js\jquery-ui-1.9.2.custom.min.js" />
+    <Content Include="js\jquery-ui-timepicker-addon.js" />
+    <Content Include="js\jquery-ui.min.js" />
+    <Content Include="js\jquery.cookies.js" />
+    <Content Include="js\jquery.isotope.js" />
+    <Content Include="js\jquery.min.js" />
+    <Content Include="js\jquery.nicescroll.js" />
+    <Content Include="js\jquery.stepy.js" />
+    <Content Include="js\jquery.validate.min.js" />
+    <Content Include="js\main-chart.js" />
+    <Content Include="js\modernizr.min.js" />
+    <Content Include="js\morris-chart\morris.css" />
+    <Content Include="js\morris-chart\morris.init.js" />
+    <Content Include="js\morris-chart\morris.js" />
+    <Content Include="js\morris-chart\morris.min.js" />
+    <Content Include="js\morris-chart\raphael-min.js" />
+    <Content Include="js\multi-select-init.js" />
+    <Content Include="js\NewSummaryReport.js" />
+    <Content Include="js\ng_all.js" />
+    <Content Include="js\ng_ui.js" />
+    <Content Include="js\pickers-init.js" />
+    <Content Include="js\bootstrap.min.js" />
+    <Content Include="js\plugins\datepicker\jquery.datepick.js" />
+    <Content Include="js\plugins\datepicker\jquery.plugin.js" />
+    <Content Include="js\PreventCopyPast.js" />
+    <Content Include="js\respond.min.js" />
+    <Content Include="js\RSForecastReport1.js" />
+    <Content Include="js\scripts.js" />
+    <Content Include="js\spinner-init.js" />
+    <Content Include="js\summaryreportfordealers.js" />
+    <Content Include="js\timepicker.js" />
+    <Content Include="js\validation-init.js" />
+    <Content Include="LandingPage.aspx" />
+    <Content Include="LandingPage1.aspx" />
+    <Content Include="LeaveApprovalNew.aspx" />
+    <Content Include="LeaveBalance.aspx" />
+    <Content Include="LeaveManagement.aspx" />
+    <Content Include="LeaveManagementHelp.aspx" />
+    <Content Include="Leave_Application.aspx" />
+    <Content Include="Leave_Approval.aspx" />
+    <Content Include="LocalVat.aspx" />
+    <Content Include="LodgingLimits.aspx" />
+    <Content Include="LodgingType.aspx" />
+    <Content Include="Logout.aspx" />
+    <Content Include="LossofBusinessReport.aspx" />
+    <Content Include="ManageUserPassword.aspx" />
+    <Content Include="ManualClaimsList.aspx" />
+    <Content Include="MFPLAccountStatement.aspx" />
+    <Content Include="MFPLAccountStatementPDF.aspx" />
+    <Content Include="MFPLAllClaims.aspx" />
+    <Content Include="MFPLNews.aspx" />
+    <Content Include="MFPLNewsView.aspx" />
+    <Content Include="ModeofTransport.aspx" />
+    <Content Include="MonthlyEntitlementLimits .aspx" />
+    <Content Include="MonthlyEntitlements.aspx" />
+    <Content Include="MRPList.aspx" />
+    <Content Include="MRPMaster.aspx" />
+    <Content Include="MyExpense.aspx" />
+    <Content Include="MyFavourites.aspx" />
+    <Content Include="MyHolidayReport.aspx" />
+    <Content Include="MyLeaveRequest.aspx" />
+    <Content Include="MyNotificationsSettings.aspx" />
+    <Content Include="NationalTargetList.aspx" />
+    <Content Include="NearByCustomer.aspx" />
+    <Content Include="NewLogIn.aspx" />
+    <Content Include="NewsReader.aspx" />
+    <Content Include="NewSummaryReport.aspx" />
+    <Content Include="Notification.aspx" />
+    <Content Include="NotificationConfigruation.aspx" />
+    <Content Include="NotificationSettings.aspx" />
+    <Content Include="NumberRange.aspx" />
+    <Content Include="obj\Debug\CEMS.WebView.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\CEMS.WebView.dll" />
+    <Content Include="obj\Debug\CEMS.WebView.pdb" />
+    <Content Include="OtherTaxes.aspx" />
+    <Content Include="PaymentForAdvanceRequest.aspx" />
+    <Content Include="PaymentNotificationReport.aspx" />
+    <Content Include="PaymentNotifications.aspx" />
+    <Content Include="PaymentNotificationsHelp.aspx" />
+    <Content Include="PaymentTerms.aspx" />
+    <Content Include="phyInventoryList.aspx" />
+    <Content Include="PhysicalInventoryApprove.aspx" />
+    <Content Include="PhysicalInventoryCount.aspx" />
+    <Content Include="PhysicalInventoryCountHelp.aspx" />
+    <Content Include="PhysicalInventoryHelp.aspx" />
+    <Content Include="PhysicalInventoryList.aspx" />
+    <Content Include="PhysicalInventoryPdf.aspx" />
+    <Content Include="PIAdvanceApproval.aspx" />
+    <Content Include="PIAdvanceApprovalHelp.aspx" />
+    <Content Include="PJPAdmin.aspx" />
+    <Content Include="PJPMaster.aspx" />
+    <Content Include="PODownloadReport.aspx" />
+    <Content Include="POForMFPL.aspx" />
+    <Content Include="POItemList.aspx" />
+    <Content Include="POPayment.aspx" />
+    <Content Include="POPriceDetermination.aspx" />
+    <Content Include="POReplinishment.aspx" />
+    <Content Include="PO_TAT_PerformanceTillDeliveryReport.aspx" />
+    <Content Include="PriceGroup.aspx" />
+    <Content Include="PricingMaster.aspx" />
+    <Content Include="PrimaryDeliveryPerformanceReport.aspx" />
+    <Content Include="ProductList.aspx" />
+    <Content Include="ProductMaster.aspx" />
+    <Content Include="ProductMaster1.aspx" />
+    <Content Include="ProductsAllReports.aspx" />
+    <Content Include="ProductsAllReportsDealers.aspx" />
+    <Content Include="ProvisionForOldPrice.aspx" />
+    <Content Include="PurchaseOrderDownload.aspx" />
+    <Content Include="PurchaseOrderHelp.aspx" />
+    <Content Include="PurchaseOrderItemList.aspx" />
+    <Content Include="PurchaseOrderList.aspx" />
+    <Content Include="PurchaseReport.aspx" />
+    <Content Include="PurchaseReturnList.aspx" />
+    <Content Include="QuickSale.aspx" />
+    <Content Include="QuickSaleForSalesEmployee.aspx" />
+    <Content Include="QuickSaleHelp.aspx" />
+    <Content Include="QuickSaleInvoicePDF.aspx" />
+    <Content Include="QuickSaleTest.aspx" />
+    <Content Include="QuickSaleUpload.aspx" />
+    <Content Include="ReasonMaster.aspx" />
+    <Content Include="RegionMaster.aspx" />
+    <Content Include="RoleMaster.aspx" />
+    <Content Include="RSForecastReport.aspx" />
+    <Content Include="RSFTemplateList.aspx" />
+    <Content Include="SaleOrderForSalesEmployee.aspx" />
+    <Content Include="SalesForecast.aspx" />
+    <Content Include="SalesForecastList.aspx" />
+    <Content Include="SalesOrderBilling.aspx" />
+    <Content Include="SalesOrderBillingHelp.aspx" />
+    <Content Include="SalesOrderClose.aspx" />
+    <Content Include="SalesOrderItemsList.aspx" />
+    <Content Include="SalesOrderList.aspx" />
+    <Content Include="SalesOrderView.aspx" />
+    <Content Include="SalesTest.aspx" />
+    <Content Include="SampleApprovalMaster.aspx" />
+    <Content Include="SampleApprovalNew.aspx" />
+    <Content Include="SampleRequest.aspx" />
+    <Content Include="SampleRequestApproval_Factory.aspx" />
+    <Content Include="SampleRequestForm_approval_Factory.aspx" />
+    <Content Include="SampleRequestform_approval_hq.aspx" />
+    <Content Include="SampleRequestForSalesEmployee.aspx" />
+    <Content Include="SampleRequestForSalesEmployeeApprovalList.aspx" />
+    <Content Include="SampleRequestList.aspx" />
+    <Content Include="SampleRequestListForSalesEmployee.aspx" />
+    <Content Include="SampleRequest_ViewDistribution_HQ.aspx" />
+    <Content Include="SampleUsed_SampleReqForSE.aspx" />
+    <Content Include="Schemes.aspx" />
+    <Content Include="SchemesList.aspx" />
+    <Content Include="Script\angular-mocks.js" />
+    <Content Include="Script\angular-resource.js" />
+    <Content Include="Script\angular-resource.min.js" />
+    <Content Include="Script\angular-route.js" />
+    <Content Include="Script\angular-route.min.js" />
+    <Content Include="Script\angular-ui-router.js" />
+    <Content Include="Script\angular-ui-router.min.js" />
+    <Content Include="Script\angular-ui\ui-bootstrap-tpls.js" />
+    <Content Include="Script\angular-ui\ui-bootstrap-tpls.min.js" />
+    <Content Include="Script\angular-ui\ui-bootstrap.js" />
+    <Content Include="Script\angular-ui\ui-bootstrap.min.js" />
+    <Content Include="Script\angular.js" />
+    <Content Include="Script\angular.min.js" />
+    <Content Include="Script\Chat.js" />
+    <Content Include="Script\dirPagination.js" />
+    <Content Include="Script\dirPagination.tpl.html" />
+    <Content Include="Script\jquery.datetimepicker.js" />
+    <Content Include="Script\jquery.datetimepicker.min.js" />
+    <Content Include="Script\jquery.js" />
+    <Content Include="SecondaryInvoiceDoc.aspx" />
+    <Content Include="SEGMENT.aspx" />
+    <Content Include="SEGMENT2.aspx" />
+    <Content Include="SegmentWiseSecondarySaleAnalysisReport1.aspx" />
+    <Content Include="SegmentWiseSecondarySaleAnalysisReport2.aspx" />
+    <Content Include="ShipToList.aspx" />
+    <Content Include="ShipToMaster.aspx" />
+    <Content Include="SoBillingTest.aspx" />
+    <Content Include="SOInstrumentAmount.aspx" />
+    <Content Include="SOPacking.aspx" />
+    <Content Include="SOPayment.aspx" />
+    <Content Include="SOPriceDetermination.aspx" />
+    <Content Include="SOUpload.aspx" />
+    <Content Include="StateMaster.aspx" />
+    <Content Include="StateRegionMapping.aspx" />
+    <Content Include="StockAndSalesForDealers.aspx" />
+    <Content Include="StockAndSalesReport.aspx" />
+    <Content Include="StockDisplay.aspx" />
+    <Content Include="StockDispositionApprovalNew.aspx" />
+    <Content Include="StockDispositionApprovalNewHelp.aspx" />
+    <Content Include="StockDispositionForm_BackOffice.aspx" />
+    <Content Include="StockDispositionHelp.aspx" />
+    <Content Include="StockDispositionRequest.aspx" />
+    <Content Include="StockDispositionRequestForm.aspx" />
+    <Content Include="StockDispositionRequestList.aspx" />
+    <Content Include="StockDistributionArrroval_BackOffice.aspx" />
+    <Content Include="StockListing.aspx" />
+    <Content Include="StockMovementList.aspx" />
+    <Content Include="StockMovementMaster.aspx" />
+    <Content Include="StockMovementReport.aspx" />
+    <Content Include="StockvarianceReport.aspx" />
+    <Content Include="StocMovementHelp.aspx" />
+    <Content Include="Style\jquery.datetimepicker.css" />
+    <Content Include="SurveyCreate.aspx" />
+    <Content Include="SurveyEdit.aspx" />
+    <Content Include="SurveySubmit.aspx" />
+    <Content Include="summarydealerstestpage.aspx" />
+    <Content Include="SummaryReport.aspx" />
+    <Content Include="SummaryReport1.aspx" />
+    <Content Include="SummaryReportForDealers.aspx" />
+    <Content Include="SurveyAssign.aspx" />
+    <Content Include="SurveyDisplay.aspx" />
+    <Content Include="SurveyList.aspx" />
+    <Content Include="SurveyManagement.aspx" />
+    <Content Include="TargetCountReport.aspx" />
+    <Content Include="TaskList.aspx" />
+    <Content Include="TaskManagement.aspx" />
+    <Content Include="Tasks.aspx" />
+    <Content Include="TaxTypeMaster.aspx" />
+    <Content Include="TermsandConditions.aspx" />
+    <Content Include="Test.aspx" />
+    <Content Include="testBasicPrice.aspx" />
+    <Content Include="testbasicSalesPrice.aspx" />
+    <Content Include="TestFreightMasterList.aspx" />
+    <Content Include="TestMRPList.aspx" />
+    <Content Include="testSummary.aspx" />
+    <Content Include="TourLimits.aspx" />
+    <Content Include="TourPlan.aspx" />
+    <Content Include="TourPlanApproval.aspx" />
+    <Content Include="TourPlanApprovalList.aspx" />
+    <Content Include="TourPlanList.aspx" />
+    <Content Include="TourPlanMonthly.aspx" />
+    <Content Include="TourPlanWeekly.aspx" />
+    <Content Include="TourType.aspx" />
+    <Content Include="TransportType.aspx" />
+    <Content Include="UOMConversion.aspx" />
+    <Content Include="UOMMaster.aspx" />
+    <Content Include="UpdateSettlement.aspx" />
+    <Content Include="UploadDownload.aspx" />
+    <Content Include="UploadSalesOrder.aspx" />
+    <Content Include="UserControls\ctrlExpenseFood.ascx" />
+    <Content Include="UserControls\CtrlExpenseGrid.ascx" />
+    <Content Include="UserControls\ctrlExpenselodging.ascx" />
+    <Content Include="UserControls\ctrlExpeseOther.ascx" />
+    <Content Include="UserControls\ctrlMyMenu.ascx" />
+    <Content Include="UserControls\CtrlNotification.ascx" />
+    <Content Include="UserControls\CtrlSchemeGrid.ascx" />
+    <Content Include="UserControls\CtrlStateSchemeGrid.ascx" />
+    <Content Include="UserControls\UCPacking.ascx" />
+    <Content Include="UserControls\uscMsgBox.ascx" />
+    <Content Include="UserlogDetails.aspx" />
+    <Content Include="UserMaster.aspx" />
+    <Content Include="WareHouseMaster.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="WebForm1.aspx" />
+    <Content Include="WebForm2.aspx" />
+    <Content Include="WebForm3.aspx" />
+    <Content Include="WebForm4.aspx" />
+    <Content Include="WebForm5.aspx" />
+    <Content Include="WebForm6.aspx" />
+    <Content Include="WeekWiseSplit.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessModuleMaster.aspx.cs">
+      <DependentUpon>AccessModuleMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccessModuleMaster.aspx.designer.cs">
+      <DependentUpon>AccessModuleMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AccountStatement.aspx.cs">
+      <DependentUpon>AccountStatement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccountStatement.aspx.designer.cs">
+      <DependentUpon>AccountStatement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AccountStatementUpload.aspx.cs">
+      <DependentUpon>AccountStatementUpload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccountStatementUpload.aspx.designer.cs">
+      <DependentUpon>AccountStatementUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AccountStatementUploadReport.aspx.cs">
+      <DependentUpon>AccountStatementUploadReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AccountStatementUploadReport.aspx.designer.cs">
+      <DependentUpon>AccountStatementUploadReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdavaceRequestPaymentStatus.aspx.cs">
+      <DependentUpon>AdavaceRequestPaymentStatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdavaceRequestPaymentStatus.aspx.designer.cs">
+      <DependentUpon>AdavaceRequestPaymentStatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminAddHoliday.aspx.cs">
+      <DependentUpon>AdminAddHoliday.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminAddHoliday.aspx.designer.cs">
+      <DependentUpon>AdminAddHoliday.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminLeave.aspx.cs">
+      <DependentUpon>AdminLeave.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminLeave.aspx.designer.cs">
+      <DependentUpon>AdminLeave.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdvanceApprovalNew.aspx.cs">
+      <DependentUpon>AdvanceApprovalNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdvanceApprovalNew.aspx.designer.cs">
+      <DependentUpon>AdvanceApprovalNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdvanceRequest.aspx.cs">
+      <DependentUpon>AdvanceRequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdvanceRequest.aspx.designer.cs">
+      <DependentUpon>AdvanceRequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AllClaims.aspx.cs">
+      <DependentUpon>AllClaims.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AllClaims.aspx.designer.cs">
+      <DependentUpon>AllClaims.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AllReport.aspx.cs">
+      <DependentUpon>AllReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AllReport.aspx.designer.cs">
+      <DependentUpon>AllReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AllReportsForDealers.aspx.cs">
+      <DependentUpon>AllReportsForDealers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AllReportsForDealers.aspx.designer.cs">
+      <DependentUpon>AllReportsForDealers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ARPaymentReport.aspx.cs">
+      <DependentUpon>ARPaymentReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ARPaymentReport.aspx.designer.cs">
+      <DependentUpon>ARPaymentReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ARPayments.aspx.cs">
+      <DependentUpon>ARPayments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ARPayments.aspx.designer.cs">
+      <DependentUpon>ARPayments.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ARPaymentsHelp.aspx.cs">
+      <DependentUpon>ARPaymentsHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ARPaymentsHelp.aspx.designer.cs">
+      <DependentUpon>ARPaymentsHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ASMFeedBack.aspx.cs">
+      <DependentUpon>ASMFeedBack.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ASMFeedBack.aspx.designer.cs">
+      <DependentUpon>ASMFeedBack.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ASMFeedBackList1.aspx.cs">
+      <DependentUpon>ASMFeedBackList1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ASMFeedBackList1.aspx.designer.cs">
+      <DependentUpon>ASMFeedBackList1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ASMTargetList.aspx.cs">
+      <DependentUpon>ASMTargetList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ASMTargetList.aspx.designer.cs">
+      <DependentUpon>ASMTargetList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AssignLeave.aspx.cs">
+      <DependentUpon>AssignLeave.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AssignLeave.aspx.designer.cs">
+      <DependentUpon>AssignLeave.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BasicPriceList.aspx.cs">
+      <DependentUpon>BasicPriceList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BasicPriceList.aspx.designer.cs">
+      <DependentUpon>BasicPriceList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BasicPriceMaster.aspx.cs">
+      <DependentUpon>BasicPriceMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BasicPriceMaster.aspx.designer.cs">
+      <DependentUpon>BasicPriceMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BasicSalesPrice.aspx.cs">
+      <DependentUpon>BasicSalesPrice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BasicSalesPrice.aspx.designer.cs">
+      <DependentUpon>BasicSalesPrice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BasicSalesPriceForCustomers.aspx.cs">
+      <DependentUpon>BasicSalesPriceForCustomers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BasicSalesPriceForCustomers.aspx.designer.cs">
+      <DependentUpon>BasicSalesPriceForCustomers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BasicSalesPriceForCustomersHelp.aspx.cs">
+      <DependentUpon>BasicSalesPriceForCustomersHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BasicSalesPriceForCustomersHelp.aspx.designer.cs">
+      <DependentUpon>BasicSalesPriceForCustomersHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BasicSalesPriceForCustomersList.aspx.cs">
+      <DependentUpon>BasicSalesPriceForCustomersList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BasicSalesPriceForCustomersList.aspx.designer.cs">
+      <DependentUpon>BasicSalesPriceForCustomersList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BasicSalesPriceList.aspx.cs">
+      <DependentUpon>BasicSalesPriceList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BasicSalesPriceList.aspx.designer.cs">
+      <DependentUpon>BasicSalesPriceList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BillDoc.aspx.cs">
+      <DependentUpon>BillDoc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BillDoc.aspx.designer.cs">
+      <DependentUpon>BillDoc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BillingList.aspx.cs">
+      <DependentUpon>BillingList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BillingList.aspx.designer.cs">
+      <DependentUpon>BillingList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CaseManagement.aspx.cs">
+      <DependentUpon>CaseManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CaseManagement.aspx.designer.cs">
+      <DependentUpon>CaseManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CaseManagementAdmin.aspx.cs">
+      <DependentUpon>CaseManagementAdmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CaseManagementAdmin.aspx.designer.cs">
+      <DependentUpon>CaseManagementAdmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CaseManagementList.aspx.cs">
+      <DependentUpon>CaseManagementList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CaseManagementList.aspx.designer.cs">
+      <DependentUpon>CaseManagementList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CEMS.master.cs">
+      <DependentUpon>CEMS.master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CFormTracking.aspx.cs">
+      <DependentUpon>CFormTracking.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CFormTracking.aspx.designer.cs">
+      <DependentUpon>CFormTracking.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChatTest.aspx.cs">
+      <DependentUpon>ChatTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChatTest.aspx.designer.cs">
+      <DependentUpon>ChatTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Chat\ChatManager.cs" />
+    <Compile Include="Chat\Controls\Chat.ascx.cs">
+      <DependentUpon>Chat.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Chat\Controls\Chat.ascx.designer.cs">
+      <DependentUpon>Chat.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Chat\Data\ChatDataAccess.cs" />
+    <Compile Include="Chat\Entities\ChatMessage.cs" />
+    <Compile Include="Chat\Entities\ChatResponse.cs" />
+    <Compile Include="Chat\Entities\ChatRoom.cs" />
+    <Compile Include="Chat\Entities\ChatRoomCollection.cs" />
+    <Compile Include="Chat\Entities\ChatUser.cs" />
+    <Compile Include="Chat\Entities\SiteUser.cs" />
+    <Compile Include="Chat\Services\ChatService.asmx.cs">
+      <DependentUpon>ChatService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ChefDemoApproval.aspx.cs">
+      <DependentUpon>ChefDemoApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChefDemoApproval.aspx.designer.cs">
+      <DependentUpon>ChefDemoApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChefDemoList.aspx.cs">
+      <DependentUpon>ChefDemoList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChefDemoList.aspx.designer.cs">
+      <DependentUpon>ChefDemoList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChefDemoRequest.aspx.cs">
+      <DependentUpon>ChefDemoRequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChefDemoRequest.aspx.designer.cs">
+      <DependentUpon>ChefDemoRequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChefDemoView.aspx.cs">
+      <DependentUpon>ChefDemoView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChefDemoView.aspx.designer.cs">
+      <DependentUpon>ChefDemoView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChefDemoViewList.aspx.cs">
+      <DependentUpon>ChefDemoViewList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChefDemoViewList.aspx.designer.cs">
+      <DependentUpon>ChefDemoViewList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChequeReceiptAPPayment.aspx.cs">
+      <DependentUpon>ChequeReceiptAPPayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChequeReceiptAPPayment.aspx.designer.cs">
+      <DependentUpon>ChequeReceiptAPPayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ChequeReceiptARPayment.aspx.cs">
+      <DependentUpon>ChequeReceiptARPayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChequeReceiptARPayment.aspx.designer.cs">
+      <DependentUpon>ChequeReceiptARPayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CityMaster.aspx.cs">
+      <DependentUpon>CityMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CityMaster.aspx.designer.cs">
+      <DependentUpon>CityMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CityType.aspx.cs">
+      <DependentUpon>CityType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CityType.aspx.designer.cs">
+      <DependentUpon>CityType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CityTypeMapping.aspx.cs">
+      <DependentUpon>CityTypeMapping.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CityTypeMapping.aspx.designer.cs">
+      <DependentUpon>CityTypeMapping.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Claims.aspx.cs">
+      <DependentUpon>Claims.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Claims.aspx.designer.cs">
+      <DependentUpon>Claims.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ClaimSettlement.aspx.cs">
+      <DependentUpon>ClaimSettlement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ClaimSettlement.aspx.designer.cs">
+      <DependentUpon>ClaimSettlement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CMR.aspx.cs">
+      <DependentUpon>CMR.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMR.aspx.designer.cs">
+      <DependentUpon>CMR.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CMRList.aspx.cs">
+      <DependentUpon>CMRList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMRList.aspx.designer.cs">
+      <DependentUpon>CMRList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CompOff.aspx.cs">
+      <DependentUpon>CompOff.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CompOff.aspx.designer.cs">
+      <DependentUpon>CompOff.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ConcernManagement.aspx.cs">
+      <DependentUpon>ConcernManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ConcernManagement.aspx.designer.cs">
+      <DependentUpon>ConcernManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ConcernManagementAdmin.aspx.cs">
+      <DependentUpon>ConcernManagementAdmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ConcernManagementAdmin.aspx.designer.cs">
+      <DependentUpon>ConcernManagementAdmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ConcernManagementList.aspx.cs">
+      <DependentUpon>ConcernManagementList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ConcernManagementList.aspx.designer.cs">
+      <DependentUpon>ConcernManagementList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ContactPerson.aspx.cs">
+      <DependentUpon>ContactPerson.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ContactPerson.aspx.designer.cs">
+      <DependentUpon>ContactPerson.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CPCCustomerGroup.aspx.cs">
+      <DependentUpon>CPCCustomerGroup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CPCCustomerGroup.aspx.designer.cs">
+      <DependentUpon>CPCCustomerGroup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateASMTarget.aspx.cs">
+      <DependentUpon>CreateASMTarget.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateASMTarget.aspx.designer.cs">
+      <DependentUpon>CreateASMTarget.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateCaptcha.aspx.cs">
+      <DependentUpon>CreateCaptcha.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateCaptcha.aspx.designer.cs">
+      <DependentUpon>CreateCaptcha.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateClaimsMaster.aspx.cs">
+      <DependentUpon>CreateClaimsMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateClaimsMaster.aspx.designer.cs">
+      <DependentUpon>CreateClaimsMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="createCreditNote.aspx.cs">
+      <DependentUpon>createCreditNote.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="createCreditNote.aspx.designer.cs">
+      <DependentUpon>createCreditNote.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateDebitNote.aspx.cs">
+      <DependentUpon>CreateDebitNote.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateDebitNote.aspx.designer.cs">
+      <DependentUpon>CreateDebitNote.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateDelivery.aspx.cs">
+      <DependentUpon>CreateDelivery.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateDelivery.aspx.designer.cs">
+      <DependentUpon>CreateDelivery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateDistributorFeedBack.aspx.cs">
+      <DependentUpon>CreateDistributorFeedBack.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateDistributorFeedBack.aspx.designer.cs">
+      <DependentUpon>CreateDistributorFeedBack.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateDistributorForecast.aspx.cs">
+      <DependentUpon>CreateDistributorForecast.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateDistributorForecast.aspx.designer.cs">
+      <DependentUpon>CreateDistributorForecast.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateDistributorTarget.aspx.cs">
+      <DependentUpon>CreateDistributorTarget.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateDistributorTarget.aspx.designer.cs">
+      <DependentUpon>CreateDistributorTarget.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateExpenceRpt.aspx.cs">
+      <DependentUpon>CreateExpenceRpt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateExpenceRpt.aspx.designer.cs">
+      <DependentUpon>CreateExpenceRpt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateExpenseReport.aspx.cs">
+      <DependentUpon>CreateExpenseReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateExpenseReport.aspx.designer.cs">
+      <DependentUpon>CreateExpenseReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateMyHoliday.aspx.cs">
+      <DependentUpon>CreateMyHoliday.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateMyHoliday.aspx.designer.cs">
+      <DependentUpon>CreateMyHoliday.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateNationalTarget.aspx.cs">
+      <DependentUpon>CreateNationalTarget.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateNationalTarget.aspx.designer.cs">
+      <DependentUpon>CreateNationalTarget.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreatePhysicalInventory.aspx.cs">
+      <DependentUpon>CreatePhysicalInventory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreatePhysicalInventory.aspx.designer.cs">
+      <DependentUpon>CreatePhysicalInventory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateRSFTemplate.aspx.cs">
+      <DependentUpon>CreateRSFTemplate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateRSFTemplate.aspx.designer.cs">
+      <DependentUpon>CreateRSFTemplate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateSalesOrder.aspx.cs">
+      <DependentUpon>CreateSalesOrder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateSalesOrder.aspx.designer.cs">
+      <DependentUpon>CreateSalesOrder.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateSalesOrderHelp.aspx.cs">
+      <DependentUpon>CreateSalesOrderHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateSalesOrderHelp.aspx.designer.cs">
+      <DependentUpon>CreateSalesOrderHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateSalesTeamForecast.aspx.cs">
+      <DependentUpon>CreateSalesTeamForecast.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateSalesTeamForecast.aspx.designer.cs">
+      <DependentUpon>CreateSalesTeamForecast.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreditNote.aspx.cs">
+      <DependentUpon>CreditNote.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreditNote.aspx.designer.cs">
+      <DependentUpon>CreditNote.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreditNoteViewPdf.aspx.cs">
+      <DependentUpon>CreditNoteViewPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreditNoteViewPdf.aspx.designer.cs">
+      <DependentUpon>CreditNoteViewPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CSTList.aspx.cs">
+      <DependentUpon>CSTList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CSTList.aspx.designer.cs">
+      <DependentUpon>CSTList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CSTMaster.aspx.cs">
+      <DependentUpon>CSTMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CSTMaster.aspx.designer.cs">
+      <DependentUpon>CSTMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerGroup.aspx.cs">
+      <DependentUpon>CustomerGroup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerGroup.aspx.designer.cs">
+      <DependentUpon>CustomerGroup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerList.aspx.cs">
+      <DependentUpon>CustomerList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerList.aspx.designer.cs">
+      <DependentUpon>CustomerList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerListForMFPL.aspx.cs">
+      <DependentUpon>CustomerListForMFPL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerListForMFPL.aspx.designer.cs">
+      <DependentUpon>CustomerListForMFPL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerMaster.aspx.cs">
+      <DependentUpon>CustomerMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerMaster.aspx.designer.cs">
+      <DependentUpon>CustomerMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerMaster1.aspx.cs">
+      <DependentUpon>CustomerMaster1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerMaster1.aspx.designer.cs">
+      <DependentUpon>CustomerMaster1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerMasterUpload.aspx.cs">
+      <DependentUpon>CustomerMasterUpload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerMasterUpload.aspx.designer.cs">
+      <DependentUpon>CustomerMasterUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerProfileMaster.aspx.cs">
+      <DependentUpon>CustomerProfileMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerProfileMaster.aspx.designer.cs">
+      <DependentUpon>CustomerProfileMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerReturnMaster.aspx.cs">
+      <DependentUpon>CustomerReturnMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerReturnMaster.aspx.designer.cs">
+      <DependentUpon>CustomerReturnMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerReturnPDF.aspx.cs">
+      <DependentUpon>CustomerReturnPDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerReturnPDF.aspx.designer.cs">
+      <DependentUpon>CustomerReturnPDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerReturnReport.aspx.cs">
+      <DependentUpon>CustomerReturnReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerReturnReport.aspx.designer.cs">
+      <DependentUpon>CustomerReturnReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerType.aspx.cs">
+      <DependentUpon>CustomerType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerType.aspx.designer.cs">
+      <DependentUpon>CustomerType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Customer_360.aspx.cs">
+      <DependentUpon>Customer_360.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Customer_360.aspx.designer.cs">
+      <DependentUpon>Customer_360.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerAccountStatement.aspx.cs">
+      <DependentUpon>DealerAccountStatement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerAccountStatement.aspx.designer.cs">
+      <DependentUpon>DealerAccountStatement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerAccountStatementPDF.aspx.cs">
+      <DependentUpon>DealerAccountStatementPDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerAccountStatementPDF.aspx.designer.cs">
+      <DependentUpon>DealerAccountStatementPDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerContactPerson.aspx.cs">
+      <DependentUpon>DealerContactPerson.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerContactPerson.aspx.designer.cs">
+      <DependentUpon>DealerContactPerson.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerDetailsMaster.aspx.cs">
+      <DependentUpon>DealerDetailsMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerDetailsMaster.aspx.designer.cs">
+      <DependentUpon>DealerDetailsMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerDiscountMatrix.aspx.cs">
+      <DependentUpon>DealerDiscountMatrix.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerDiscountMatrix.aspx.designer.cs">
+      <DependentUpon>DealerDiscountMatrix.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerDiscountMatrixHelp.aspx.cs">
+      <DependentUpon>DealerDiscountMatrixHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerDiscountMatrixHelp.aspx.designer.cs">
+      <DependentUpon>DealerDiscountMatrixHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerDiscountMatrixList.aspx.cs">
+      <DependentUpon>DealerDiscountMatrixList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerDiscountMatrixList.aspx.designer.cs">
+      <DependentUpon>DealerDiscountMatrixList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerDiscountToCustomer.aspx.cs">
+      <DependentUpon>DealerDiscountToCustomer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerDiscountToCustomer.aspx.designer.cs">
+      <DependentUpon>DealerDiscountToCustomer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerE1Margin.aspx.cs">
+      <DependentUpon>DealerE1Margin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerE1Margin.aspx.designer.cs">
+      <DependentUpon>DealerE1Margin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerE1Price.aspx.cs">
+      <DependentUpon>DealerE1Price.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerE1Price.aspx.designer.cs">
+      <DependentUpon>DealerE1Price.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerE1PriceList.aspx.cs">
+      <DependentUpon>DealerE1PriceList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerE1PriceList.aspx.designer.cs">
+      <DependentUpon>DealerE1PriceList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerList.aspx.cs">
+      <DependentUpon>DealerList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerList.aspx.designer.cs">
+      <DependentUpon>DealerList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerMarginMaster.aspx.cs">
+      <DependentUpon>DealerMarginMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerMarginMaster.aspx.designer.cs">
+      <DependentUpon>DealerMarginMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerMaster2.aspx.cs">
+      <DependentUpon>DealerMaster2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerMaster2.aspx.designer.cs">
+      <DependentUpon>DealerMaster2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerPOPayment.aspx.cs">
+      <DependentUpon>DealerPOPayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerPOPayment.aspx.designer.cs">
+      <DependentUpon>DealerPOPayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerProductAllocation.aspx.cs">
+      <DependentUpon>DealerProductAllocation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerProductAllocation.aspx.designer.cs">
+      <DependentUpon>DealerProductAllocation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerReplenishment.aspx.cs">
+      <DependentUpon>DealerReplenishment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerReplenishment.aspx.designer.cs">
+      <DependentUpon>DealerReplenishment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DealerSalesEmployeeAllocation.aspx.cs">
+      <DependentUpon>DealerSalesEmployeeAllocation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DealerSalesEmployeeAllocation.aspx.designer.cs">
+      <DependentUpon>DealerSalesEmployeeAllocation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Dealer_360.aspx.cs">
+      <DependentUpon>Dealer_360.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Dealer_360.aspx.designer.cs">
+      <DependentUpon>Dealer_360.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DebitNote.aspx.cs">
+      <DependentUpon>DebitNote.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DebitNote.aspx.designer.cs">
+      <DependentUpon>DebitNote.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DebitNoteMaster.aspx.cs">
+      <DependentUpon>DebitNoteMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DebitNoteMaster.aspx.designer.cs">
+      <DependentUpon>DebitNoteMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DebitNoteViewPdf.aspx.cs">
+      <DependentUpon>DebitNoteViewPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DebitNoteViewPdf.aspx.designer.cs">
+      <DependentUpon>DebitNoteViewPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeligationMatrix.aspx.cs">
+      <DependentUpon>DeligationMatrix.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeligationMatrix.aspx.designer.cs">
+      <DependentUpon>DeligationMatrix.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeligationMatrixList.aspx.cs">
+      <DependentUpon>DeligationMatrixList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeligationMatrixList.aspx.designer.cs">
+      <DependentUpon>DeligationMatrixList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DesignationData.aspx.cs">
+      <DependentUpon>DesignationData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DesignationData.aspx.designer.cs">
+      <DependentUpon>DesignationData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Designationhierarchy.aspx.cs">
+      <DependentUpon>Designationhierarchy.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Designationhierarchy.aspx.designer.cs">
+      <DependentUpon>Designationhierarchy.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DetailedSummaryReportForDealers.aspx.cs">
+      <DependentUpon>DetailedSummaryReportForDealers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DetailedSummaryReportForDealers.aspx.designer.cs">
+      <DependentUpon>DetailedSummaryReportForDealers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DiscountMatrixMaster.aspx.cs">
+      <DependentUpon>DiscountMatrixMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DiscountMatrixMaster.aspx.designer.cs">
+      <DependentUpon>DiscountMatrixMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DiscountMatrixMasterList.aspx.cs">
+      <DependentUpon>DiscountMatrixMasterList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DiscountMatrixMasterList.aspx.designer.cs">
+      <DependentUpon>DiscountMatrixMasterList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DiscountRequest.aspx.cs">
+      <DependentUpon>DiscountRequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DiscountRequest.aspx.designer.cs">
+      <DependentUpon>DiscountRequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DiscountRequestApproval.aspx.cs">
+      <DependentUpon>DiscountRequestApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DiscountRequestApproval.aspx.designer.cs">
+      <DependentUpon>DiscountRequestApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DiscountRequestList.aspx.cs">
+      <DependentUpon>DiscountRequestList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DiscountRequestList.aspx.designer.cs">
+      <DependentUpon>DiscountRequestList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisplayCustomerReturns.aspx.cs">
+      <DependentUpon>DisplayCustomerReturns.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisplayCustomerReturns.aspx.designer.cs">
+      <DependentUpon>DisplayCustomerReturns.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisplayPrimaryInvoice.aspx.cs">
+      <DependentUpon>DisplayPrimaryInvoice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisplayPrimaryInvoice.aspx.designer.cs">
+      <DependentUpon>DisplayPrimaryInvoice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisplayPurchaseOrdersReport.aspx.cs">
+      <DependentUpon>DisplayPurchaseOrdersReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisplayPurchaseOrdersReport.aspx.designer.cs">
+      <DependentUpon>DisplayPurchaseOrdersReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisplaySecondarySalesInvoice.aspx.cs">
+      <DependentUpon>DisplaySecondarySalesInvoice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisplaySecondarySalesInvoice.aspx.designer.cs">
+      <DependentUpon>DisplaySecondarySalesInvoice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisplaySecondarySalesOrder.aspx.cs">
+      <DependentUpon>DisplaySecondarySalesOrder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisplaySecondarySalesOrder.aspx.designer.cs">
+      <DependentUpon>DisplaySecondarySalesOrder.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorAppointment.aspx.cs">
+      <DependentUpon>DistributorAppointment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorAppointment.aspx.designer.cs">
+      <DependentUpon>DistributorAppointment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorAppointmentList.aspx.cs">
+      <DependentUpon>DistributorAppointmentList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorAppointmentList.aspx.designer.cs">
+      <DependentUpon>DistributorAppointmentList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorAppointmentNew.aspx.cs">
+      <DependentUpon>DistributorAppointmentNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorAppointmentNew.aspx.designer.cs">
+      <DependentUpon>DistributorAppointmentNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorAppointmentNewList.aspx.cs">
+      <DependentUpon>DistributorAppointmentNewList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorAppointmentNewList.aspx.designer.cs">
+      <DependentUpon>DistributorAppointmentNewList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorFeedBackList.aspx.cs">
+      <DependentUpon>DistributorFeedBackList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorFeedBackList.aspx.designer.cs">
+      <DependentUpon>DistributorFeedBackList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorForecastList.aspx.cs">
+      <DependentUpon>DistributorForecastList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorForecastList.aspx.designer.cs">
+      <DependentUpon>DistributorForecastList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorMonitringReport1.aspx.cs">
+      <DependentUpon>DistributorMonitringReport1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorMonitringReport1.aspx.designer.cs">
+      <DependentUpon>DistributorMonitringReport1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorMonitringReport2.aspx.cs">
+      <DependentUpon>DistributorMonitringReport2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorMonitringReport2.aspx.designer.cs">
+      <DependentUpon>DistributorMonitringReport2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorTargetList.aspx.cs">
+      <DependentUpon>DistributorTargetList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorTargetList.aspx.designer.cs">
+      <DependentUpon>DistributorTargetList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorTargetMonthlyBreakup2.aspx.cs">
+      <DependentUpon>DistributorTargetMonthlyBreakup2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorTargetMonthlyBreakup2.aspx.designer.cs">
+      <DependentUpon>DistributorTargetMonthlyBreakup2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DistributorTargetMonthlyBreakup2List.aspx.cs">
+      <DependentUpon>DistributorTargetMonthlyBreakup2List.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DistributorTargetMonthlyBreakup2List.aspx.designer.cs">
+      <DependentUpon>DistributorTargetMonthlyBreakup2List.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditTasks.aspx.cs">
+      <DependentUpon>EditTasks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EditTasks.aspx.designer.cs">
+      <DependentUpon>EditTasks.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpenceManagement.aspx.cs">
+      <DependentUpon>ExpenceManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpenceManagement.aspx.designer.cs">
+      <DependentUpon>ExpenceManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpenceManagementHelp.aspx.cs">
+      <DependentUpon>ExpenceManagementHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpenceManagementHelp.aspx.designer.cs">
+      <DependentUpon>ExpenceManagementHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpenceReport.aspx.cs">
+      <DependentUpon>ExpenceReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpenceReport.aspx.designer.cs">
+      <DependentUpon>ExpenceReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpenseAccountStatement.aspx.cs">
+      <DependentUpon>ExpenseAccountStatement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpenseAccountStatement.aspx.designer.cs">
+      <DependentUpon>ExpenseAccountStatement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpenseApprovalNew.aspx.cs">
+      <DependentUpon>ExpenseApprovalNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpenseApprovalNew.aspx.designer.cs">
+      <DependentUpon>ExpenseApprovalNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpenseApproval_BackOffice.aspx.cs">
+      <DependentUpon>ExpenseApproval_BackOffice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpenseApproval_BackOffice.aspx.designer.cs">
+      <DependentUpon>ExpenseApproval_BackOffice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpensePayment.aspx.cs">
+      <DependentUpon>ExpensePayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpensePayment.aspx.designer.cs">
+      <DependentUpon>ExpensePayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpenseReportDetails.aspx.cs">
+      <DependentUpon>ExpenseReportDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpenseReportDetails.aspx.designer.cs">
+      <DependentUpon>ExpenseReportDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpensesDetailedReport.aspx.cs">
+      <DependentUpon>ExpensesDetailedReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpensesDetailedReport.aspx.designer.cs">
+      <DependentUpon>ExpensesDetailedReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExpMgmntAdmin.aspx.cs">
+      <DependentUpon>ExpMgmntAdmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExpMgmntAdmin.aspx.designer.cs">
+      <DependentUpon>ExpMgmntAdmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExtensionMethod\CookieInformationExtesionMethod.cs" />
+    <Compile Include="ExtensionMethod\ExcelPackageExtensions.cs" />
+    <Compile Include="ExtensionMethod\ItemPriceExtensionMethod.cs" />
+    <Compile Include="FoodLimits.aspx.cs">
+      <DependentUpon>FoodLimits.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FoodLimits.aspx.designer.cs">
+      <DependentUpon>FoodLimits.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ForecastAdmin.aspx.cs">
+      <DependentUpon>ForecastAdmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ForecastAdmin.aspx.designer.cs">
+      <DependentUpon>ForecastAdmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ForecastCountReport.aspx.cs">
+      <DependentUpon>ForecastCountReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ForecastCountReport.aspx.designer.cs">
+      <DependentUpon>ForecastCountReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FreightMaster.aspx.cs">
+      <DependentUpon>FreightMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FreightMaster.aspx.designer.cs">
+      <DependentUpon>FreightMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FreightMasterList.aspx.cs">
+      <DependentUpon>FreightMasterList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FreightMasterList.aspx.designer.cs">
+      <DependentUpon>FreightMasterList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FrequentlyUsedTransactions.aspx.cs">
+      <DependentUpon>FrequentlyUsedTransactions.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FrequentlyUsedTransactions.aspx.designer.cs">
+      <DependentUpon>FrequentlyUsedTransactions.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FunctionalTeam.aspx.cs">
+      <DependentUpon>FunctionalTeam.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FunctionalTeam.aspx.designer.cs">
+      <DependentUpon>FunctionalTeam.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GoodsIssue.aspx.cs">
+      <DependentUpon>GoodsIssue.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GoodsIssue.aspx.designer.cs">
+      <DependentUpon>GoodsIssue.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GoodsIssueReversal.aspx.cs">
+      <DependentUpon>GoodsIssueReversal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GoodsIssueReversal.aspx.designer.cs">
+      <DependentUpon>GoodsIssueReversal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GoodsReceipt.aspx.cs">
+      <DependentUpon>GoodsReceipt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GoodsReceipt.aspx.designer.cs">
+      <DependentUpon>GoodsReceipt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GoodsReceiptHelp.aspx.cs">
+      <DependentUpon>GoodsReceiptHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GoodsReceiptHelp.aspx.designer.cs">
+      <DependentUpon>GoodsReceiptHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GoodsReceiptReversal.aspx.cs">
+      <DependentUpon>GoodsReceiptReversal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GoodsReceiptReversal.aspx.designer.cs">
+      <DependentUpon>GoodsReceiptReversal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GRList.aspx.cs">
+      <DependentUpon>GRList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GRList.aspx.designer.cs">
+      <DependentUpon>GRList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IncoTerms.aspx.cs">
+      <DependentUpon>IncoTerms.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IncoTerms.aspx.designer.cs">
+      <DependentUpon>IncoTerms.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IndustryType.aspx.cs">
+      <DependentUpon>IndustryType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IndustryType.aspx.designer.cs">
+      <DependentUpon>IndustryType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="InstrumentBalance.aspx.cs">
+      <DependentUpon>InstrumentBalance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="InstrumentBalance.aspx.designer.cs">
+      <DependentUpon>InstrumentBalance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="InvoiceList.aspx.cs">
+      <DependentUpon>InvoiceList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="InvoiceList.aspx.designer.cs">
+      <DependentUpon>InvoiceList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="InvoiceUploading.aspx.cs">
+      <DependentUpon>InvoiceUploading.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="InvoiceUploading.aspx.designer.cs">
+      <DependentUpon>InvoiceUploading.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="InvoiceUploadReport.aspx.cs">
+      <DependentUpon>InvoiceUploadReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="InvoiceUploadReport.aspx.designer.cs">
+      <DependentUpon>InvoiceUploadReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LandingPage.aspx.cs">
+      <DependentUpon>LandingPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LandingPage.aspx.designer.cs">
+      <DependentUpon>LandingPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LandingPage1.aspx.cs">
+      <DependentUpon>LandingPage1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LandingPage1.aspx.designer.cs">
+      <DependentUpon>LandingPage1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LeaveApprovalNew.aspx.cs">
+      <DependentUpon>LeaveApprovalNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LeaveApprovalNew.aspx.designer.cs">
+      <DependentUpon>LeaveApprovalNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LeaveBalance.aspx.cs">
+      <DependentUpon>LeaveBalance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LeaveBalance.aspx.designer.cs">
+      <DependentUpon>LeaveBalance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LeaveManagement.aspx.cs">
+      <DependentUpon>LeaveManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LeaveManagement.aspx.designer.cs">
+      <DependentUpon>LeaveManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LeaveManagementHelp.aspx.cs">
+      <DependentUpon>LeaveManagementHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LeaveManagementHelp.aspx.designer.cs">
+      <DependentUpon>LeaveManagementHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Application.aspx.cs">
+      <DependentUpon>Leave_Application.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Application.aspx.designer.cs">
+      <DependentUpon>Leave_Application.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Approval.aspx.cs">
+      <DependentUpon>Leave_Approval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Approval.aspx.designer.cs">
+      <DependentUpon>Leave_Approval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LocalVat.aspx.cs">
+      <DependentUpon>LocalVat.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LocalVat.aspx.designer.cs">
+      <DependentUpon>LocalVat.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LodgingLimits.aspx.cs">
+      <DependentUpon>LodgingLimits.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LodgingLimits.aspx.designer.cs">
+      <DependentUpon>LodgingLimits.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LodgingType.aspx.cs">
+      <DependentUpon>LodgingType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LodgingType.aspx.designer.cs">
+      <DependentUpon>LodgingType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LossofBusinessReport.aspx.cs">
+      <DependentUpon>LossofBusinessReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LossofBusinessReport.aspx.designer.cs">
+      <DependentUpon>LossofBusinessReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageUserPassword.aspx.cs">
+      <DependentUpon>ManageUserPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageUserPassword.aspx.designer.cs">
+      <DependentUpon>ManageUserPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManualClaimsList.aspx.cs">
+      <DependentUpon>ManualClaimsList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManualClaimsList.aspx.designer.cs">
+      <DependentUpon>ManualClaimsList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MFPLAccountStatement.aspx.cs">
+      <DependentUpon>MFPLAccountStatement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MFPLAccountStatement.aspx.designer.cs">
+      <DependentUpon>MFPLAccountStatement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MFPLAccountStatementPDF.aspx.cs">
+      <DependentUpon>MFPLAccountStatementPDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MFPLAccountStatementPDF.aspx.designer.cs">
+      <DependentUpon>MFPLAccountStatementPDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MFPLAllClaims.aspx.cs">
+      <DependentUpon>MFPLAllClaims.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MFPLAllClaims.aspx.designer.cs">
+      <DependentUpon>MFPLAllClaims.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MFPLNews.aspx.cs">
+      <DependentUpon>MFPLNews.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MFPLNews.aspx.designer.cs">
+      <DependentUpon>MFPLNews.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MFPLNewsView.aspx.cs">
+      <DependentUpon>MFPLNewsView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MFPLNewsView.aspx.designer.cs">
+      <DependentUpon>MFPLNewsView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Model\CookieDetails.cs" />
+    <Compile Include="Model\NearestCustomerLatLongViewModel.cs" />
+    <Compile Include="Model\PurchaseOrderViewModel.cs" />
+    <Compile Include="Model\SalesOrderViewModel.cs" />
+    <Compile Include="ModeofTransport.aspx.cs">
+      <DependentUpon>ModeofTransport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ModeofTransport.aspx.designer.cs">
+      <DependentUpon>ModeofTransport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MonthlyEntitlementLimits .aspx.cs">
+      <DependentUpon>MonthlyEntitlementLimits .aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MonthlyEntitlementLimits .aspx.designer.cs">
+      <DependentUpon>MonthlyEntitlementLimits .aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MonthlyEntitlements.aspx.cs">
+      <DependentUpon>MonthlyEntitlements.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MonthlyEntitlements.aspx.designer.cs">
+      <DependentUpon>MonthlyEntitlements.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MRPList.aspx.cs">
+      <DependentUpon>MRPList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MRPList.aspx.designer.cs">
+      <DependentUpon>MRPList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MRPMaster.aspx.cs">
+      <DependentUpon>MRPMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MRPMaster.aspx.designer.cs">
+      <DependentUpon>MRPMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MyExpense.aspx.cs">
+      <DependentUpon>MyExpense.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MyExpense.aspx.designer.cs">
+      <DependentUpon>MyExpense.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MyFavourites.aspx.cs">
+      <DependentUpon>MyFavourites.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MyFavourites.aspx.designer.cs">
+      <DependentUpon>MyFavourites.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MyHolidayReport.aspx.cs">
+      <DependentUpon>MyHolidayReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MyHolidayReport.aspx.designer.cs">
+      <DependentUpon>MyHolidayReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MyLeaveRequest.aspx.cs">
+      <DependentUpon>MyLeaveRequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MyLeaveRequest.aspx.designer.cs">
+      <DependentUpon>MyLeaveRequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MyNotificationsSettings.aspx.cs">
+      <DependentUpon>MyNotificationsSettings.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MyNotificationsSettings.aspx.designer.cs">
+      <DependentUpon>MyNotificationsSettings.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NationalTargetList.aspx.cs">
+      <DependentUpon>NationalTargetList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NationalTargetList.aspx.designer.cs">
+      <DependentUpon>NationalTargetList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NearByCustomer.aspx.cs">
+      <DependentUpon>NearByCustomer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NearByCustomer.aspx.designer.cs">
+      <DependentUpon>NearByCustomer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NewLogIn.aspx.cs">
+      <DependentUpon>NewLogIn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NewLogIn.aspx.designer.cs">
+      <DependentUpon>NewLogIn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NewsReader.aspx.cs">
+      <DependentUpon>NewsReader.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NewsReader.aspx.designer.cs">
+      <DependentUpon>NewsReader.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NewSummaryReport.aspx.cs">
+      <DependentUpon>NewSummaryReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NewSummaryReport.aspx.designer.cs">
+      <DependentUpon>NewSummaryReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Notification.aspx.cs">
+      <DependentUpon>Notification.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Notification.aspx.designer.cs">
+      <DependentUpon>Notification.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NotificationConfigruation.aspx.cs">
+      <DependentUpon>NotificationConfigruation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NotificationConfigruation.aspx.designer.cs">
+      <DependentUpon>NotificationConfigruation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NotificationSettings.aspx.cs">
+      <DependentUpon>NotificationSettings.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NotificationSettings.aspx.designer.cs">
+      <DependentUpon>NotificationSettings.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NumberRange.aspx.cs">
+      <DependentUpon>NumberRange.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NumberRange.aspx.designer.cs">
+      <DependentUpon>NumberRange.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="obj\Debug\TemporaryGeneratedFile_036C0B5B-1481-4323-8D20-8F5ADCB23D92.cs" />
+    <Compile Include="obj\Debug\TemporaryGeneratedFile_5937a670-0e60-4077-877b-f7221da3dda1.cs" />
+    <Compile Include="obj\Debug\TemporaryGeneratedFile_E7A71F73-0F8D-4B9B-B56E-8E70B10BC5D3.cs" />
+    <Compile Include="OtherTaxes.aspx.cs">
+      <DependentUpon>OtherTaxes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OtherTaxes.aspx.designer.cs">
+      <DependentUpon>OtherTaxes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentForAdvanceRequest.aspx.cs">
+      <DependentUpon>PaymentForAdvanceRequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentForAdvanceRequest.aspx.designer.cs">
+      <DependentUpon>PaymentForAdvanceRequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentNotificationReport.aspx.cs">
+      <DependentUpon>PaymentNotificationReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentNotificationReport.aspx.designer.cs">
+      <DependentUpon>PaymentNotificationReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentNotifications.aspx.cs">
+      <DependentUpon>PaymentNotifications.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentNotifications.aspx.designer.cs">
+      <DependentUpon>PaymentNotifications.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentNotificationsHelp.aspx.cs">
+      <DependentUpon>PaymentNotificationsHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentNotificationsHelp.aspx.designer.cs">
+      <DependentUpon>PaymentNotificationsHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentTerms.aspx.cs">
+      <DependentUpon>PaymentTerms.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaymentTerms.aspx.designer.cs">
+      <DependentUpon>PaymentTerms.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="phyInventoryList.aspx.cs">
+      <DependentUpon>phyInventoryList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="phyInventoryList.aspx.designer.cs">
+      <DependentUpon>phyInventoryList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PhysicalInventoryApprove.aspx.cs">
+      <DependentUpon>PhysicalInventoryApprove.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PhysicalInventoryApprove.aspx.designer.cs">
+      <DependentUpon>PhysicalInventoryApprove.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PhysicalInventoryCount.aspx.cs">
+      <DependentUpon>PhysicalInventoryCount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PhysicalInventoryCount.aspx.designer.cs">
+      <DependentUpon>PhysicalInventoryCount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PhysicalInventoryCountHelp.aspx.cs">
+      <DependentUpon>PhysicalInventoryCountHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PhysicalInventoryCountHelp.aspx.designer.cs">
+      <DependentUpon>PhysicalInventoryCountHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PhysicalInventoryHelp.aspx.cs">
+      <DependentUpon>PhysicalInventoryHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PhysicalInventoryHelp.aspx.designer.cs">
+      <DependentUpon>PhysicalInventoryHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PhysicalInventoryList.aspx.cs">
+      <DependentUpon>PhysicalInventoryList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PhysicalInventoryList.aspx.designer.cs">
+      <DependentUpon>PhysicalInventoryList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PhysicalInventoryPdf.aspx.cs">
+      <DependentUpon>PhysicalInventoryPdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PhysicalInventoryPdf.aspx.designer.cs">
+      <DependentUpon>PhysicalInventoryPdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PIAdvanceApproval.aspx.cs">
+      <DependentUpon>PIAdvanceApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PIAdvanceApproval.aspx.designer.cs">
+      <DependentUpon>PIAdvanceApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PIAdvanceApprovalHelp.aspx.cs">
+      <DependentUpon>PIAdvanceApprovalHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PIAdvanceApprovalHelp.aspx.designer.cs">
+      <DependentUpon>PIAdvanceApprovalHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PJPAdmin.aspx.cs">
+      <DependentUpon>PJPAdmin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PJPAdmin.aspx.designer.cs">
+      <DependentUpon>PJPAdmin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PJPMaster.aspx.cs">
+      <DependentUpon>PJPMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PJPMaster.aspx.designer.cs">
+      <DependentUpon>PJPMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PODownloadReport.aspx.cs">
+      <DependentUpon>PODownloadReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PODownloadReport.aspx.designer.cs">
+      <DependentUpon>PODownloadReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="POForMFPL.aspx.cs">
+      <DependentUpon>POForMFPL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="POForMFPL.aspx.designer.cs">
+      <DependentUpon>POForMFPL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="POItemList.aspx.cs">
+      <DependentUpon>POItemList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="POItemList.aspx.designer.cs">
+      <DependentUpon>POItemList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="POPayment.aspx.cs">
+      <DependentUpon>POPayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="POPayment.aspx.designer.cs">
+      <DependentUpon>POPayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="POPriceDetermination.aspx.cs">
+      <DependentUpon>POPriceDetermination.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="POPriceDetermination.aspx.designer.cs">
+      <DependentUpon>POPriceDetermination.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="POReplinishment.aspx.cs">
+      <DependentUpon>POReplinishment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="POReplinishment.aspx.designer.cs">
+      <DependentUpon>POReplinishment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PO_TAT_PerformanceTillDeliveryReport.aspx.cs">
+      <DependentUpon>PO_TAT_PerformanceTillDeliveryReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PO_TAT_PerformanceTillDeliveryReport.aspx.designer.cs">
+      <DependentUpon>PO_TAT_PerformanceTillDeliveryReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PriceGroup.aspx.cs">
+      <DependentUpon>PriceGroup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PriceGroup.aspx.designer.cs">
+      <DependentUpon>PriceGroup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PricingMaster.aspx.cs">
+      <DependentUpon>PricingMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PricingMaster.aspx.designer.cs">
+      <DependentUpon>PricingMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PrimaryDeliveryPerformanceReport.aspx.cs">
+      <DependentUpon>PrimaryDeliveryPerformanceReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PrimaryDeliveryPerformanceReport.aspx.designer.cs">
+      <DependentUpon>PrimaryDeliveryPerformanceReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductList.aspx.cs">
+      <DependentUpon>ProductList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductList.aspx.designer.cs">
+      <DependentUpon>ProductList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductMaster.aspx.cs">
+      <DependentUpon>ProductMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductMaster.aspx.designer.cs">
+      <DependentUpon>ProductMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductMaster1.aspx.cs">
+      <DependentUpon>ProductMaster1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductMaster1.aspx.designer.cs">
+      <DependentUpon>ProductMaster1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductsAllReports.aspx.cs">
+      <DependentUpon>ProductsAllReports.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductsAllReports.aspx.designer.cs">
+      <DependentUpon>ProductsAllReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductsAllReportsDealers.aspx.cs">
+      <DependentUpon>ProductsAllReportsDealers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProductsAllReportsDealers.aspx.designer.cs">
+      <DependentUpon>ProductsAllReportsDealers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ProvisionForOldPrice.aspx.cs">
+      <DependentUpon>ProvisionForOldPrice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ProvisionForOldPrice.aspx.designer.cs">
+      <DependentUpon>ProvisionForOldPrice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseOrderDownload.aspx.cs">
+      <DependentUpon>PurchaseOrderDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseOrderDownload.aspx.designer.cs">
+      <DependentUpon>PurchaseOrderDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseOrderHelp.aspx.cs">
+      <DependentUpon>PurchaseOrderHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseOrderHelp.aspx.designer.cs">
+      <DependentUpon>PurchaseOrderHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseOrderItemList.aspx.cs">
+      <DependentUpon>PurchaseOrderItemList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseOrderItemList.aspx.designer.cs">
+      <DependentUpon>PurchaseOrderItemList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseOrderList.aspx.cs">
+      <DependentUpon>PurchaseOrderList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseOrderList.aspx.designer.cs">
+      <DependentUpon>PurchaseOrderList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseReport.aspx.cs">
+      <DependentUpon>PurchaseReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseReport.aspx.designer.cs">
+      <DependentUpon>PurchaseReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseReturnList.aspx.cs">
+      <DependentUpon>PurchaseReturnList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PurchaseReturnList.aspx.designer.cs">
+      <DependentUpon>PurchaseReturnList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="QuickSale.aspx.cs">
+      <DependentUpon>QuickSale.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuickSale.aspx.designer.cs">
+      <DependentUpon>QuickSale.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="QuickSaleForSalesEmployee.aspx.cs">
+      <DependentUpon>QuickSaleForSalesEmployee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuickSaleForSalesEmployee.aspx.designer.cs">
+      <DependentUpon>QuickSaleForSalesEmployee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="QuickSaleHelp.aspx.cs">
+      <DependentUpon>QuickSaleHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuickSaleHelp.aspx.designer.cs">
+      <DependentUpon>QuickSaleHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="QuickSaleInvoicePDF.aspx.cs">
+      <DependentUpon>QuickSaleInvoicePDF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuickSaleInvoicePDF.aspx.designer.cs">
+      <DependentUpon>QuickSaleInvoicePDF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="QuickSaleTest.aspx.cs">
+      <DependentUpon>QuickSaleTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuickSaleTest.aspx.designer.cs">
+      <DependentUpon>QuickSaleTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="QuickSaleUpload.aspx.cs">
+      <DependentUpon>QuickSaleUpload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuickSaleUpload.aspx.designer.cs">
+      <DependentUpon>QuickSaleUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ReasonMaster.aspx.cs">
+      <DependentUpon>ReasonMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReasonMaster.aspx.designer.cs">
+      <DependentUpon>ReasonMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RegionMaster.aspx.cs">
+      <DependentUpon>RegionMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RegionMaster.aspx.designer.cs">
+      <DependentUpon>RegionMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RoleMaster.aspx.cs">
+      <DependentUpon>RoleMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RoleMaster.aspx.designer.cs">
+      <DependentUpon>RoleMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RSForecastReport.aspx.cs">
+      <DependentUpon>RSForecastReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RSForecastReport.aspx.designer.cs">
+      <DependentUpon>RSForecastReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RSFTemplateList.aspx.cs">
+      <DependentUpon>RSFTemplateList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RSFTemplateList.aspx.designer.cs">
+      <DependentUpon>RSFTemplateList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SaleOrderForSalesEmployee.aspx.cs">
+      <DependentUpon>SaleOrderForSalesEmployee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SaleOrderForSalesEmployee.aspx.designer.cs">
+      <DependentUpon>SaleOrderForSalesEmployee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesForecast.aspx.cs">
+      <DependentUpon>SalesForecast.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesForecast.aspx.designer.cs">
+      <DependentUpon>SalesForecast.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesForecastList.aspx.cs">
+      <DependentUpon>SalesForecastList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesForecastList.aspx.designer.cs">
+      <DependentUpon>SalesForecastList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesOrderBilling.aspx.cs">
+      <DependentUpon>SalesOrderBilling.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesOrderBilling.aspx.designer.cs">
+      <DependentUpon>SalesOrderBilling.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesOrderBillingHelp.aspx.cs">
+      <DependentUpon>SalesOrderBillingHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesOrderBillingHelp.aspx.designer.cs">
+      <DependentUpon>SalesOrderBillingHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesOrderClose.aspx.cs">
+      <DependentUpon>SalesOrderClose.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesOrderClose.aspx.designer.cs">
+      <DependentUpon>SalesOrderClose.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesOrderItemsList.aspx.cs">
+      <DependentUpon>SalesOrderItemsList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesOrderItemsList.aspx.designer.cs">
+      <DependentUpon>SalesOrderItemsList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesOrderList.aspx.cs">
+      <DependentUpon>SalesOrderList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesOrderList.aspx.designer.cs">
+      <DependentUpon>SalesOrderList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesOrderView.aspx.cs">
+      <DependentUpon>SalesOrderView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesOrderView.aspx.designer.cs">
+      <DependentUpon>SalesOrderView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SalesTest.aspx.cs">
+      <DependentUpon>SalesTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SalesTest.aspx.designer.cs">
+      <DependentUpon>SalesTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleApprovalMaster.aspx.cs">
+      <DependentUpon>SampleApprovalMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleApprovalMaster.aspx.designer.cs">
+      <DependentUpon>SampleApprovalMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleApprovalNew.aspx.cs">
+      <DependentUpon>SampleApprovalNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleApprovalNew.aspx.designer.cs">
+      <DependentUpon>SampleApprovalNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequest.aspx.cs">
+      <DependentUpon>SampleRequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequest.aspx.designer.cs">
+      <DependentUpon>SampleRequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequestApproval_Factory.aspx.cs">
+      <DependentUpon>SampleRequestApproval_Factory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequestApproval_Factory.aspx.designer.cs">
+      <DependentUpon>SampleRequestApproval_Factory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequestForm_approval_Factory.aspx.cs">
+      <DependentUpon>SampleRequestForm_approval_Factory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequestForm_approval_Factory.aspx.designer.cs">
+      <DependentUpon>SampleRequestForm_approval_Factory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequestform_approval_hq.aspx.cs">
+      <DependentUpon>SampleRequestform_approval_hq.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequestform_approval_hq.aspx.designer.cs">
+      <DependentUpon>SampleRequestform_approval_hq.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequestForSalesEmployee.aspx.cs">
+      <DependentUpon>SampleRequestForSalesEmployee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequestForSalesEmployee.aspx.designer.cs">
+      <DependentUpon>SampleRequestForSalesEmployee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequestForSalesEmployeeApprovalList.aspx.cs">
+      <DependentUpon>SampleRequestForSalesEmployeeApprovalList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequestForSalesEmployeeApprovalList.aspx.designer.cs">
+      <DependentUpon>SampleRequestForSalesEmployeeApprovalList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequestList.aspx.cs">
+      <DependentUpon>SampleRequestList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequestList.aspx.designer.cs">
+      <DependentUpon>SampleRequestList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequestListForSalesEmployee.aspx.cs">
+      <DependentUpon>SampleRequestListForSalesEmployee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequestListForSalesEmployee.aspx.designer.cs">
+      <DependentUpon>SampleRequestListForSalesEmployee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleRequest_ViewDistribution_HQ.aspx.cs">
+      <DependentUpon>SampleRequest_ViewDistribution_HQ.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleRequest_ViewDistribution_HQ.aspx.designer.cs">
+      <DependentUpon>SampleRequest_ViewDistribution_HQ.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SampleUsed_SampleReqForSE.aspx.cs">
+      <DependentUpon>SampleUsed_SampleReqForSE.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SampleUsed_SampleReqForSE.aspx.designer.cs">
+      <DependentUpon>SampleUsed_SampleReqForSE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Schemes.aspx.cs">
+      <DependentUpon>Schemes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Schemes.aspx.designer.cs">
+      <DependentUpon>Schemes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SchemesList.aspx.cs">
+      <DependentUpon>SchemesList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SchemesList.aspx.designer.cs">
+      <DependentUpon>SchemesList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SecondaryInvoiceDoc.aspx.cs">
+      <DependentUpon>SecondaryInvoiceDoc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SecondaryInvoiceDoc.aspx.designer.cs">
+      <DependentUpon>SecondaryInvoiceDoc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SEGMENT.aspx.cs">
+      <DependentUpon>SEGMENT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SEGMENT.aspx.designer.cs">
+      <DependentUpon>SEGMENT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SEGMENT2.aspx.cs">
+      <DependentUpon>SEGMENT2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SEGMENT2.aspx.designer.cs">
+      <DependentUpon>SEGMENT2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SegmentWiseSecondarySaleAnalysisReport1.aspx.cs">
+      <DependentUpon>SegmentWiseSecondarySaleAnalysisReport1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SegmentWiseSecondarySaleAnalysisReport1.aspx.designer.cs">
+      <DependentUpon>SegmentWiseSecondarySaleAnalysisReport1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SegmentWiseSecondarySaleAnalysisReport2.aspx.cs">
+      <DependentUpon>SegmentWiseSecondarySaleAnalysisReport2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SegmentWiseSecondarySaleAnalysisReport2.aspx.designer.cs">
+      <DependentUpon>SegmentWiseSecondarySaleAnalysisReport2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ShipToList.aspx.cs">
+      <DependentUpon>ShipToList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ShipToList.aspx.designer.cs">
+      <DependentUpon>ShipToList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ShipToMaster.aspx.cs">
+      <DependentUpon>ShipToMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ShipToMaster.aspx.designer.cs">
+      <DependentUpon>ShipToMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SoBillingTest.aspx.cs">
+      <DependentUpon>SoBillingTest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SoBillingTest.aspx.designer.cs">
+      <DependentUpon>SoBillingTest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SOInstrumentAmount.aspx.cs">
+      <DependentUpon>SOInstrumentAmount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SOInstrumentAmount.aspx.designer.cs">
+      <DependentUpon>SOInstrumentAmount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SOPacking.aspx.cs">
+      <DependentUpon>SOPacking.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SOPacking.aspx.designer.cs">
+      <DependentUpon>SOPacking.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SOPayment.aspx.cs">
+      <DependentUpon>SOPayment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SOPayment.aspx.designer.cs">
+      <DependentUpon>SOPayment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SOPriceDetermination.aspx.cs">
+      <DependentUpon>SOPriceDetermination.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SOPriceDetermination.aspx.designer.cs">
+      <DependentUpon>SOPriceDetermination.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SOUpload.aspx.cs">
+      <DependentUpon>SOUpload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SOUpload.aspx.designer.cs">
+      <DependentUpon>SOUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StateMaster.aspx.cs">
+      <DependentUpon>StateMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StateMaster.aspx.designer.cs">
+      <DependentUpon>StateMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StateRegionMapping.aspx.cs">
+      <DependentUpon>StateRegionMapping.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StateRegionMapping.aspx.designer.cs">
+      <DependentUpon>StateRegionMapping.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockAndSalesForDealers.aspx.cs">
+      <DependentUpon>StockAndSalesForDealers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockAndSalesForDealers.aspx.designer.cs">
+      <DependentUpon>StockAndSalesForDealers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockAndSalesReport.aspx.cs">
+      <DependentUpon>StockAndSalesReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockAndSalesReport.aspx.designer.cs">
+      <DependentUpon>StockAndSalesReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDisplay.aspx.cs">
+      <DependentUpon>StockDisplay.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDisplay.aspx.designer.cs">
+      <DependentUpon>StockDisplay.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDispositionApprovalNew.aspx.cs">
+      <DependentUpon>StockDispositionApprovalNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDispositionApprovalNew.aspx.designer.cs">
+      <DependentUpon>StockDispositionApprovalNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDispositionApprovalNewHelp.aspx.cs">
+      <DependentUpon>StockDispositionApprovalNewHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDispositionApprovalNewHelp.aspx.designer.cs">
+      <DependentUpon>StockDispositionApprovalNewHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDispositionForm_BackOffice.aspx.cs">
+      <DependentUpon>StockDispositionForm_BackOffice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDispositionForm_BackOffice.aspx.designer.cs">
+      <DependentUpon>StockDispositionForm_BackOffice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDispositionHelp.aspx.cs">
+      <DependentUpon>StockDispositionHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDispositionHelp.aspx.designer.cs">
+      <DependentUpon>StockDispositionHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDispositionRequest.aspx.cs">
+      <DependentUpon>StockDispositionRequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDispositionRequest.aspx.designer.cs">
+      <DependentUpon>StockDispositionRequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDispositionRequestForm.aspx.cs">
+      <DependentUpon>StockDispositionRequestForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDispositionRequestForm.aspx.designer.cs">
+      <DependentUpon>StockDispositionRequestForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDispositionRequestList.aspx.cs">
+      <DependentUpon>StockDispositionRequestList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDispositionRequestList.aspx.designer.cs">
+      <DependentUpon>StockDispositionRequestList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockDistributionArrroval_BackOffice.aspx.cs">
+      <DependentUpon>StockDistributionArrroval_BackOffice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockDistributionArrroval_BackOffice.aspx.designer.cs">
+      <DependentUpon>StockDistributionArrroval_BackOffice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockListing.aspx.cs">
+      <DependentUpon>StockListing.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockListing.aspx.designer.cs">
+      <DependentUpon>StockListing.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockMovementList.aspx.cs">
+      <DependentUpon>StockMovementList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockMovementList.aspx.designer.cs">
+      <DependentUpon>StockMovementList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockMovementMaster.aspx.cs">
+      <DependentUpon>StockMovementMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockMovementMaster.aspx.designer.cs">
+      <DependentUpon>StockMovementMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockMovementReport.aspx.cs">
+      <DependentUpon>StockMovementReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockMovementReport.aspx.designer.cs">
+      <DependentUpon>StockMovementReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StockvarianceReport.aspx.cs">
+      <DependentUpon>StockvarianceReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StockvarianceReport.aspx.designer.cs">
+      <DependentUpon>StockvarianceReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StocMovementHelp.aspx.cs">
+      <DependentUpon>StocMovementHelp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="StocMovementHelp.aspx.designer.cs">
+      <DependentUpon>StocMovementHelp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SurveyCreate.aspx.cs">
+      <DependentUpon>SurveyCreate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SurveyCreate.aspx.designer.cs">
+      <DependentUpon>SurveyCreate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SurveyEdit.aspx.cs">
+      <DependentUpon>SurveyEdit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SurveyEdit.aspx.designer.cs">
+      <DependentUpon>SurveyEdit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SurveySubmit.aspx.cs">
+      <DependentUpon>SurveySubmit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SurveySubmit.aspx.designer.cs">
+      <DependentUpon>SurveySubmit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="summarydealerstestpage.aspx.cs">
+      <DependentUpon>summarydealerstestpage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="summarydealerstestpage.aspx.designer.cs">
+      <DependentUpon>summarydealerstestpage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SummaryReport.aspx.cs">
+      <DependentUpon>SummaryReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SummaryReport.aspx.designer.cs">
+      <DependentUpon>SummaryReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SummaryReport1.aspx.cs">
+      <DependentUpon>SummaryReport1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SummaryReport1.aspx.designer.cs">
+      <DependentUpon>SummaryReport1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SummaryReportForDealers.aspx.cs">
+      <DependentUpon>SummaryReportForDealers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SummaryReportForDealers.aspx.designer.cs">
+      <DependentUpon>SummaryReportForDealers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SurveyAssign.aspx.cs">
+      <DependentUpon>SurveyAssign.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SurveyAssign.aspx.designer.cs">
+      <DependentUpon>SurveyAssign.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SurveyDisplay.aspx.cs">
+      <DependentUpon>SurveyDisplay.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SurveyDisplay.aspx.designer.cs">
+      <DependentUpon>SurveyDisplay.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SurveyList.aspx.cs">
+      <DependentUpon>SurveyList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SurveyList.aspx.designer.cs">
+      <DependentUpon>SurveyList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SurveyManagement.aspx.cs">
+      <DependentUpon>SurveyManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SurveyManagement.aspx.designer.cs">
+      <DependentUpon>SurveyManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TargetCountReport.aspx.cs">
+      <DependentUpon>TargetCountReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TargetCountReport.aspx.designer.cs">
+      <DependentUpon>TargetCountReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TaskList.aspx.cs">
+      <DependentUpon>TaskList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TaskList.aspx.designer.cs">
+      <DependentUpon>TaskList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TaskManagement.aspx.cs">
+      <DependentUpon>TaskManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TaskManagement.aspx.designer.cs">
+      <DependentUpon>TaskManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Tasks.aspx.cs">
+      <DependentUpon>Tasks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Tasks.aspx.designer.cs">
+      <DependentUpon>Tasks.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TaxTypeMaster.aspx.cs">
+      <DependentUpon>TaxTypeMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TaxTypeMaster.aspx.designer.cs">
+      <DependentUpon>TaxTypeMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TermsandConditions.aspx.cs">
+      <DependentUpon>TermsandConditions.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TermsandConditions.aspx.designer.cs">
+      <DependentUpon>TermsandConditions.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Test.aspx.cs">
+      <DependentUpon>Test.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Test.aspx.designer.cs">
+      <DependentUpon>Test.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="testBasicPrice.aspx.cs">
+      <DependentUpon>testBasicPrice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="testBasicPrice.aspx.designer.cs">
+      <DependentUpon>testBasicPrice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="testbasicSalesPrice.aspx.cs">
+      <DependentUpon>testbasicSalesPrice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="testbasicSalesPrice.aspx.designer.cs">
+      <DependentUpon>testbasicSalesPrice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TestFreightMasterList.aspx.cs">
+      <DependentUpon>TestFreightMasterList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TestFreightMasterList.aspx.designer.cs">
+      <DependentUpon>TestFreightMasterList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TestMRPList.aspx.cs">
+      <DependentUpon>TestMRPList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TestMRPList.aspx.designer.cs">
+      <DependentUpon>TestMRPList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="testSummary.aspx.cs">
+      <DependentUpon>testSummary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="testSummary.aspx.designer.cs">
+      <DependentUpon>testSummary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourLimits.aspx.cs">
+      <DependentUpon>TourLimits.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourLimits.aspx.designer.cs">
+      <DependentUpon>TourLimits.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourPlan.aspx.cs">
+      <DependentUpon>TourPlan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourPlan.aspx.designer.cs">
+      <DependentUpon>TourPlan.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourPlanApproval.aspx.cs">
+      <DependentUpon>TourPlanApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourPlanApproval.aspx.designer.cs">
+      <DependentUpon>TourPlanApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourPlanApprovalList.aspx.cs">
+      <DependentUpon>TourPlanApprovalList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourPlanApprovalList.aspx.designer.cs">
+      <DependentUpon>TourPlanApprovalList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourPlanList.aspx.cs">
+      <DependentUpon>TourPlanList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourPlanList.aspx.designer.cs">
+      <DependentUpon>TourPlanList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourPlanMonthly.aspx.cs">
+      <DependentUpon>TourPlanMonthly.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourPlanMonthly.aspx.designer.cs">
+      <DependentUpon>TourPlanMonthly.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourPlanWeekly.aspx.cs">
+      <DependentUpon>TourPlanWeekly.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourPlanWeekly.aspx.designer.cs">
+      <DependentUpon>TourPlanWeekly.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TourType.aspx.cs">
+      <DependentUpon>TourType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TourType.aspx.designer.cs">
+      <DependentUpon>TourType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TransportType.aspx.cs">
+      <DependentUpon>TransportType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TransportType.aspx.designer.cs">
+      <DependentUpon>TransportType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UOMConversion.aspx.cs">
+      <DependentUpon>UOMConversion.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UOMConversion.aspx.designer.cs">
+      <DependentUpon>UOMConversion.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UOMMaster.aspx.cs">
+      <DependentUpon>UOMMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UOMMaster.aspx.designer.cs">
+      <DependentUpon>UOMMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateSettlement.aspx.cs">
+      <DependentUpon>UpdateSettlement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UpdateSettlement.aspx.designer.cs">
+      <DependentUpon>UpdateSettlement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UploadDownload.aspx.cs">
+      <DependentUpon>UploadDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UploadDownload.aspx.designer.cs">
+      <DependentUpon>UploadDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UploadSalesOrder.aspx.cs">
+      <DependentUpon>UploadSalesOrder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UploadSalesOrder.aspx.designer.cs">
+      <DependentUpon>UploadSalesOrder.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrlExpenseFood.ascx.cs">
+      <DependentUpon>ctrlExpenseFood.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrlExpenseFood.ascx.designer.cs">
+      <DependentUpon>ctrlExpenseFood.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\CtrlExpenseGrid.ascx.cs">
+      <DependentUpon>CtrlExpenseGrid.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\CtrlExpenseGrid.ascx.designer.cs">
+      <DependentUpon>CtrlExpenseGrid.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrlExpenselodging.ascx.cs">
+      <DependentUpon>ctrlExpenselodging.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrlExpenselodging.ascx.designer.cs">
+      <DependentUpon>ctrlExpenselodging.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrlExpeseOther.ascx.cs">
+      <DependentUpon>ctrlExpeseOther.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrlExpeseOther.ascx.designer.cs">
+      <DependentUpon>ctrlExpeseOther.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrlMyMenu.ascx.cs">
+      <DependentUpon>ctrlMyMenu.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrlMyMenu.ascx.designer.cs">
+      <DependentUpon>ctrlMyMenu.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\CtrlNotification.ascx.cs">
+      <DependentUpon>CtrlNotification.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\CtrlNotification.ascx.designer.cs">
+      <DependentUpon>CtrlNotification.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\CtrlSchemeGrid.ascx.cs">
+      <DependentUpon>CtrlSchemeGrid.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\CtrlSchemeGrid.ascx.designer.cs">
+      <DependentUpon>CtrlSchemeGrid.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\CtrlStateSchemeGrid.ascx.cs">
+      <DependentUpon>CtrlStateSchemeGrid.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\CtrlStateSchemeGrid.ascx.designer.cs">
+      <DependentUpon>CtrlStateSchemeGrid.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\UCPacking.ascx.cs">
+      <DependentUpon>UCPacking.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\UCPacking.ascx.designer.cs">
+      <DependentUpon>UCPacking.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uscMsgBox.ascx.cs">
+      <DependentUpon>uscMsgBox.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\uscMsgBox.ascx.designer.cs">
+      <DependentUpon>uscMsgBox.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserlogDetails.aspx.cs">
+      <DependentUpon>UserlogDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserlogDetails.aspx.designer.cs">
+      <DependentUpon>UserlogDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserMaster.aspx.cs">
+      <DependentUpon>UserMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserMaster.aspx.designer.cs">
+      <DependentUpon>UserMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewModel\ApplicationWrapper.cs" />
+    <Compile Include="ViewModel\BaseUI.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewModel\CustomerMasterViewModel.cs" />
+    <Compile Include="ViewModel\ForecastViewModel.cs" />
+    <Compile Include="ViewModel\ManagePayment.cs" />
+    <Compile Include="ViewModel\PurchaseMastereBase.cs" />
+    <Compile Include="ViewModel\SessionWrapper.cs" />
+    <Compile Include="WareHouseMaster.aspx.cs">
+      <DependentUpon>WareHouseMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WareHouseMaster.aspx.designer.cs">
+      <DependentUpon>WareHouseMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm1.aspx.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm1.aspx.designer.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm2.aspx.cs">
+      <DependentUpon>WebForm2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm2.aspx.designer.cs">
+      <DependentUpon>WebForm2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm3.aspx.cs">
+      <DependentUpon>WebForm3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm3.aspx.designer.cs">
+      <DependentUpon>WebForm3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm4.aspx.cs">
+      <DependentUpon>WebForm4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm4.aspx.designer.cs">
+      <DependentUpon>WebForm4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm5.aspx.cs">
+      <DependentUpon>WebForm5.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm5.aspx.designer.cs">
+      <DependentUpon>WebForm5.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm6.aspx.cs">
+      <DependentUpon>WebForm6.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm6.aspx.designer.cs">
+      <DependentUpon>WebForm6.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebViewHandler.ashx.cs">
+      <DependentUpon>WebViewHandler.ashx</DependentUpon>
+    </Compile>
+    <Compile Include="WeekWiseSplit.aspx.cs">
+      <DependentUpon>WeekWiseSplit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WeekWiseSplit.aspx.designer.cs">
+      <DependentUpon>WeekWiseSplit.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Handlers\Handlers.ashx" />
+    <Content Include="CEMS.master" />
+    <Content Include="composer.json" />
+    <Content Include="obj\Debug\CEMS.WebView.csprojResolveAssemblyReference.cache" />
+    <Content Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <Content Include="packages.config" />
+    <Content Include="js\bootstrap-datepicker\less\datepicker.less" />
+    <Content Include="js\bootstrap-daterangepicker\README.md" />
+    <Content Include="js\flot-chart\API.md" />
+    <Content Include="js\flot-chart\build.log" />
+    <Content Include="js\flot-chart\CONTRIBUTING.md" />
+    <Content Include="js\flot-chart\FAQ.md" />
+    <Content Include="js\flot-chart\Makefile" />
+    <Content Include="js\flot-chart\NEWS.md" />
+    <Content Include="js\flot-chart\PLUGINS.md" />
+    <Content Include="js\flot-chart\README.md" />
+    <Content Include="js\iCheck\README.md" />
+    <Content Include="js\jquery-multi-select\.gitignore" />
+    <Content Include="js\morris-chart\.gitignore" />
+    <Content Include="fonts\custom-ico-fonts\custom-ico-font.eot" />
+    <Content Include="fonts\custom-ico-fonts\custom-ico-font.ttf" />
+    <Content Include="fonts\custom-ico-fonts\custom-ico-font.woff" />
+    <Content Include="fonts\fonts\fontawesome-webfont.eot" />
+    <Content Include="fonts\fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\fonts\fontawesome-webfont.woff" />
+    <Content Include="fonts\fonts\fontawesome-webfont.woff2" />
+    <Content Include="fonts\fonts\FontAwesome.otf" />
+    <Content Include="fonts\Material-Design-Icons.eot" />
+    <Content Include="fonts\Material-Design-Icons.ttf" />
+    <Content Include="fonts\Material-Design-Icons.woff" />
+    <Content Include="fonts\Material-Design-Icons.woff2" />
+    <Content Include="LeaveApplication\41.2 LeaveManagement.pdf" />
+    <Content Include="ExpenseManagementPDF\ExpenseManagement.pdf" />
+    <Content Include="UserManualPDF\1.1 Create Purchase Order.pdf" />
+    <Content Include="UserManualPDF\1.2 Payment Notification.pdf" />
+    <Content Include="UserManualPDF\1.3 Goods Receipt.pdf" />
+    <Content Include="UserManualPDF\2.1 Stock Disposition.pdf" />
+    <Content Include="UserManualPDF\2.2 Stock Movement.pdf" />
+    <Content Include="UserManualPDF\3.1 Physical Inventory.pdf" />
+    <Content Include="UserManualPDF\3.2 Physical Inventory Count.pdf" />
+    <Content Include="UserManualPDF\4.1 Sales Order.pdf" />
+    <Content Include="UserManualPDF\4.2 Sales Billing.pdf" />
+    <Content Include="UserManualPDF\4.3 Quick Sale.pdf" />
+    <Content Include="UserManualPDF\4.4 A R Payment.pdf" />
+    <Content Include="UserManualPDF\41.1 Expense Management.pdf" />
+    <Content Include="UserManualPDF\41.2 Leave Management.pdf" />
+    <Content Include="UserManualPDF\5.1 Dealer Discount Matrix.pdf" />
+    <Content Include="UserManualPDF\6.1 Basic Sales Price for Customers.pdf" />
+    <Content Include="UserManualPDF\9.1 Stock Disposition Approval.pdf" />
+    <Content Include="UserManualPDF\9.2 Physical Inventory Approval.pdf" />
+    <Content Include="fonts\fonts\proximanova-black-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-black-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-black-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-bold-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-bold-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-bold-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-boldit-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-boldit-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-boldit-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-extrabold-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-extrabold-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-extrabold-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-light-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-light-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-light-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-lightitalic-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-lightitalic-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-lightitalic-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-regitalic-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-regitalic-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-regitalic-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-regular-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-regular-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-regular-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-regularitalic-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-regularitalic-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-regularitalic-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-semibold-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-semibold-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-semibold-webfont.woff" />
+    <Content Include="fonts\fonts\proximanova-semibolditalic-webfont.eot" />
+    <Content Include="fonts\fonts\proximanova-semibolditalic-webfont.ttf" />
+    <Content Include="fonts\fonts\proximanova-semibolditalic-webfont.woff" />
+    <Content Include="Script\angular-resource.min.js.map" />
+    <Content Include="Script\angular-route.min.js.map" />
+    <Content Include="Script\angular.min.js.map" />
+    <Content Include="bin\CEMS.WebView.dll.config" />
+    <Content Include="fonts\FontAwesome.otf" />
+    <Content Include="fonts\fontawesome-webfont.woff2" />
+    <Content Include="fonts\fontawesome-webfont.woff" />
+    <Content Include="fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\fontawesome-webfont.eot" />
+    <Content Include="Content\font-awesome.css.map" />
+    <Content Include="App_TakeSurvey\AppConstants.js.map" />
+    <Content Include="App_TakeSurvey\CemsApp.js.map" />
+    <Content Include="App_TakeSurvey\CemsApp.Route.js.map" />
+    <Content Include="App_TakeSurvey\Constants.js.map" />
+    <Content Include="App_TakeSurvey\Contracts\CommonContracts.js.map" />
+    <Content Include="App_TakeSurvey\Contracts\HttpFactoryContracts.js.map" />
+    <Content Include="App_TakeSurvey\Contracts\Survey\SurveyContracts.js.map" />
+    <Content Include="App_TakeSurvey\Controllers\Survey\SurveyControllers.js.map" />
+    <Content Include="App_TakeSurvey\Model\Survey\SurveyModels.js.map" />
+    <Content Include="App_TakeSurvey\Services\AsyncHttpFactory.js.map" />
+    <Content Include="App_TakeSurvey\Services\CommonServices.js.map" />
+    <Content Include="App_TakeSurvey\Services\Survey\SurveyService.js.map" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <Content Include="Web.sitemap" />
+    <Content Include="WebViewHandler.ashx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CEMS.DTO\CEMS.DTO.csproj">
+      <Project>{308901d9-9950-4359-ba16-675bb25aa11d}</Project>
+      <Name>CEMS.DTO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CEMS.IPresenter\CEMS.IPresenter.csproj">
+      <Project>{331fea35-4d9f-4c4f-8082-3c41d259587c}</Project>
+      <Name>CEMS.IPresenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CEMS.Presenter.Resolver\CEMS.Presenter.Resolver.csproj">
+      <Project>{7f248681-4a7d-4cfd-8921-3cdc236cd71e}</Project>
+      <Name>CEMS.Presenter.Resolver</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataAccess\CEMS.DataAccess.csproj">
+      <Project>{fe99fc09-34b0-4652-a93d-0ee3f3a96fc9}</Project>
+      <Name>CEMS.DataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IDataAccess\CEMS.IDataAccess.csproj">
+      <Project>{f99d7d9b-66bf-4230-8269-47cea835a23d}</Project>
+      <Name>CEMS.IDataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utility\CEMS.Utility.csproj">
+      <Project>{1a98bd05-3171-48f9-8c49-c6a64b459064}</Project>
+      <Name>CEMS.Utility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Code\" />
+    <Folder Include="App_Themes\bin\" />
+    <Folder Include="CaseImage\" />
+    <Folder Include="ConcernImages\" />
+    <Folder Include="CSS\bootstrap-slider\" />
+    <Folder Include="CSS\bootstrap-wysihtml5\" />
+    <Folder Include="CSS\colorpicker\" />
+    <Folder Include="CSS\datatables\images\" />
+    <Folder Include="CSS\daterangepicker\" />
+    <Folder Include="CSS\iCheck\flat\" />
+    <Folder Include="CSS\iCheck\futurico\" />
+    <Folder Include="CSS\iCheck\line\" />
+    <Folder Include="CSS\iCheck\minimal\" />
+    <Folder Include="CSS\iCheck\polaris\" />
+    <Folder Include="CSS\iCheck\square\" />
+    <Folder Include="CSS\images\" />
+    <Folder Include="CSS\ionslider\" />
+    <Folder Include="CSS\jvectormap\" />
+    <Folder Include="CSS\morris\" />
+    <Folder Include="CSS\timepicker\" />
+    <Folder Include="ExcelTemplates\" />
+    <Folder Include="ExpenceImage\" />
+    <Folder Include="FileUploadForTasks\" />
+    <Folder Include="FileUpload\" />
+    <Folder Include="js\AdminLTE\" />
+    <Folder Include="js\plugins\bootstrap-slider\" />
+    <Folder Include="js\plugins\bootstrap-wysihtml5\" />
+    <Folder Include="js\plugins\colorpicker\" />
+    <Folder Include="js\plugins\datatables\" />
+    <Folder Include="js\plugins\datepicker\locales\" />
+    <Folder Include="js\plugins\daterangepicker\" />
+    <Folder Include="js\plugins\flot\" />
+    <Folder Include="js\plugins\iCheck\" />
+    <Folder Include="js\plugins\input-mask\phone-codes\" />
+    <Folder Include="js\plugins\ionslider\" />
+    <Folder Include="js\plugins\jqueryKnob\" />
+    <Folder Include="js\plugins\jvectormap\" />
+    <Folder Include="js\plugins\misc\" />
+    <Folder Include="js\plugins\morris\" />
+    <Folder Include="js\plugins\slimScroll\" />
+    <Folder Include="js\plugins\sparkline\" />
+    <Folder Include="js\plugins\timepicker\" />
+    <Folder Include="MFPLNewsImages\" />
+    <Folder Include="MFPLNewsVideo\" />
+    <Folder Include="obj\Debug\TempPE\" />
+    <Folder Include="PDF\Credit Memo\" />
+    <Folder Include="PDF\Customer Return\" />
+    <Folder Include="PDF\Debit Memo\" />
+    <Folder Include="PDF\Quick Sale Invoice\" />
+    <Folder Include="PDF\Sales Order Billing\" />
+    <Folder Include="Properties\PublishProfiles\" />
+    <Folder Include="psd\" />
+    <Folder Include="Reports\" />
+    <Folder Include="Service References\" />
+    <Folder Include="Uploads\" />
+    <Folder Include="userexports\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>4</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="MSDAOSP">
+      <Guid>{E0E270C2-C0BE-11D0-8FE4-00A0C90A6341}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>5</VersionMinor>
+      <Lcid>1033</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="MSDASC">
+      <Guid>{2206CEB0-19C1-11D1-89E0-00C04FD7A829}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="MSORUNLib">
+      <Guid>{B35FBDE9-7042-11D3-9C0F-00C04F72DD5F}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="otkloadr">
+      <Guid>{C04E4E5E-89E6-43C0-92BD-D3F2C7FBA5C4}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <TypeScriptCompile Include="App\CemsApp.Route.ts" />
+    <TypeScriptCompile Include="App\CemsApp.ts" />
+    <TypeScriptCompile Include="App\Constants.ts" />
+    <TypeScriptCompile Include="App\Contracts\CommonContracts.ts" />
+    <TypeScriptCompile Include="App\Contracts\HttpFactoryContracts.ts" />
+    <TypeScriptCompile Include="App\Contracts\Survey\SurveyContracts.ts" />
+    <TypeScriptCompile Include="App\Controllers\Survey\SurveyControllers.ts" />
+    <TypeScriptCompile Include="App\Model\Survey\SurveyModels.ts" />
+    <TypeScriptCompile Include="App\Services\AsyncHttpFactory.ts" />
+    <TypeScriptCompile Include="App\Services\CommonServices.ts" />
+    <TypeScriptCompile Include="App\Services\Survey\SurveyService.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\CemsApp.Route.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\CemsApp.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Constants.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Contracts\CommonContracts.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Contracts\HttpFactoryContracts.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Contracts\Survey\SurveyContracts.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Controllers\Survey\SurveyControllers.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Model\Survey\SurveyModels.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Services\AsyncHttpFactory.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Services\CommonServices.ts" />
+    <TypeScriptCompile Include="App_TakeSurvey\Services\Survey\SurveyService.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-animate.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-component-router.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-cookies.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-mocks.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-resource.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-route.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-sanitize.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular-ui-router.d.ts" />
+    <TypeScriptCompile Include="Script\typings\angularjs\angular.d.ts" />
+    <TypeScriptCompile Include="Script\typings\jquery\jquery.d.ts" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets')" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <SaveServerSettingsInUserFile>True</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

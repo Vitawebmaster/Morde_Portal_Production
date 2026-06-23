@@ -1,0 +1,174 @@
+﻿<div class="wrapper" ng-controller="CemsAppModuletakeSurvey.SurveyControllerstakeSurvey.TakeSurveyControllertakeSurvey as vm">
+    <!-- Survey view page start -->
+    <div class="row">
+        <div class="col-md-12">
+            <section class="panel">
+                <header class="panel-heading" style="font-size:20px">
+                    Survey Name:&nbsp;{{SurveyData.SurveyName}}
+                </header>
+               
+        <div class="panel-body" style="margin-left: 20px;">
+            <form class="col-md-12" name="Form" novalidate>
+                <div ng-repeat="question in SurveyData.SurveyQuestion" ng-init="questionNo = $parent.questionNo; $parent.questionNo=$parent.questionNo+1;">
+                    <ng-form name="nestedform">
+                        <div class="row">
+                            <div ng-if="question.IsMandotry" class="col-md-12">
+                                <div class="row">
+                                    <h4><label><strong>{{questionNo}}.&nbsp;{{question.Question}}</strong></label></h4>
+                                </div>
+                            </div>
+                            <div ng-if="!question.IsMandotry" class="col-md-12">
+                                <div class="row" ng-init="questionNo=questionNo+1">
+                                    <h4><label><strong>{{questionNo}}.&nbsp;{{question.Question}}</strong></label></h4>
+                                </div>
+                            </div>
+                        </div>
+                      
+                        <div class="row">
+                            <div ng-if="question.QuestionTemplateRadioCheckboxes!==null">
+                                <div ng-repeat="control in question.QuestionTemplateRadioCheckboxes">
+                                    <div ng-if="control.IsControlTypeGrid">
+                                        <div ng-if="control.GridDataType==='ROW'"  class="row"><!--ng-if="control.GridDataType==='ROW'"-->
+                                            <div class="col-md-4" ng-if="question.ControlID===3">
+                                                <div class="form-group">
+                                                    <div class="divbody">
+                                                        <input type="radio" class="radio-custom" id="{{control.Id}}" name="{{question.ID}}" ng-model="vm.multiOptions[{{control.Id'}}]" ng-value="false" ng-required="!vm.multiOptions[control.Id]" />
+                                                        <!--<span class="error" ng-show="nestedform.{{vm.multiOptions[control.Id]}}.$touched && nestedform.{{vm.multiOptions[control.Id]}}.$invalid">{{control.Title}} required.</span>-->
+                                                        <label class="radio-custom-label" for="{{control.Id}}"><strong>{{control.Title}}</strong></label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4" ng-if="question.ControlID===5">
+                                                <div class="form-group">
+                                                    <div class="divbody">
+                                                        <input type="checkbox" class="checkbox-custom" id="{{control.Id}}" name="{{question.ID}}" ng-model="vm.multiOptions[control.Id]" ng-required="!vm.multiOptions[control.Id]" ng-value="false" />
+                                                        <!--<span class="error" ng-show="nestedform.vm.multiOptions[control.Id].$touched && nestedform.vm.multiOptions[control.Id].$invalid">{{control.Title}} required.</span>-->
+                                                        <label class="checkbox-custom-label" for="{{control.Id}}"><strong>{{control.Title}}</strong></label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                       
+                                    </div>
+                                    <div ng-if="!control.IsControlTypeGrid" class="row"><!--ng-if="!control.IsControlTypeGrid"-->
+                                        <div class="col-md-4" ng-if="question.ControlID===3">
+                                            <div class="form-group">
+                                                <div class="divbody">
+                                                    <input type="radio" class="radio-custom" id="{{control.Id}}" name="{{question.ID}}" ng-model="vm.multiOptions[control.Id]" ng-required="!vm.multiOptions[control.Id]" ng-value="false" />
+                                                    <!--<span class="error" ng-show="nestedform.vm.multiOptions[control.Id].$touched && nestedform.vm.multiOptions[control.Id].$invalid">{{control.Title}} required.</span>-->
+                                                    <label class="radio-custom-label" for="{{control.Id}}"><strong>{{control.Title}}</strong></label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4" ng-if="question.ControlID===5">
+                                            <div class="form-group">
+                                                <div class="divbody">
+                                                    <input type="checkbox" class="checkbox-custom" id="{{control.Id}}" name="{{question.ID}}" ng-model="vm.multiOptions[control.Id]" ng-required="!vm.multiOptions[control.Id]" ng-value="false" />
+                                                    <!--<span class="error" ng-show="nestedform.vm.multiOptions[control.Id].$touched && nestedform.vm.multiOptions[control.Id].$invalid">{{control.Title}} required.</span>-->
+                                                    <label class="checkbox-custom-label" for="{{control.Id}}"><strong>{{control.Title}}</strong></label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4" ng-if="question.ControlID===4">
+                                            <div class="form-group">
+                                                <div class="divbody">
+                                                    <input type="radio" class="radio-custom" id="{{control.Id}}" name="{{question.ID}}" ng-model="vm.multiOptions[control.Id]" ng-required="!vm.multiOptions[control.Id]" ng-value="false" />
+                                                    <!--<span class="error" ng-show="nestedform.vm.multiOptions[control.Id].$touched && nestedform.vm.multiOptions[control.Id].$invalid">{{control.Title}} required.</span>-->
+                                                    <label class="radio-custom-label" for="{{control.Id}}"><strong>{{control.Title}}</strong></label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4" ng-if="question.ControlID===6">
+                                            <div class="form-group">
+                                                <div class="divbody">
+                                                    <input type="checkbox" class="checkbox-custom" id="{{control.Id}}" name="{{question.ID}}" ng-model="vm.multiOptions[control.Id]" ng-required="!vm.multiOptions[control.Id]" ng-value="false" />
+                                                    <!--<span class="error" ng-show="nestedform.vm.multiOptions[control.Id].$touched && nestedform.vm.multiOptions[control.Id].$invalid">{{control.Title}} required.</span>-->
+                                                    <label class="checkbox-custom-label" for="{{control.Id}}"><strong>{{control.Title}}</strong></label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div ng-if="question.QuestionTemplateDDMultiSels!==null" class="row">
+                                <div class="col-md-4">
+                                    <div class="form-group">
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <label><strong>Your answer</strong></label>
+                                            </div>
+                                            <div class="col-md-8">
+                                                <select class="dropdown" ng-options="control.Id as control.Name for control in question.QuestionTemplateDDMultiSels" ng-model="vm.multichoice" ng-required="!vm.multichoice" name="question.ID" ng-value="false">
+                                                    <option value="">Select Answer</option>
+                                                </select>
+                                                <span class="error" ng-show="nestedform.vm.multichoice.$touched && nestedform.vm.multichoice.$invalid">please select an answer.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div ng-if="question.QuestionTemplateTextboxMultitexts!==null">
+                                <div ng-repeat="control in question.QuestionTemplateTextboxMultitexts" ng-init="controlNo = $parent.controlNo; $parent.controlNo=$parent.controlNo+1;">
+                                    <div ng-init="controlNo=controlNo+1">
+                                        <div ng-if="control.IsMultilineTextBox">
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <div class="form-group">
+                                                        <div class="row">
+                                                            <div class="col-md-4">
+                                                                <label><strong>Answer {{controlNo}}</strong></label>
+                                                            </div>
+                                                            <div class="col-md-8">
+                                                                <textarea class="form-control" name="textboxmultiline" ng-model="vm.multiOptions[control.Id]" ng-required="!vm.multiOptions[control.Id]"></textarea>
+                                                                <div ng-if="question.IsMandotry">
+                                                                    <span class="error" ng-show="nestedform.textboxmultiline.$touched && nestedform.textboxmultiline.$invalid">Answer {{controlNo}} is required.</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ro"></div>
+                                        <div ng-if="!control.IsMultilineTextBox">
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <div class="form-group">
+                                                        <div class="row">
+                                                            <div class="col-md-4">
+                                                                <label><strong>Answer {{controlNo}}</strong></label>
+                                                            </div>
+                                                            <div class="col-md-8">
+                                                                <input type="text" class="form-control" name="textbox" ng-model="vm.multiOptions[control.Id]" ng-required="!vm.multiOptions[control.Id]" />
+                                                                <div ng-if="question.IsMandotry">
+                                                                    <span class="error" ng-show="nestedform.textbox.$touched && nestedform.textbox.$invalid">Answer {{controlNo}} is required.</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </ng-form>
+                    <hr />
+                </div>
+                <div class="row" >
+                    <div class="col-md-10"></div>
+                    <div class="col-md-2 hidden">
+                        <span>
+                            <input type="submit" class="btn btn-primary hidden" ng-click="vm.save();" value="Submit" />
+                        </span>
+                    </div>
+                </div>
+            </form>
+           <div class="loading-spiner-holder pull-right" style="margin-right: 498px;" data-loading><div class="loading-spiner"><img src="../images/loading_image.gif" /></div></div>
+        </div>
+        </section>
+    </div>
+    </div>
+</div>

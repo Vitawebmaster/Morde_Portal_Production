@@ -1,0 +1,458 @@
+﻿        <!--body wrapper start-->
+<div class="wrapper">
+    <!-- Customer Feedback  form start -->
+    <div class="row">
+        <div class="col-md-12">
+            <section class="panel" ng-controller="CemsAppModule.SurveyControllers.SurveyHeaderEditController as vm">
+                <header class="panel-heading" style="font-size:20px">
+                    Header Data
+                    <span class="tools pull-right">
+                        <!-- <button class="btn btn-primary" type="button" onClick="window.location.href='Assign.html'" >Assign To</button> -->
+                        <!--<button class="btn btn-primary" type="button" onClick="window.location.href='CustomerFeedback.html'" >Create</button>-->
+                        <br />
+                    </span>
+                </header>
+                <form name="SurveyForm" class="form" novalidate>
+                    <div class="panel-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <h5><label class="required"><strong>Survey Name</strong></label></h5>
+                                    <input type="text" class="form-control" name="SurveyName" placeholder="Enter Survey Name" ng-model="surveyHeader.SurveyName" required>
+                                    <span class="error" ng-if="SurveyForm.SurveyName.$touched && SurveyForm.SurveyName.$invalid">The Survey Name is required.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3" style="margin-top: -5px;">
+                                <div class="form-group">
+                                    <br />
+                                    <label><strong>Start Date</strong></label>
+                                    <input type="date" class="form-control" name="StartDate" placeholder="Enter Created Date" ng-model="surveyHeader.StartDate">
+
+                                </div>
+                            </div>
+                            <div class="col-md-3" style="margin-top: -5px;">
+                                <div class="form-group">
+                                    <br />
+                                    <label><strong>End Date</strong></label>
+                                    <input type="date" class="form-control" name="EndDate" placeholder="Enter End Date" ng-model="surveyHeader.EndDate">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label><strong>Details</strong></label>&nbsp;
+                                    <textarea id="txtDetails" class="form-control" ng-model="surveyHeader.Details"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <!--<button class="btn btn-primary pull-right" type="button" onClick="window.location.href=' .html'" >save</button>-->
+                            <!-- <button class="btn btn-primary" type="button" onClick="window.location.href='Assign.html'" >Assign To</button> -->
+                            <!--<div class="col-md-1">
+                    <span class="pull-right"><a class="btn btn-primary" ui-sref="takeSurvey">Take Survey</a></span>
+                </div>-->
+                            <div class="col-md-10">
+
+                            </div>
+                            <div class="col-md-1">
+                                <span class="pull-right">
+                                    <a class="btn btn-primary" ng-click="vm.deleteSurveyHeader(surveyHeader.ID)">Delete</a>
+                                </span>
+                            </div>
+                            <div class="col-md-1">
+                                <span class="pull-right">
+                                    <a class="btn btn-primary" ng-click="vm.updateHeader()" style="margin-right: 18px;">Save</a>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </section>
+            <div ng-controller="CemsAppModule.SurveyControllers.SurveyQuestionController as vm">
+                <section class="panel">
+                    <header class="panel-heading" style="font-size:20px">
+                        Build Questionnaire
+                        <span class="tools pull-right">
+                            <br />
+                            <br />
+                        </span>
+                    </header>
+                    <form name="Form" class="form" ng-submit="vm.save()" novalidate>
+                        <div class="panel-body">
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <div class="form-group">
+                                        <label class="required"><strong>Control Type</strong></label>
+                                        <select ng-disabled="isEditModeEnabled" class="form-control m-bot15" ng-model="selectedSurveyControlTypeId" ng-options="options.ID as options.EnumName for options in surveyControlTypeList" ng-change="vm.updateControlTypeFlag(selectedSurveyControlTypeId)" required>
+                                            <option value="">Select Control</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="form-group">
+                                        <label class="required"><strong>Mandatory</strong></label>
+                                        <select class="form-control m-bot15" ng-model="selectedSurveyQuestionMandatoryId" ng-options="options.ID as options.value for options in surveyQuestionMandatoryList"></select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="required"><strong>Question</strong></label>
+                                        <input type="text" name="Question" ng-model="surveyQuestion.Question" id="txtDetails" class="form-control" required />
+                                        <span class="error" ng-show="Form.Question.$touched && Form.Question.$invalid">The Question is required.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div ng-if="IsMultiLineTextBox">
+                                <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addRow(selectedSurveyControlTypeId)" />
+                                <div ng-if="vm.checkNull(surveyQuestion.QuestionTemplateTextboxMultitexts)">
+                                    <table class="table table-bordered table-striped" id="dynamic-table">
+                                        <tr>
+                                            <th>
+                                                Multiline TextBox Control
+                                            </th>
+                                            <th>
+                                                Remove
+                                            </th>
+                                        </tr>
+                                        <tr ng-repeat="txtcontrols in surveyQuestion.QuestionTemplateTextboxMultitexts">
+                                            <td><textarea></textarea></td>
+                                            <td>
+                                                <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeRow(selectedSurveyControlTypeId,txtcontrols.RowCounter)" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div ng-if="IsTextBox">
+                                <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addRow(selectedSurveyControlTypeId)" />
+                                <div ng-if="vm.checkNull(surveyQuestion.QuestionTemplateTextboxMultitexts)">
+                                    <table class="table table-bordered table-striped" id="dynamic-table">
+                                        <tr>
+                                            <th>
+                                                TextBox Control
+                                            </th>
+                                            <th>
+                                                Remove
+                                            </th>
+                                        </tr>
+                                        <tr ng-repeat="txtcontrols in surveyQuestion.QuestionTemplateTextboxMultitexts">
+                                            <td><input type="text" /></td>
+                                            <td>
+                                                <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeRow(selectedSurveyControlTypeId,txtcontrols.RowCounter)" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div ng-if="IsCheckBox">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <h4><label><strong>Enter title for CheckBox</strong></label></h4>
+                                            <input type="text" class="form-control" name="Title" placeholder="Enter Checkbox Title" ng-model="vm.questionTemplateRadioCheckBoxModel.Title">
+                                        </div>
+                                    </div>
+                                </div>
+                                <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addRow(selectedSurveyControlTypeId)" />
+                                <div ng-if="vm.checkNull(surveyQuestion.QuestionTemplateRadioCheckboxes)">
+                                    <table class="table table-bordered table-striped" id="dynamic-table">
+                                        <tr>
+                                            <th>CheckBox Control</th>
+                                            <th>Title</th>
+                                            <th>
+                                                Remove
+                                            </th>
+                                        </tr>
+                                        <tr ng-repeat="txtcontrols in surveyQuestion.QuestionTemplateRadioCheckboxes">
+                                            <td><input type="checkbox" value="{{txtcontrols.Title}}" /></td>
+                                            <td>{{txtcontrols.Title}}</td>
+                                            <td>
+                                                <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeRow(selectedSurveyControlTypeId,txtcontrols.RowCounter)" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div ng-if="IsCheckBoxGrid">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <h4><label><strong>Enter title for CheckBox</strong></label></h4>
+                                            <input type="text" class="form-control" name="Title" placeholder="Enter Checkbox Title" ng-model="vm.questionTemplateRadioCheckBoxModel.Title">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <div class="form-group">
+                                            <label><strong>Grid Type</strong></label>
+                                            <select class="form-control m-bot15" name="selectedSurveyQuestionCheckBoxGridTypeId" ng-model="selectedSurveyQuestionCheckBoxGridTypeId" ng-options="options.ID as options.value for options in surveyQuestionCheckBoxGridTypeList"></select>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <div class="form-group">
+                                            <label><strong>Is ControlType Grid</strong></label>
+                                            <select class="form-control m-bot15" ng-model="selectedSurveyQuestionCheckBoxIsGridTypeId" ng-options="options.ID as options.value for options in surveyQuestionMandatoryList"></select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addRow(selectedSurveyControlTypeId)" />
+                                <div ng-if="vm.checkNull(surveyQuestion.QuestionTemplateRadioCheckboxes)">
+                                    <table class="table table-bordered table-striped" id="dynamic-table">
+                                        <tr>
+                                            <th>CheckBox Control</th>
+                                            <th>Title</th>
+                                            <th>GridType</th>
+                                            <th>Is ControlType Grid</th>
+                                            <th>
+                                                Remove
+                                            </th>
+                                        </tr>
+                                        <tr ng-repeat="txtcontrols in surveyQuestion.QuestionTemplateRadioCheckboxes">
+                                            <td><input type="checkbox" value="{{txtcontrols.Title}}" /></td>
+                                            <td>{{txtcontrols.Title}}</td>
+                                            <td>{{txtcontrols.GridDataType}}</td>
+                                            <td>{{txtcontrols.IsControlTypeGrid}}</td>
+                                            <td>
+                                                <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeRow(selectedSurveyControlTypeId,txtcontrols.RowCounter)" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <div ng-if="IsRadioButton">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <h4><label><strong>Enter title for Radio button</strong></label></h4>
+                                            <input type="text" class="form-control" name="Title" placeholder="Enter radio button Title" ng-model="vm.questionTemplateRadioCheckBoxModel.Title">
+                                        </div>
+                                    </div>
+                                </div>
+                                <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addRow(selectedSurveyControlTypeId)" />
+                                <div ng-if="vm.checkNull(surveyQuestion.QuestionTemplateRadioCheckboxes)">
+                                    <table class="table table-bordered table-striped" id="dynamic-table">
+                                        <tr>
+                                            <th>Radio Button Control</th>
+                                            <th>Title</th>
+                                            <th>
+                                                Remove
+                                            </th>
+                                        </tr>
+                                        <tr ng-repeat="txtcontrols in surveyQuestion.QuestionTemplateRadioCheckboxes">
+                                            <td><input type="radio" value="{{txtcontrols.Title}}" /></td>
+                                            <td>{{txtcontrols.Title}}</td>
+                                            <td>
+                                                <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeRow(selectedSurveyControlTypeId,txtcontrols.RowCounter)" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div ng-if="IsRadioButtonGrid">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <h4><label><strong>Enter title for Radio button</strong></label></h4>
+                                            <input type="text" class="form-control" name="Title" placeholder="Enter radio button Title" ng-model="vm.questionTemplateRadioCheckBoxModel.Title">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <div class="form-group">
+                                            <label><strong>Grid Type</strong></label>
+                                            <select class="form-control m-bot15" name="selectedSurveyQuestionCheckBoxGridTypeId" ng-model="selectedSurveyQuestionCheckBoxGridTypeId" ng-options="options.ID as options.value for options in surveyQuestionCheckBoxGridTypeList"></select>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <div class="form-group">
+                                            <label><strong>Is ControlType Grid</strong></label>
+                                            <select class="form-control m-bot15" ng-model="selectedSurveyQuestionCheckBoxIsGridTypeId" ng-options="options.ID as options.value for options in surveyQuestionMandatoryList"></select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addRow(selectedSurveyControlTypeId)" />
+                                <div ng-if="vm.checkNull(surveyQuestion.QuestionTemplateRadioCheckboxes)">
+                                    <table class="table table-bordered table-striped" id="dynamic-table">
+                                        <tr>
+                                            <th>Radio Button Control</th>
+                                            <th>Title</th>
+                                            <th>GridType</th>
+                                            <th>Is ControlType Grid</th>
+                                            <th>
+                                                Remove
+                                            </th>
+                                        </tr>
+                                        <tr ng-repeat="txtcontrols in surveyQuestion.QuestionTemplateRadioCheckboxes">
+                                            <td><input type="radio" value="{{txtcontrols.Title}}" /></td>
+                                            <td>{{txtcontrols.Title}}</td>
+                                            <td>{{txtcontrols.GridDataType}}</td>
+                                            <td>{{txtcontrols.IsControlTypeGrid}}</td>
+                                            <td>
+                                                <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeRow(selectedSurveyControlTypeId,txtcontrols.RowCounter)" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div ng-if="IsDropDown">
+                                <div class="row">
+
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <h4><label><strong>Enter dropdown option value</strong></label></h4>
+                                            <input type="text" class="form-control" name="Name" placeholder="Enter dropdown value" ng-model="vm.questionTemplateAnswerDdMultiSelectModel.Name">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <h4><label><strong>Enter Sequence number for value</strong></label></h4>
+                                            <input type="text" class="form-control" name="Name" placeholder="Enter sequence number" ng-model="vm.questionTemplateAnswerDdMultiSelectModel.SequenceNo">
+                                        </div>
+                                    </div>
+                                </div>
+                                <input type="button" value="Add" class="btn btn-primary" ng-click="vm.addRow(selectedSurveyControlTypeId)" />
+                                <div ng-if="vm.checkNull(surveyQuestion.QuestionTemplateDDMultiSels)">
+                                    <table class="table table-bordered table-striped" id="dynamic-table">
+                                        <tr>
+                                            <th>DropDown Control</th>
+                                            <th>Name</th>
+                                            <th>Sequence No</th>
+                                            <th>Remove</th>
+                                        </tr>
+                                        <tr ng-repeat="txtcontrols in surveyQuestion.QuestionTemplateDDMultiSels">
+                                            <td>
+                                                <select>
+                                                    <option selected>{{txtcontrols.Name}}</option>
+                                                </select>
+                                            </td>
+                                            <td>{{txtcontrols.Name}}</td>
+                                            <td>{{txtcontrols.SequenceNo}}</td>
+                                            <td>
+                                                <input type="button" value="Remove" class="btn btn-primary" ng-click="vm.removeRow(selectedSurveyControlTypeId,txtcontrols.RowCounter)" />
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="row"></div>
+                            <div class="row" style="margin-top: 20px;margin-left: -13px;">
+                                <div class="col-md-6" style="margin-right: 52px;"></div>
+                                <div class="col-md-1">
+                                    <span class="pull-right">
+                                        <button class="btn btn-primary" ng-click="vm.clear();">Clear</button>
+                                    </span>
+                                </div>
+                                <div class="col-md-1">
+                                    <span class="pull-right">
+                                        <a class="btn btn-primary" ng-disabled="!isEditModeEnabled" ng-click="vm.deleteSurveyQuestion(surveyQuestion.ID)">Delete</a>
+                                    </span>
+                                </div>
+                                <div class="col-md-2" style="margin-right: -64px;">
+                                    <!--<button class="btn btn-primary pull-right" type="button" onClick="window.location.href=' .html'" >Save</button>-->
+                                    <span class="pull-right">
+                                        <input class="btn btn-primary" ng-disabled="!Form.$valid" type="submit" value="Save & New Question" />
+                                    </span>
+                                </div>
+                                <div class="col-md-2">
+                                    <!--<button class="btn btn-primary pull-right" type="button" onClick="window.location.href=' .html'" >Save</button>-->
+                                    <span class="pull-right">
+                                        <input class="btn btn-primary" ng-click="vm.saveAndEnd()" ng-disabled="!Form.$valid" type="submit" value="Save & End" />
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+                <div ng-if="vm.checkNull(surveyHeader.SurveyQuestion)">
+                    <section class="panel">
+                        <header class="panel-heading" style="font-size:20px">
+                            Survey Questions List
+                            <span class="tools pull-right">
+                                <br />
+                                <br />
+                            </span>
+                        </header>
+                        <div class="panel-body">
+
+                            <div id="dynamic-table_wrapper" class="dataTables_wrapper form-inline" role="grid">
+                                <div class="row-fluid">
+                                    <div class="span6">
+                                        <div id="dynamic-table_length" class="dataTables_length">
+                                            <label>
+                                                <select class="form-control" size="1" aria-controls="dynamic-table" ng-model="numberOfItemsToShow" name="numberofitems" ng-change="vm.setItemsPerPage(numberOfItemsToShow)" ng-options="items as items for items in itemsPerPageList"></select>&nbsp; records per page
+                                            </label>
+                                        </div>
+                                    </div><div class="span6"><div class="dataTables_filter" id="dynamic-table_filter"><label>Search:<input type="text" placeholder="Enter Search Text" ng-model="search" class="form-control" aria-controls="dynamic-table"></label></div></div>
+                                </div>
+
+                                <table class="table table-bordered table-striped" id="dynamic-table">
+                                    <thead>
+                                        <tr>
+                                            <td>
+                                                <a href="" ng-click="vm.orderBy('ID')" style="color:#808080; text-decoration:none">
+                                                    Question Id<span ng-show="predicate == 'ID' && !reverse" class="fa fa-caret-down"></span>
+                                                    <span ng-show="predicate == 'ID' && reverse" class="fa fa-caret-up"></span>
+                                                </a>
+                                            </td>
+                                            <td>
+                                                <a href="" ng-click="vm.orderBy('Question')" style="color:#808080; text-decoration:none">
+                                                    Question<span ng-show="predicate == 'Question' && !reverse" class="fa fa-caret-down"></span>
+                                                    <span ng-show="predicate == 'Question' && reverse" class="fa fa-caret-up"></span>
+                                                </a>
+                                            </td>
+                                            <td>
+                                                <a href="" ng-click="vm.orderBy('IsMandotry')" style="color: #808080; text-decoration: none">
+                                                    IsMandotry<span ng-show="predicate == 'IsMandotry' && !reverse" class="fa fa-caret-down"></span>
+                                                    <span ng-show="predicate == 'IsMandotry' && reverse" class="fa fa-caret-up"></span>
+                                                </a>
+                                            </td>
+                                            <td>
+                                                <a href="" ng-click="vm.orderBy('ControlTypeName')" style="color:#808080; text-decoration:none">
+                                                    ControlTypeName<span ng-show="predicate == 'ControlTypeName' && !reverse" class="fa fa-caret-down"></span>
+                                                    <span ng-show="predicate == 'ControlTypeName' &&  reverse" class="fa fa-caret-up"></span>
+                                                </a>
+                                            </td>
+                                            <td>
+                                                <a href="" ng-click="vm.orderBy('CreatedAt')" style="color:#808080; text-decoration:none">
+                                                    CreatedAt<span ng-show="predicate == 'CreatedAt' && !reverse" class="fa fa-caret-down"></span>
+                                                    <span ng-show="predicate == 'CreatedAt' &&  reverse" class="fa fa-caret-up"></span>
+                                                </a>
+                                            </td>
+                                            <td>Edit</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr dir-paginate="surveyQuestion in surveyHeader.SurveyQuestion | filter: search | orderBy:predicate: reverse|itemsPerPage:$parent.itemsPerPage">
+                                            <td>{{surveyQuestion.ID}}</td>
+                                            <td>{{surveyQuestion.Question}}</td>
+                                            <td>{{surveyQuestion.IsMandotry}}</td>
+                                            <td>{{surveyQuestion.ControlTypeName}}</td>
+                                            <td>{{surveyQuestion.CreatedAt| date:'dd-MMM-yyyy'}}</td>
+                                            <td> <a href="" ng-click="vm.editSurveyQuestion(surveyQuestion.ID)" style="color:#808080; text-decoration:none"><i class="fa fa-edit"> </i> </a></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <!-- pager -->
+                                <div class="col-md-12 text-center">
+                                    <dir-pagination-controls class="pagination-sm pull-right" max-size="$parent.maxPageNumbers"
+                                                             direction-links="true"
+                                                             boundary-links="true">
+                                    </dir-pagination-controls>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+       </div>
+</div>

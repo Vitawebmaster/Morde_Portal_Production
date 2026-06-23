@@ -1,0 +1,207 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29025.244
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1. View", "1. View", "{C77E8DED-495B-4380-8DDC-43D7D39017E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2. Presenter", "2. Presenter", "{20D30180-0A7F-4619-90B1-4CCB02536A7D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3. Business Component", "3. Business Component", "{C23D723C-34A2-4B0E-93ED-0D6B7E411C35}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4. Data Access", "4. Data Access", "{A32DE329-666D-4283-B642-EB6B54AB1DF1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "6. Utility", "6. Utility", "{40B32FDA-1856-44B3-B9C6-14DB2DE76DCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.Presenter", "CEMS.Presenter\CEMS.Presenter.csproj", "{FDD80C7E-38A8-4972-A639-BD8281C5F615}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.IPresenter", "CEMS.IPresenter\CEMS.IPresenter.csproj", "{331FEA35-4D9F-4C4F-8082-3C41D259587C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.BusinessComponent", "BusinessComponent\CEMS.BusinessComponent.csproj", "{B9BB45C8-C8F5-4078-95BD-C0C077E891F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.IBusinessComponent", "IBusinessComponent\CEMS.IBusinessComponent.csproj", "{15A935F3-673F-42A3-B428-450F15F04844}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.DataAccess", "DataAccess\CEMS.DataAccess.csproj", "{FE99FC09-34B0-4652-A93D-0EE3F3A96FC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.IDataAccess", "IDataAccess\CEMS.IDataAccess.csproj", "{F99D7D9B-66BF-4230-8269-47CEA835A23D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.Utility", "Utility\CEMS.Utility.csproj", "{1A98BD05-3171-48F9-8C49-C6A64B459064}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.WebView", "CEMS.WebView\CEMS.WebView.csproj", "{8CDB4D15-3C65-4DF5-A703-6FBAA42E6BBD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "5. Data Transfer Objects", "5. Data Transfer Objects", "{A3FEAB84-3805-4824-984B-7F7828F4F6CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.DTO", "CEMS.DTO\CEMS.DTO.csproj", "{308901D9-9950-4359-BA16-675BB25AA11D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.DataAccessResolver", "CEMS.DataAccessResolver\CEMS.DataAccessResolver.csproj", "{89621B34-504B-4D21-A024-436967A78842}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.BusinessComponent.Resolver", "CEMS.BusinessComponent.Resolver\CEMS.BusinessComponent.Resolver.csproj", "{49872B16-80A6-42D9-95CB-525D7E7CD225}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.Presenter.Resolver", "CEMS.Presenter.Resolver\CEMS.Presenter.Resolver.csproj", "{7F248681-4A7D-4CFD-8921-3CDC236CD71E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEMS.Test", "CEMS.Test\CEMS.Test.csproj", "{D6AA0988-B37E-4993-A583-464A29BA8979}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDD80C7E-38A8-4972-A639-BD8281C5F615}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDD80C7E-38A8-4972-A639-BD8281C5F615}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDD80C7E-38A8-4972-A639-BD8281C5F615}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDD80C7E-38A8-4972-A639-BD8281C5F615}.Release|Any CPU.Build.0 = Release|Any CPU
+		{331FEA35-4D9F-4C4F-8082-3C41D259587C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{331FEA35-4D9F-4C4F-8082-3C41D259587C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{331FEA35-4D9F-4C4F-8082-3C41D259587C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{331FEA35-4D9F-4C4F-8082-3C41D259587C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9BB45C8-C8F5-4078-95BD-C0C077E891F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9BB45C8-C8F5-4078-95BD-C0C077E891F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9BB45C8-C8F5-4078-95BD-C0C077E891F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9BB45C8-C8F5-4078-95BD-C0C077E891F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15A935F3-673F-42A3-B428-450F15F04844}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15A935F3-673F-42A3-B428-450F15F04844}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15A935F3-673F-42A3-B428-450F15F04844}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15A935F3-673F-42A3-B428-450F15F04844}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE99FC09-34B0-4652-A93D-0EE3F3A96FC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE99FC09-34B0-4652-A93D-0EE3F3A96FC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE99FC09-34B0-4652-A93D-0EE3F3A96FC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE99FC09-34B0-4652-A93D-0EE3F3A96FC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F99D7D9B-66BF-4230-8269-47CEA835A23D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F99D7D9B-66BF-4230-8269-47CEA835A23D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F99D7D9B-66BF-4230-8269-47CEA835A23D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F99D7D9B-66BF-4230-8269-47CEA835A23D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A98BD05-3171-48F9-8C49-C6A64B459064}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A98BD05-3171-48F9-8C49-C6A64B459064}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A98BD05-3171-48F9-8C49-C6A64B459064}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A98BD05-3171-48F9-8C49-C6A64B459064}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CDB4D15-3C65-4DF5-A703-6FBAA42E6BBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CDB4D15-3C65-4DF5-A703-6FBAA42E6BBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CDB4D15-3C65-4DF5-A703-6FBAA42E6BBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CDB4D15-3C65-4DF5-A703-6FBAA42E6BBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{308901D9-9950-4359-BA16-675BB25AA11D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{308901D9-9950-4359-BA16-675BB25AA11D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{308901D9-9950-4359-BA16-675BB25AA11D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{308901D9-9950-4359-BA16-675BB25AA11D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89621B34-504B-4D21-A024-436967A78842}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89621B34-504B-4D21-A024-436967A78842}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89621B34-504B-4D21-A024-436967A78842}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89621B34-504B-4D21-A024-436967A78842}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49872B16-80A6-42D9-95CB-525D7E7CD225}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49872B16-80A6-42D9-95CB-525D7E7CD225}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49872B16-80A6-42D9-95CB-525D7E7CD225}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49872B16-80A6-42D9-95CB-525D7E7CD225}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F248681-4A7D-4CFD-8921-3CDC236CD71E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F248681-4A7D-4CFD-8921-3CDC236CD71E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F248681-4A7D-4CFD-8921-3CDC236CD71E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F248681-4A7D-4CFD-8921-3CDC236CD71E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6AA0988-B37E-4993-A583-464A29BA8979}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6AA0988-B37E-4993-A583-464A29BA8979}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6AA0988-B37E-4993-A583-464A29BA8979}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6AA0988-B37E-4993-A583-464A29BA8979}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FDD80C7E-38A8-4972-A639-BD8281C5F615} = {20D30180-0A7F-4619-90B1-4CCB02536A7D}
+		{331FEA35-4D9F-4C4F-8082-3C41D259587C} = {20D30180-0A7F-4619-90B1-4CCB02536A7D}
+		{B9BB45C8-C8F5-4078-95BD-C0C077E891F5} = {C23D723C-34A2-4B0E-93ED-0D6B7E411C35}
+		{15A935F3-673F-42A3-B428-450F15F04844} = {C23D723C-34A2-4B0E-93ED-0D6B7E411C35}
+		{FE99FC09-34B0-4652-A93D-0EE3F3A96FC9} = {A32DE329-666D-4283-B642-EB6B54AB1DF1}
+		{F99D7D9B-66BF-4230-8269-47CEA835A23D} = {A32DE329-666D-4283-B642-EB6B54AB1DF1}
+		{1A98BD05-3171-48F9-8C49-C6A64B459064} = {40B32FDA-1856-44B3-B9C6-14DB2DE76DCE}
+		{8CDB4D15-3C65-4DF5-A703-6FBAA42E6BBD} = {C77E8DED-495B-4380-8DDC-43D7D39017E8}
+		{308901D9-9950-4359-BA16-675BB25AA11D} = {A3FEAB84-3805-4824-984B-7F7828F4F6CE}
+		{89621B34-504B-4D21-A024-436967A78842} = {A32DE329-666D-4283-B642-EB6B54AB1DF1}
+		{49872B16-80A6-42D9-95CB-525D7E7CD225} = {C23D723C-34A2-4B0E-93ED-0D6B7E411C35}
+		{7F248681-4A7D-4CFD-8921-3CDC236CD71E} = {20D30180-0A7F-4619-90B1-4CCB02536A7D}
+		{D6AA0988-B37E-4993-A583-464A29BA8979} = {C77E8DED-495B-4380-8DDC-43D7D39017E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF4A1D39-D3D9-427C-91B8-D69F6BD44C29}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 13
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://copiacs.visualstudio.com/
+		SccProjectUniqueName0 = CEMS.DTO\\CEMS.DTO.csproj
+		SccProjectTopLevelParentUniqueName0 = CEMS.sln
+		SccProjectName0 = CEMS.DTO
+		SccAuxPath0 = https://copiacs.visualstudio.com
+		SccLocalPath0 = CEMS.DTO
+		SccProvider0 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName1 = IDataAccess\\CEMS.IDataAccess.csproj
+		SccProjectTopLevelParentUniqueName1 = CEMS.sln
+		SccProjectName1 = IDataAccess
+		SccAuxPath1 = https://copiacs.visualstudio.com
+		SccLocalPath1 = IDataAccess
+		SccProvider1 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName2 = Utility\\CEMS.Utility.csproj
+		SccProjectTopLevelParentUniqueName2 = CEMS.sln
+		SccProjectName2 = Utility
+		SccAuxPath2 = https://copiacs.visualstudio.com
+		SccLocalPath2 = Utility
+		SccProvider2 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName3 = DataAccess\\CEMS.DataAccess.csproj
+		SccProjectTopLevelParentUniqueName3 = CEMS.sln
+		SccProjectName3 = DataAccess
+		SccAuxPath3 = https://copiacs.visualstudio.com
+		SccLocalPath3 = DataAccess
+		SccProvider3 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName4 = CEMS.DataAccessResolver\\CEMS.DataAccessResolver.csproj
+		SccProjectTopLevelParentUniqueName4 = CEMS.sln
+		SccProjectName4 = CEMS.DataAccessResolver
+		SccAuxPath4 = https://copiacs.visualstudio.com
+		SccLocalPath4 = CEMS.DataAccessResolver
+		SccProvider4 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName5 = IBusinessComponent\\CEMS.IBusinessComponent.csproj
+		SccProjectTopLevelParentUniqueName5 = CEMS.sln
+		SccProjectName5 = IBusinessComponent
+		SccAuxPath5 = https://copiacs.visualstudio.com
+		SccLocalPath5 = IBusinessComponent
+		SccProvider5 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName6 = BusinessComponent\\CEMS.BusinessComponent.csproj
+		SccProjectTopLevelParentUniqueName6 = CEMS.sln
+		SccProjectName6 = BusinessComponent
+		SccAuxPath6 = https://copiacs.visualstudio.com
+		SccLocalPath6 = BusinessComponent
+		SccProvider6 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName7 = CEMS.BusinessComponent.Resolver\\CEMS.BusinessComponent.Resolver.csproj
+		SccProjectTopLevelParentUniqueName7 = CEMS.sln
+		SccProjectName7 = CEMS.BusinessComponent.Resolver
+		SccAuxPath7 = https://copiacs.visualstudio.com
+		SccLocalPath7 = CEMS.BusinessComponent.Resolver
+		SccProvider7 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName8 = CEMS.IPresenter\\CEMS.IPresenter.csproj
+		SccProjectTopLevelParentUniqueName8 = CEMS.sln
+		SccProjectName8 = CEMS.IPresenter
+		SccAuxPath8 = https://copiacs.visualstudio.com
+		SccLocalPath8 = CEMS.IPresenter
+		SccProvider8 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName9 = CEMS.Presenter\\CEMS.Presenter.csproj
+		SccProjectTopLevelParentUniqueName9 = CEMS.sln
+		SccProjectName9 = CEMS.Presenter
+		SccAuxPath9 = https://copiacs.visualstudio.com
+		SccLocalPath9 = CEMS.Presenter
+		SccProvider9 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName10 = CEMS.Presenter.Resolver\\CEMS.Presenter.Resolver.csproj
+		SccProjectTopLevelParentUniqueName10 = CEMS.sln
+		SccProjectName10 = CEMS.Presenter.Resolver
+		SccAuxPath10 = https://copiacs.visualstudio.com
+		SccLocalPath10 = CEMS.Presenter.Resolver
+		SccProvider10 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName11 = CEMS.WebView\\CEMS.WebView.csproj
+		SccProjectTopLevelParentUniqueName11 = CEMS.sln
+		SccProjectName11 = CEMS.WebView
+		SccAuxPath11 = https://copiacs.visualstudio.com
+		SccLocalPath11 = CEMS.WebView
+		SccProvider11 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccProjectUniqueName12 = CEMS.Test\\CEMS.Test.csproj
+		SccProjectTopLevelParentUniqueName12 = CEMS.sln
+		SccProjectName12 = CEMS.Test
+		SccAuxPath12 = https://copiacs.visualstudio.com
+		SccLocalPath12 = CEMS.Test
+		SccProvider12 = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+	EndGlobalSection
+EndGlobal

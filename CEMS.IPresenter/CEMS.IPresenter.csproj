@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{331FEA35-4D9F-4C4F-8082-3C41D259587C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CEMS.IPresenter</RootNamespace>
+    <AssemblyName>CEMS.IPresenter</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IAccessModuleMasterPresenter.cs" />
+    <Compile Include="IAdavaceRequestPaymentStatusPresenter.cs" />
+    <Compile Include="IAdminAddHolidayPresenter.cs" />
+    <Compile Include="IAdminLeavePresenter.cs" />
+    <Compile Include="IAdvanceRequestPresenter.cs" />
+    <Compile Include="IAdvanseRequestApproveRejectPresenter.cs" />
+    <Compile Include="IAssignLeavePresenter.cs" />
+    <Compile Include="IBasicPricePresenter.cs" />
+    <Compile Include="IBasicSalesPricePresenter.cs" />
+    <Compile Include="IBillingListPresenter.cs" />
+    <Compile Include="IBuildMasterPresenter.cs" />
+    <Compile Include="ICityMasterPresenter.cs" />
+    <Compile Include="ICityTypePresenter.cs" />
+    <Compile Include="IClaimsPresenter.cs" />
+    <Compile Include="ICompOffPresenter.cs" />
+    <Compile Include="ICRCCUSTGROUPPresenter.cs" />
+    <Compile Include="ICreateDeliveryPresenter.cs" />
+    <Compile Include="ICreateExpenseReportPresenter.cs" />
+    <Compile Include="ICreditNotePresenter.cs" />
+    <Compile Include="ICSTPresenter.cs" />
+    <Compile Include="ICustomerGroupPresenter.cs" />
+    <Compile Include="ICustomerMasterPresenter.cs" />
+    <Compile Include="ICustomerReturnPresenter.cs" />
+    <Compile Include="ICustomerTypePresenter.cs" />
+    <Compile Include="IDealerDiscountMatrixPresenter.cs" />
+    <Compile Include="IDealerE1MarginPresenter.cs" />
+    <Compile Include="IDealerMarginMasterPresenter.cs" />
+    <Compile Include="IDealerMaster2Presenter.cs" />
+    <Compile Include="IDealerPOPaymentPresenter.cs" />
+    <Compile Include="IDealerReplenishmentPresenter.cs" />
+    <Compile Include="IDebitNoteMasterPresenter.cs" />
+    <Compile Include="IDebitNotePresenter.cs" />
+    <Compile Include="IDesignationDataPresenter.cs" />
+    <Compile Include="IDiscountMatrixMasterPresenter.cs" />
+    <Compile Include="IExpenseApproveRejectPresenter.cs" />
+    <Compile Include="IExpMgmntAdminPresenter.cs" />
+    <Compile Include="IFoodLimitsPresenter.cs" />
+    <Compile Include="IFreightPresenter.cs" />
+    <Compile Include="IFunctionalTeamPresenter.cs" />
+    <Compile Include="IGoodIssuePresenter.cs" />
+    <Compile Include="IGoodsIssueReversalPresenter.cs" />
+    <Compile Include="IGoodsReceiptPresenter.cs" />
+    <Compile Include="IGoodsReceiptReversalPresenter.cs" />
+    <Compile Include="IGRListPresenter.cs" />
+    <Compile Include="IIncoTermsPresenter.cs" />
+    <Compile Include="IIndustryTypePresenter.cs" />
+    <Compile Include="IInvoiceListPresenter.cs" />
+    <Compile Include="ILeaveBalancePresenter.cs" />
+    <Compile Include="ILeave_ApplicationPresenter.cs" />
+    <Compile Include="ILeave_ApprovalPresenter.cs" />
+    <Compile Include="ILocalVatPresenter.cs" />
+    <Compile Include="ILodgingLimitsPresenter.cs" />
+    <Compile Include="ILodingTypePresenter.cs" />
+    <Compile Include="ILoginPresenter.cs" />
+    <Compile Include="IModeofTransportPresenter.cs" />
+    <Compile Include="IMonthlyEntitleMentLimitsPresenter.cs" />
+    <Compile Include="IMonthlyEntitlementsPresenter.cs" />
+    <Compile Include="IMRPPresenter.cs" />
+    <Compile Include="IMyExpensePresenter.cs" />
+    <Compile Include="IMyLeaveRequestPresenter.cs" />
+    <Compile Include="INumberRangePresenter.cs" />
+    <Compile Include="IOtherTaxesPresenter.cs" />
+    <Compile Include="IPaymentTermsPresenter.cs" />
+    <Compile Include="IPhysicalInventoryApprovalPresenter.cs" />
+    <Compile Include="IPhysicalInventoryCountPresenter.cs" />
+    <Compile Include="IPhysicalInventoryPresenter.cs" />
+    <Compile Include="IPOItemListPresenter.cs" />
+    <Compile Include="IPOPaymentPresenter.cs" />
+    <Compile Include="IPoReplenishmentPresenter.cs" />
+    <Compile Include="IPriceGroupPresenter.cs" />
+    <Compile Include="IProductMasterPresenter.cs" />
+    <Compile Include="IPurchaseOrder.cs" />
+    <Compile Include="IPurchaseOrderListPresenter.cs" />
+    <Compile Include="IReasonMasterPresenter.cs" />
+    <Compile Include="IRegionMasterPresenter.cs" />
+    <Compile Include="IRoleMasterPresenter.cs" />
+    <Compile Include="ISalesOrderBillingPresenter.cs" />
+    <Compile Include="ISalesOrderCreationPresenter.cs" />
+    <Compile Include="ISampleApprovalPresenter.cs" />
+    <Compile Include="ISampleRequestPresenter.cs" />
+    <Compile Include="ISEGMENT1Presenter.cs" />
+    <Compile Include="ISEGMENT2Presenter.cs" />
+    <Compile Include="ISEGMENTPresenter.cs" />
+    <Compile Include="ISOPaymentPresenter.cs" />
+    <Compile Include="IStateMasterPresenter.cs" />
+    <Compile Include="IStockDespositionApprovePresenter.cs" />
+    <Compile Include="IStockDisplayPresenter.cs" />
+    <Compile Include="IStockDispositionRequestPresenter.cs" />
+    <Compile Include="IStockListingPresenter.cs" />
+    <Compile Include="IStockMovementPresenter.cs" />
+    <Compile Include="IStockMovementReportPresenter.cs" />
+    <Compile Include="IStockVariencePresenter.cs" />
+    <Compile Include="ITaxTypeMasterPresenter.cs" />
+    <Compile Include="ITourLimtsPresenter.cs" />
+    <Compile Include="ITourTypePresenter.cs" />
+    <Compile Include="ITransportTypePresenter.cs" />
+    <Compile Include="IUOMConversionPresenter.cs" />
+    <Compile Include="IUOMMasterPresenter.cs" />
+    <Compile Include="IUploadSOPresenter.cs" />
+    <Compile Include="IUserMasterPresenter.cs" />
+    <Compile Include="IWareHouseMasterPresenter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CEMS.BusinessComponent.Resolver\CEMS.BusinessComponent.Resolver.csproj">
+      <Project>{49872b16-80a6-42d9-95cb-525d7e7cd225}</Project>
+      <Name>CEMS.BusinessComponent.Resolver</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CEMS.DTO\CEMS.DTO.csproj">
+      <Project>{308901d9-9950-4359-ba16-675bb25aa11d}</Project>
+      <Name>CEMS.DTO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IBusinessComponent\CEMS.IBusinessComponent.csproj">
+      <Project>{15a935f3-673f-42a3-b428-450f15f04844}</Project>
+      <Name>CEMS.IBusinessComponent</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

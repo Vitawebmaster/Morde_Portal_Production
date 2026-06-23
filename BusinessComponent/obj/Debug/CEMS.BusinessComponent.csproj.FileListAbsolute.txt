@@ -1,0 +1,93 @@
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\BusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\BusinessComponent.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\DataAccess.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\IBusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\IDataAccess.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\Utility.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\DataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\IBusinessComponent.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\IDataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Debug\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\obj\Debug\BusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\obj\Debug\BusinessComponent.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\BusinessComponent.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\BusinessComponent.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DTO.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\DataAccess.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\IBusinessComponent.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\IDataAccess.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\Utility.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\CEMS.DTO.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\DataAccess.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\IBusinessComponent.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\IDataAccess.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\Utility.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csprojResolveAssemblyReference.cache
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\obj\Debug\BusinessComponent.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\obj\Debug\BusinessComponent.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\BusinessComponent\bin\Debug\EPPlus.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\BusinessComponent.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\BusinessComponent.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\CEMS.DTO.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\DataAccess.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\IBusinessComponent.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\IDataAccess.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\Utility.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\EPPlus.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\CEMS.DTO.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\DataAccess.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\IBusinessComponent.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\IDataAccess.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\bin\Debug\Utility.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csprojResolveAssemblyReference.cache
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\obj\Debug\BusinessComponent.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\BusinessComponent\obj\Debug\BusinessComponent.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\BusinessComponent.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\BusinessComponent.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\CEMS.DTO.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\DataAccess.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\IBusinessComponent.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\IDataAccess.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\Utility.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\EPPlus.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\CEMS.DTO.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\DataAccess.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\IBusinessComponent.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\IDataAccess.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\bin\Debug\Utility.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csprojAssemblyReference.cache
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csproj.CoreCompileInputs.cache
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csproj.CopyComplete
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\obj\Debug\BusinessComponent.dll
+E:\ServerProject\Morde_Portal\MFPLDev\BusinessComponent\obj\Debug\BusinessComponent.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\BusinessComponent.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\BusinessComponent.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\CEMS.DTO.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\DataAccess.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\IBusinessComponent.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\IDataAccess.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\Utility.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\EPPlus.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\CEMS.DataAccessResolver.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\CEMS.DTO.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\DataAccess.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\IBusinessComponent.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\IDataAccess.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\bin\Debug\Utility.pdb
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csprojAssemblyReference.cache
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csproj.CoreCompileInputs.cache
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\obj\Debug\CEMS.BusinessComponent.csproj.CopyComplete
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\obj\Debug\BusinessComponent.dll
+F:\Projects\Portal\Morde_Portal_2020\BusinessComponent\obj\Debug\BusinessComponent.pdb

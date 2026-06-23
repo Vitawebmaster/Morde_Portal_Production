@@ -1,0 +1,684 @@
+﻿using CEMS.DataAccess;
+using CEMS.DTO;
+using CEMS.Utility.DataAccessUtility;
+using System;
+using System.Collections.Generic;
+using System.Configuration;
+using System.Data;
+using System.Data.SqlClient;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+namespace CEMS.WebView
+{
+    public partial class AllReportsForDealers : System.Web.UI.Page
+    {
+
+        public string str;
+        AllReportDTO allReportDTO = new AllReportDTO();
+        AllReportDataAccess allReportDataAccess = new AllReportDataAccess();
+
+        private string FilterStatus;
+        private string FilterDate;
+        private string FilterDistrubutor;
+        private string FilterDesignation;
+        private string FilterState;
+        private string FilterCity;
+        private string FilterEmpName;
+        private string FilteruserName1;
+        private string FilteruserName;
+
+
+
+        SqlConnection Con = new SqlConnection(ConfigurationManager.ConnectionStrings["CEMSConnectionString"].ToString());
+        DataSet ds = new DataSet();
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack)
+            {
+                txtFromDate.Text = DateTime.Now.AddDays(-7).ToString("dd MMM yyyy");
+                txtToDate.Text = DateTime.Now.ToString("dd MMM yyyy");
+                Label lblPagetitle = (Label)Master.FindControl("lblPagetitle");
+                lblPagetitle.Text = "All Report";
+                FillStatus();
+            }
+        }
+        private void FillStatus()
+        {
+            DataSet ds1 = new DataSet();
+            ds1 = allReportDataAccess.GetPoStatus();
+            ddlStatus.DataSource = ds1;
+            ddlStatus.DataTextField = "POStatus";
+            ddlStatus.DataValueField = "POStatusID";
+            ddlStatus.DataBind();
+            ddlStatus.Items.Insert(0, "Select");
+        }
+
+        private void DisplayMeassges(string Message, String Messagetype)
+        {
+            //construct the message
+            if (Messagetype == "SuccessMessage")
+            {
+                ConstructSuccessMessage(Message);
+            }
+            else
+            {
+                ConstructFailiureMessage(Message);
+            }
+            //  Mp1.Show();
+        }
+
+        private void ConstructSuccessMessage(string Message)
+        {
+
+            var strMessage = new System.Text.StringBuilder();
+
+            strMessage.Append("<div>");
+            strMessage.Append("<strong>");
+            strMessage.Append(Message);
+            strMessage.Append("</strong>");
+            strMessage.Append("</div>");
+
+            // lblSuccessMessage.Text = strMessage.ToString();
+            //  panelSuccess.Visible = true;
+            //UpdatePanel1.Update();
+            //upSOItems.Update();
+            //UpdatePanel2.Update();
+        }
+
+        private void ConstructFailiureMessage(string Message)
+        {
+
+            var strMessage = new System.Text.StringBuilder();
+
+            strMessage.Append("<div>");
+            strMessage.Append("<strong>");
+            strMessage.Append(Message);
+            strMessage.Append("</strong>");
+            strMessage.Append("</div>");
+
+            // lblFailureMessage.Text = strMessage.ToString();
+            // panelFailiure.Visible = true;
+            //UpdatePanel1.Update();
+            //upSOItems.Update();
+            //UpdatePanel2.Update();
+            //   UpdatePanel2.Update();
+
+        }
+
+        private void sostatusbind()
+        {
+            DataSet ds1 = new DataSet();
+            ds1 = allReportDataAccess.sostatusbind();
+            ddlStatus.DataSource = ds1;
+            ddlStatus.DataTextField = "Status";
+            ddlStatus.DataValueField = "SalesOrderStatusID";
+            ddlStatus.DataBind();
+            ddlStatus.Items.Insert(0, "Select");
+
+        }
+
+        private void ClearFields()
+        {
+
+
+            ddlStatus.SelectedIndex = -1;
+
+            gvAllReport.DataSource = null;
+            gvAllReport.DataBind();
+        }
+
+        protected void ddlDocumnetType_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            lbl_status.Visible = true;
+            ddlStatus.Visible = true;
+            lbltotalpoammount.Text = "";
+            lbltitle.Visible = true;
+
+            if (ddlDocumnetType.SelectedValue == "2")
+            {
+                sostatusbind();
+
+            }
+
+            if (ddlDocumnetType.SelectedValue == "4")
+            {
+                lbl_status.Visible = false;
+                ddlStatus.Visible = false;
+            }
+
+            if (ddlDocumnetType.SelectedValue == "3")
+            {
+                lbl_status.Visible = false;
+                ddlStatus.Visible = false;
+            }
+            ClearFields();
+        }
+
+
+        protected void btnsearch_Click(object sender, EventArgs e)
+        {
+            lbltotalpoammount.Text = "";
+            lbltitle.Visible = true;
+            if (ddlDocumnetType.SelectedValue == "1")
+            {
+                FilterValuesforPO();
+
+            }
+            if (ddlDocumnetType.SelectedValue == "2")
+            {
+                FilterValuesforSO();
+
+            }
+            if (ddlDocumnetType.SelectedValue == "3")
+            {
+                FilterValuesforBillingList();
+
+            }
+            if (ddlDocumnetType.SelectedValue == "4")
+            {
+                FilterValuesforGRReport();
+
+            }
+        }
+
+
+
+        [System.Web.Script.Services.ScriptMethod()]
+        [System.Web.Services.WebMethod]
+        public static List<string> SearchStudent(string prefixText, int count, string contextKey)
+        {
+
+            DataSet dsDetails = new DataSet();
+
+
+            SqlParameter[] parameter = new SqlParameter[1];
+            parameter[0] = new SqlParameter("@description", prefixText);
+
+
+
+            dsDetails = DBConnection.ExecuteDataSetSPDB("Proc_CEMSRevamp_PODescriptionItem123", parameter);
+            List<string> ItemCodes = new List<string>();
+            string items;
+            foreach (DataRow row in dsDetails.Tables[0].Rows)
+            {
+                items = row["Description"].ToString();
+
+                ItemCodes.Add(items);
+            }
+
+            return ItemCodes;
+        }
+
+        private void FilterValuesforPO()
+        {
+            int count = 0;
+            string str = "";
+            if (txtFromDate.Text != "" && txtToDate.Text != "")
+            {
+                DateTime FromDate = DateTime.Parse(txtFromDate.Text);
+                string ProperFromDate = FromDate.ToString();//"yyyyMMdd")
+
+                DateTime ToDate = DateTime.Parse(txtToDate.Text);
+                string ProperToDate = ToDate.ToString();
+
+                if (ddlDocumnetType.SelectedValue == "1")
+                {
+                    FilterDate = "and po.WhenEntered between '" + txtFromDate.Text + "'  and '" + txtToDate.Text + "'";
+
+                }
+
+            }
+            else
+            {
+                FilterDate = "";
+
+            }
+
+            if (ddlStatus.SelectedIndex > 0)
+            {
+                FilterStatus = "and psm.POStatusid='" + ddlStatus.SelectedValue.ToString() + "'";
+
+            }
+            else
+            {
+                FilterStatus = "";
+            }
+
+            if (ddlDocumnetType.SelectedValue == "1")
+            {
+
+                FilterDistrubutor = " and dm.dealerid =" + Request.Cookies[ConfigurationManager.AppSettings["UserLoginCookieName"].ToString()]["DealerID"].ToString();
+            }
+            else
+            {
+                FilterDistrubutor = "";
+            }
+            string AllFilters = " " + FilterDate + " " + FilterStatus + " " + FilterDistrubutor + " " + FilterDesignation + " " + FilterEmpName + " " + FilterState + " " + FilterCity + " " + FilteruserName + "" + FilteruserName1 + "";
+
+            if (ddlDocumnetType.SelectedValue == "1")
+            {
+                str = "select po.PONumber,Convert(varchar,po.WhenEntered,106) as [PO Created Date],sm.State,cm.Name as [City]," +
+                      " dm.DealerName,po.TotalPrice,psm.POStatus from purchaseOrder po, DealerMaster dm, StateMaster sm " +
+                      ",UserMaster um, DesignationsMaster desm,POStatusMaster psm,CityMaster cm " +
+                      "where dm.DealerID=po.DealerID and sm.Region_Code=dm.RegionStateID " +
+                      "and um.UserID=po.UserID and desm.DesignationID=um.DesignationID " +
+                      "and po.POStatusID=psm.POStatusID and cm.CityCode=dm.DealerCity " +
+                       " and cm.RegionCode=dm.RegionStateID "// and dm1.ManagerID=um.UserID and dm1.UserID=um.UserID
+                         + AllFilters +
+                         " order by po.WhenEntered";
+            }
+            if (count == 0)
+            {
+
+                SqlCommand cmd = new SqlCommand(str, Con);
+                cmd.CommandType = CommandType.Text;
+                SqlDataAdapter da = new SqlDataAdapter(cmd);
+                da.Fill(ds);
+                if (ds.Tables != null && ds.Tables[0].Rows.Count > 0)
+                {
+                    gvAllReport.DataSource = ds;
+                    gvAllReport.DataBind();
+
+                    DataTable table;
+                    table = ds.Tables[0];
+
+
+                    object sumObject;
+                    decimal a;
+                    sumObject = table.Compute("Sum(TotalPrice)", "");
+                    lbltotalpoammount.Text = sumObject.ToString();
+                    a = Convert.ToDecimal(sumObject);
+                    lbltitle.Visible = true;
+                    lbltotalpoammount.Visible = true;
+
+                    lbltotalpoammount.Text = a.ToString("#,##0.##");
+
+                }
+                else
+                {
+                    DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                    //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                    gvAllReport.DataSource = null;
+                    gvAllReport.DataBind();
+                }
+            }
+            else
+            {
+                DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                gvAllReport.DataSource = null;
+                gvAllReport.DataBind();
+            }
+        }
+
+        private void FilterValuesforSO()
+
+
+        {
+
+            int count = 0;
+            string str = "";
+
+
+            if (txtFromDate.Text != "" && txtToDate.Text != "")
+            {
+                DateTime FromDate = DateTime.Parse(txtFromDate.Text);
+                string ProperFromDate = FromDate.ToString();
+
+                DateTime ToDate = DateTime.Parse(txtToDate.Text);
+                string ProperToDate = ToDate.ToString();
+                if (ddlDocumnetType.SelectedValue == "2")
+                {
+                    FilterDate = "and so.WhenEntered between '" + txtFromDate.Text + "'  and '" + txtToDate.Text + "'";
+                }
+
+            }
+            else
+            {
+                FilterDate = "";
+            }
+            if (ddlStatus.SelectedIndex > 0)
+            {
+                FilterStatus = "and sos.SalesOrderStatusID='" + ddlStatus.SelectedValue.ToString() + "'";
+
+            }
+            else
+            {
+                FilterStatus = "";
+            }
+
+            if (ddlDocumnetType.SelectedValue == "2")
+            {
+
+                FilterDistrubutor = " and dm.dealerid =" + Request.Cookies[ConfigurationManager.AppSettings["UserLoginCookieName"].ToString()]["DealerID"].ToString();
+            }
+            else
+            {
+                FilterDistrubutor = "";
+            }
+
+
+            string AllFilters = " " + FilterDate + " " + FilterStatus + " " + FilterDistrubutor + " " + FilterDesignation + " " + FilterEmpName + " " + FilterState + " " + FilterCity + " " + FilteruserName + "" + FilteruserName1 + "";
+            if (ddlDocumnetType.SelectedValue == "2")
+            {
+                str = " select so.SalesOrderNo,so.TotalPrice,Convert(varchar,so.WhenEntered,106) as [SO Created Date],sm.State,cm.Name as [City],um.Name,dm.DealerName,sos.Status " +
+                      " from SalesOrder so, DealerMaster dm, StateMaster sm, CityMaster cm " +
+                      " ,UserMaster um, DesignationsMaster desm,SalesOrderStatus sos  " +//, DeligationMaster dm1
+                      " where dm.DealerID=so.DealerID and sm.Region_Code=dm.RegionStateID and um.UserID=dm.DealerID  and " +
+                      " desm.DesignationID=um.DesignationID and so.SalesOrderStatusID=sos.SalesOrderStatusID " +
+                      " and cm.CityCode=dm.DealerCity and cm.RegionCode=dm.RegionStateID   "//and dm1.ManagerID=um.UserID and dm1.UserID=um.UserID
+                         + AllFilters +
+                         "  order by so.WhenEntered";
+
+            }
+            if (count == 0)
+            {
+                SqlCommand cmd = new SqlCommand(str, Con);
+                cmd.CommandType = CommandType.Text;
+                SqlDataAdapter da = new SqlDataAdapter(cmd);
+                da.Fill(ds);
+                if (ds.Tables != null && ds.Tables[0].Rows.Count > 0)
+                {
+                    gvAllReport.DataSource = ds;
+                    gvAllReport.DataBind();
+
+                    DataTable table;
+                    table = ds.Tables[0];
+
+
+                    object sumObject;
+                    decimal a;
+                    sumObject = table.Compute("Sum(TotalPrice)", "");
+                    lbltotalpoammount.Text = sumObject.ToString();
+                    a = Convert.ToDecimal(sumObject);
+                    lbltitle.Visible = true;
+                    lbltotalpoammount.Visible = true;
+
+                    lbltotalpoammount.Text = a.ToString("#,##0.##");
+                }
+                else
+                {
+                    DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                    //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                    gvAllReport.DataSource = null;
+                    gvAllReport.DataBind();
+                }
+            }
+            else
+            {
+                DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                gvAllReport.DataSource = null;
+                gvAllReport.DataBind();
+            }
+
+
+        }
+
+        private void FilterValuesforBillingList()
+        {
+            int count = 0;
+            string str = "";
+
+
+
+            FilterDistrubutor = " where so.DealerID =" + Request.Cookies[ConfigurationManager.AppSettings["UserLoginCookieName"].ToString()]["DealerID"].ToString();
+
+
+
+            if (txtFromDate.Text != "" && txtToDate.Text != "")
+            {
+                DateTime FromDate = DateTime.Parse(txtFromDate.Text);
+                string ProperFromDate = FromDate.ToString();//"yyyyMMdd"
+
+                DateTime ToDate = DateTime.Parse(txtToDate.Text);
+                string ProperToDate = ToDate.ToString();//"yyyyMMdd"
+
+                if (ddlDocumnetType.SelectedValue == "3")
+                {
+                    FilterDate = "and sob.BillDate between '" + txtFromDate.Text + "'  and '" + txtToDate.Text + "'";
+                }
+            }
+            else
+            {
+                FilterDate = "";
+            }
+
+
+
+
+            string AllFilters = " " + FilterDistrubutor + " " + FilterDate + " " + FilterStatus + " " + FilterDesignation + " " + FilterEmpName + " " + FilterState + " " + FilterCity + " " + FilteruserName + "" + FilteruserName1 + "";
+            if (ddlDocumnetType.SelectedValue == "3")
+            {
+                str = " select sob.billNumber,CONVERT(varchar,sob.BillDate,106) as [Bill Date],so.SalesOrderNo, " +
+               " cm.CustomerName,sob.TotalInvoiceAmount, ObjectTypeMaster.ObjectType from SalesOrderBills sob " +
+               " join  SalesOrder so on so.SalesOrderID=sob.SONumber " +
+               " join CustomerMaster cm on so.CustomerId= cm.CustomerID " +
+               " join ObjectTypeMaster on ObjectTypeMaster.ObjectID=so.ObjectTypeId " + AllFilters;
+
+
+                //str = " select so.SalesOrderNo ,sob.BillId ,sob.BillNumber,sobb.TotalInvoiceAmount ,Convert(varchar,sob.WhenCreated,106) as [Bill Date] ,cms.CustomerName,sm.State,cm.Name as [City] , um.Name,dm.DealerName  " +
+                //      " from SalesOrder so, DealerMaster dm , StateMaster sm , CityMaster cm " +
+                //      " , UserMaster um, DesignationsMaster desm,SalesOrderStatus sos,SalesOrderBills sob,SalesOrderBills sobb,CustomerMaster cms  " +//, DeligationMaster dm1
+                //      " where dm.DealerID=so.DealerID and sm.Region_Code=dm.RegionStateID and um.UserID=so.UserID and " +
+                //      " desm.DesignationID=um.DesignationID and so.SalesOrderStatusID=sos.SalesOrderStatusID " +
+                //      " and cm.CityCode=dm.DealerCity and cm.RegionCode=dm.RegionStateID " +
+                //      " and sobb.SONumber=so.SalesOrderID and cms.CustomerID=sobb.CustomerId   "//and dm1.ManagerID=um.UserID and dm1.UserID=um.UserID
+                //               + AllFilters +
+                //               " order by sob.WhenCreated ";
+
+            }
+            if (count == 0)
+            {
+                ds = SqlHelper.ExecuteDataset(SqlHelper.ConnectionString(), CommandType.Text, str);
+                if (ds.Tables != null && ds.Tables[0].Rows.Count > 0)
+                {
+                    gvAllReport.DataSource = ds;
+                    gvAllReport.DataBind();
+
+                    DataTable table;
+                    table = ds.Tables[0];
+
+
+                    object sumObject;
+                    decimal a;
+                    sumObject = table.Compute("Sum(TotalInvoiceAmount)", "");
+                    lbltotalpoammount.Text = sumObject.ToString();
+                    a = Convert.ToDecimal(sumObject);
+                    lbltitle.Visible = true;
+                    lbltotalpoammount.Visible = true;
+
+                    lbltotalpoammount.Text = a.ToString("#,##0.##");
+                }
+                else
+                {
+                    DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                    //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                    gvAllReport.DataSource = null;
+                    gvAllReport.DataBind();
+                }
+            }
+            else
+            {
+                DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                gvAllReport.DataSource = null;
+                gvAllReport.DataBind();
+            }
+
+        }
+
+        private void FilterValuesforGRReport()
+        {
+            int count = 0;
+            string str = "";
+            string DealerID = Request.Cookies[ConfigurationManager.AppSettings["UserLoginCookieName"].ToString()]["DealerID"];
+            string WhereText = "";
+
+            if (txtFromDate.Text != "" && txtToDate.Text != "")
+            {
+                DateTime FromDate = DateTime.Parse(txtFromDate.Text);
+                string ProperFromDate = FromDate.ToString();
+
+                DateTime ToDate = DateTime.Parse(txtToDate.Text);
+                string ProperToDate = ToDate.ToString();
+
+                if (WhereText != "")
+
+
+                {
+                    WhereText += "and GoodReceipt.WhenEntered between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "'";
+                }
+                else
+                {
+                    WhereText = "where GoodReceipt.WhenEntered between '" + txtFromDate.Text + "' and '" + txtToDate.Text + "'";
+                }
+            }
+
+            if (DealerID != "")
+            {
+                if (WhereText != "")
+                {
+                    WhereText += "and GoodReceipt.DealerID='" + DealerID + "'";
+                }
+                else
+                {
+                    WhereText = "where GoodReceipt.DealerID='" + DealerID + "'";
+                }
+            }
+
+
+            //    string AllFilters = " " + FilterDate + " " + FilterStatus + " " + FilterDistrubutor + " " + FilterDesignation + " " + FilterEmpName + " " + FilterState + " " + FilterCity + " " + FilteruserName + "" + FilteruserName1 + "";
+            if (ddlDocumnetType.SelectedValue == "4")
+            {
+                //str = " select gr.GoodReceiptNo,gr.InvoiceNo,po.PONumber,inhdr.InvoiceAmount,Convert(varchar,gr.WhenEntered,106) as [Good Receipt Date],sm.State,cm.Name as [City], " +
+                //      " dm.DealerName " +
+                //      " from GoodReceipt gr, DealerMaster dm, StateMaster sm, CityMaster cm, PurchaseOrder po , InvoiceHDR inhdr ,DesignationsMaster desm, UserMaster um  " +//,DeligationMaster dm1
+                //      " where dm.DealerID=gr.DealerID and sm.Region_Code=dm.RegionStateID " +
+                //      " and cm.CityCode=dm.DealerCity and cm.RegionCode=dm.RegionStateID " +
+                //      " and po.POID=gr.POID and desm.DesignationID=um.DesignationID " + AllFilters +//and dm1.ManagerID=um.UserID  and dm1.UserID=um.UserID 
+                //        " order by gr.WhenEntered ";
+
+
+                str = " select PurchaseOrder.PONumber,InvoiceHDR.InvoiceAmount,GoodReceipt.GoodReceiptNo  AS [GR No],Convert(varchar,GoodReceipt.WhenEntered,106) as [GR Date],GoodReceipt.InvoiceNo, " +
+                            " sum(GoodsReceiptItem.ReceiptQty) as ReceiptQty  from GoodReceipt " +
+                          //" and GoodsReceiptItem.GoodReceiptNo=GoodReceipt.GoodReceiptNo " +
+                          " left join GoodsReceiptItem on GoodsReceiptItem.POReceiptID=GoodReceipt.POReceiptID  " +
+                            " left join GoodsReceiptReversal on GoodsReceiptReversal.ItemID=GoodsReceiptItem.itemId " +
+                            " left join InvoiceHDR on InvoiceHDR.InvoiceNo=GoodReceipt.InvoiceNo " +
+                            " left join  InvoiceDetailMaster on GoodsReceiptItem.InvoiceDetailID=InvoiceDetailMaster.InvoiceDetailID " +
+                            " left join PurchaseOrder on PurchaseOrder.POID=GoodReceipt.POID  " + WhereText + "and  PurchaseOrder.PONumber is not null " +
+                            " group by PurchaseOrder.PONumber,InvoiceHDR.InvoiceAmount,GoodReceipt.GoodReceiptNo ,GoodReceipt.WhenEntered,GoodReceipt.InvoiceNo ";
+
+
+            }
+            if (count == 0)
+            {
+                ds = SqlHelper.ExecuteDataset(SqlHelper.ConnectionString(), CommandType.Text, str);
+                if (ds.Tables != null && ds.Tables[0].Rows.Count > 0)
+                {
+                    gvAllReport.DataSource = ds;
+                    gvAllReport.DataBind();
+                    DataTable table;
+                    table = ds.Tables[0];
+                    object sumObject;
+                    decimal a;
+                    sumObject = table.Compute("Sum(InvoiceAmount)", "");
+                    lbltotalpoammount.Text = sumObject.ToString();
+                    a = Convert.ToDecimal(sumObject);
+                    lbltitle.Visible = true;
+                    lbltotalpoammount.Visible = true;
+
+                    lbltotalpoammount.Text = a.ToString("#,##0.##");
+                }
+                else
+                {
+                    DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                    //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                    gvAllReport.DataSource = null;
+                    gvAllReport.DataBind();
+                }
+            }
+            else
+            {
+                DisplayMeassges("There is no record found!!!", "SuccessMessage");
+                //ScriptManager.RegisterClientScriptBlock(this, this.GetType(), "alertMessage", "alert('There is no record found!!!')", true);
+                gvAllReport.DataSource = null;
+                gvAllReport.DataBind();
+            }
+
+        }
+
+        protected void btnsearchbyitem_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("ProductsAllReportsDealers.aspx");
+        }
+
+        protected void btnclear_Click(object sender, EventArgs e)
+        {
+            ClearFields();
+            gvAllReport.DataSource = null;
+            gvAllReport.DataBind();
+            lbltotalpoammount.Text = "";
+            ddlDocumnetType.SelectedIndex = -1;
+        }
+
+        protected void gvAllReportD_RowDataBound(object sender, GridViewRowEventArgs e)
+        {
+            if (e.Row.RowType == DataControlRowType.DataRow)
+            {
+
+                if (ddlDocumnetType.SelectedValue == "1")
+                {
+                    e.Row.Cells[5].HorizontalAlign = HorizontalAlign.Right;
+                    decimal d = Decimal.Parse(e.Row.Cells[5].Text);
+                    decimal rounded = Decimal.Round(d, 2);
+                    e.Row.Cells[5].Text = rounded.ToString("#,##0.##");
+
+
+                }
+                if (ddlDocumnetType.SelectedValue == "2")
+                {
+                    e.Row.Cells[1].HorizontalAlign = HorizontalAlign.Right;
+                    decimal d = Decimal.Parse(e.Row.Cells[1].Text);
+                    decimal rounded = Decimal.Round(d, 2);
+                    e.Row.Cells[1].Text = rounded.ToString("#,##0.##");
+
+                }
+                if (ddlDocumnetType.SelectedValue == "3")
+                {
+                    e.Row.Cells[4].HorizontalAlign = HorizontalAlign.Right;
+                    decimal d = Decimal.Parse(e.Row.Cells[4].Text);
+                    decimal rounded = Decimal.Round(d, 2);
+                    e.Row.Cells[4].Text = rounded.ToString("#,##0.##");
+
+                }
+                if (ddlDocumnetType.SelectedValue == "4")
+                {
+                    e.Row.Cells[1].HorizontalAlign = HorizontalAlign.Right;
+                    decimal d = Decimal.Parse(e.Row.Cells[1].Text);
+                    decimal rounded = Decimal.Round(d, 2);
+                    e.Row.Cells[1].Text = rounded.ToString("#,##0.##");
+
+                    e.Row.Cells[5].HorizontalAlign = HorizontalAlign.Right;
+                    decimal d1 = Decimal.Parse(e.Row.Cells[5].Text);
+                    decimal rounded1 = Decimal.Round(d, 2);
+                    e.Row.Cells[5].Text = rounded.ToString("#,##0.##");
+
+
+
+                }
+
+
+
+            }
+        }
+
+
+
+    }
+}

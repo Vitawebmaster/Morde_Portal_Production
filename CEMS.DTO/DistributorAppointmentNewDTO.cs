@@ -1,0 +1,88 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CEMS.DTO
+{
+    public class DistributorAppointmentNewDTO
+    {
+        public string DistributionID;
+        public string UserID;
+        public string ApplicationName;
+        public string ManagerID;
+        public string Address;
+        public int Distinct;
+        public int State;
+        public string Pincode;
+        public string Population;
+        public string CustomerUniverse;
+        public string TelephoneNo;
+        public string MoblieNo;
+        public int OptionId;
+        public string ResidentialAddress;
+        public string ShareInFirm;
+        public string Age;
+        public int Region;
+        public int AreaState;
+        public string Town;
+        public string CompanyDepot;
+        public string CFALocation;
+        public string DistanceFromDepot;
+        public int ReasonOFAppointment;
+        public int RegiFromExistingDistrEnclosed;
+        public int NilClaimCertDistibutor;
+        public string AdvanceDraft;
+        public string RTGs;
+        public string AdvancePDCs;
+        public string RequriedAmount;
+        public string AvaliableAmount;
+        public string Amountsource;
+        public string PersonalAmount;
+        public string Borrowed;
+        public string OtherSource;
+        public string Comment;
+        public string NameofBank;
+        public string NameOfAccountHolder;
+        public string BankBranch;
+        public string BankAccountNo;
+        public string BankTelNo;
+        public string CreditLimits;
+        public int ShopOffice;
+        public string ShopOfficeSqFt;
+        public int Godown;
+        public string GodownSqFt;
+        public int Vehicle;
+        public int Type;
+        public string Number;
+        public int DedicatedSalesman;
+        public string ExpectedTurnOver;
+        public string Volume;
+        public string Value;
+        public string NameOfCompany;
+        public string WhenStarted;
+        public string TurnOver;
+        public int IsAnyCriminalProsecution;
+        public string CriminalProsecutionDetails;
+        public string LicensesRegistration;
+        public string FSSAICerificate;
+        public string FirmRegiCerificate;
+        public string IncomeTaxNo;
+        public string SalesTaxRegiCerificate;
+        public string ShopExtashimentCerificate;
+        public string Terriotory;
+        public string TTown;
+        public int Status;
+        public string Proprietor;
+        public string MsName;
+        public string GeneralAddress;
+        public string WhenEntered;
+        public string WhenModified;
+        public int IsActive;
+        public int citycode;
+        public string MComment;
+        public int ManagerStatus;
+        public string History;
+    }
+}

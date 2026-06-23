@@ -1,0 +1,217 @@
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\ApplicationInsights.config
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\csc.exe
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\System.Collections.Immutable.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\System.Reflection.Metadata.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\vbc.exe
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\VBCSCompiler.exe
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\roslyn\VBCSCompiler.exe.config
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\CEMS.Test.dll.config
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\CEMS.Test.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\CEMS.Test.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\DataAccess.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\EPPlus.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.Agent.Intercept.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.DependencyCollector.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.Web.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.WindowsServer.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.ApplicationInsights.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Utility.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\IDataAccess.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\DataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\EPPlus.xml
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.DependencyCollector.xml
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.Web.xml
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.WindowsServer.xml
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.ApplicationInsights.xml
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\bin\IDataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\obj\Debug\CEMS.Test.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\obj\Debug\CEMS.Test.dll
+D:\CEMS_2\CEMS_NewUI\CEMS.Test\obj\Debug\CEMS.Test.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\ApplicationInsights.config
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\csc.exe
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\System.Collections.Immutable.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\System.Reflection.Metadata.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\vbc.exe
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\VBCSCompiler.exe
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\roslyn\VBCSCompiler.exe.config
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\CEMS.Test.dll.config
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\CEMS.Test.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\CEMS.Test.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\CEMS.DTO.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\DataAccess.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\EPPlus.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.Agent.Intercept.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.DependencyCollector.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.Web.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.WindowsServer.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.ApplicationInsights.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Utility.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\IDataAccess.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\CEMS.DTO.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\DataAccess.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\EPPlus.xml
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.DependencyCollector.xml
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.Web.xml
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.AI.WindowsServer.xml
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.ApplicationInsights.xml
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\Utility.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\bin\IDataAccess.pdb
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\obj\Debug\CEMS.Test.csprojResolveAssemblyReference.cache
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\obj\Debug\CEMS.Test.dll
+D:\CEMS_2\GST Changes\CEMS_NewUI\CEMS.Test\obj\Debug\CEMS.Test.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\ApplicationInsights.config
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\csc.exe
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\System.Collections.Immutable.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\System.Reflection.Metadata.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\vbc.exe
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\VBCSCompiler.exe
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\roslyn\VBCSCompiler.exe.config
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\CEMS.Test.dll.config
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\CEMS.Test.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\CEMS.Test.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\CEMS.DTO.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\DataAccess.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\EPPlus.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.Agent.Intercept.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.DependencyCollector.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.PerfCounterCollector.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.Web.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.WindowsServer.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.ApplicationInsights.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Utility.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\IDataAccess.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\CEMS.DTO.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\DataAccess.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\EPPlus.xml
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.DependencyCollector.xml
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.xml
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.Web.xml
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.AI.WindowsServer.xml
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.ApplicationInsights.xml
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\Utility.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\bin\IDataAccess.pdb
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.csprojResolveAssemblyReference.cache
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.dll
+D:\Project\MordePortal\MFPLPortal_Prod\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\ApplicationInsights.config
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\csc.exe
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\System.Collections.Immutable.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\System.Reflection.Metadata.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\vbc.exe
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\VBCSCompiler.exe
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\roslyn\VBCSCompiler.exe.config
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\CEMS.Test.dll.config
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\CEMS.Test.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\CEMS.Test.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\CEMS.DTO.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\DataAccess.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\EPPlus.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.Agent.Intercept.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.DependencyCollector.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.PerfCounterCollector.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.Web.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.WindowsServer.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.ApplicationInsights.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Utility.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\IDataAccess.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\CEMS.DTO.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\DataAccess.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\EPPlus.xml
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.DependencyCollector.xml
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.xml
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.Web.xml
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.AI.WindowsServer.xml
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.ApplicationInsights.xml
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\Utility.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\bin\IDataAccess.pdb
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.csprojAssemblyReference.cache
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.csproj.CoreCompileInputs.cache
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.csproj.CopyComplete
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.dll
+E:\ServerProject\Morde_Portal\MFPLDev\CEMS.Test\obj\Debug\CEMS.Test.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\ApplicationInsights.config
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\csc.exe
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\System.Collections.Immutable.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\System.Reflection.Metadata.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\vbc.exe
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\VBCSCompiler.exe
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\roslyn\VBCSCompiler.exe.config
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\CEMS.Test.dll.config
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\CEMS.Test.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\CEMS.Test.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\CEMS.DTO.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\DataAccess.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\EPPlus.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.Agent.Intercept.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.DependencyCollector.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.PerfCounterCollector.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.Web.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.WindowsServer.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.ApplicationInsights.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Utility.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\IDataAccess.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\CEMS.DTO.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\DataAccess.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\EPPlus.xml
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.DependencyCollector.xml
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.ServerTelemetryChannel.xml
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.Web.xml
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.AI.WindowsServer.xml
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.ApplicationInsights.xml
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\Utility.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\bin\IDataAccess.pdb
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\obj\Debug\CEMS.Test.csprojAssemblyReference.cache
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\obj\Debug\CEMS.Test.csproj.CoreCompileInputs.cache
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\obj\Debug\CEMS.Test.csproj.CopyComplete
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\obj\Debug\CEMS.Test.dll
+F:\Projects\Portal\Morde_Portal_2020\CEMS.Test\obj\Debug\CEMS.Test.pdb

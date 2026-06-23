@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Data;
+using CEMS.DTO;
+
+namespace CEMS.IPresenter
+{
+    public interface IPOPaymentPresenter
+    {
+        DataSet GetPOPaymentDetails();
+        DataSet GetSearchPayment(POPaymentDTO pOPaymentDTO);
+        DataSet GetPaymentMode();
+
+        DataSet GetVendors_POPayment(POPaymentDTO pOPaymentDTO);
+
+        int InsertPOPayment(POPaymentDTO pOPaymentDTO);
+
+        DataSet FillDataInGrid();
+    }
+}

@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{308901D9-9950-4359-BA16-675BB25AA11D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CEMS.DTO</RootNamespace>
+    <AssemblyName>CEMS.DTO</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessModuleMasterDTO.cs" />
+    <Compile Include="AccountStatementBillDTO.cs" />
+    <Compile Include="AccountStatementUploadReportDTO.cs" />
+    <Compile Include="AccountStatement\AccountStatementDto.cs" />
+    <Compile Include="AccountStatement\AccountStatementForCloseItemDTo.cs" />
+    <Compile Include="AccountStatement\AccountStatementForOpenItemDto.cs" />
+    <Compile Include="AdavaceRequestPaymentStatusDTO.cs" />
+    <Compile Include="AdminAddHolidayDTO.cs" />
+    <Compile Include="AdminLeaveDTO.cs" />
+    <Compile Include="AdvanceRequestDTO.cs" />
+    <Compile Include="AdvanseRequestApproveRejectDTO.cs" />
+    <Compile Include="AllClaimsDTO.cs" />
+    <Compile Include="AllReportDTO.cs" />
+    <Compile Include="ARPaymentDTO.cs" />
+    <Compile Include="ARPaymentReportDTO.cs" />
+    <Compile Include="AssignLeaveDTO.cs" />
+    <Compile Include="BasicPriceDTO.cs" />
+    <Compile Include="BasicPriceExcel\BasicpriceuploadDTO.cs" />
+    <Compile Include="BasicsalePriceExcel\BasicsalepriceuploadDTO.cs" />
+    <Compile Include="BasicSalesPriceForCustomersDTO.cs" />
+    <Compile Include="BasicSalesPriceDTO.cs" />
+    <Compile Include="BillingListDTO.cs" />
+    <Compile Include="BuildMasterDTO.cs" />
+    <Compile Include="CaseManagementDTO.cs" />
+    <Compile Include="CFormTrackingDTO.cs" />
+    <Compile Include="ChefDemoRequestDTO.cs" />
+    <Compile Include="ChequeReceiptARPaymentDTO.cs" />
+    <Compile Include="CityMasterDTO.cs" />
+    <Compile Include="CityTypeDTO.cs" />
+    <Compile Include="CityTypeMappingDTO.cs" />
+    <Compile Include="ClaimsDTO.cs" />
+    <Compile Include="ClaimSettlementDTO.cs" />
+    <Compile Include="CMRDTO.cs" />
+    <Compile Include="CompOffDTO.cs" />
+    <Compile Include="ConcernManagementDTO.cs" />
+    <Compile Include="ContactPersonDto.cs" />
+    <Compile Include="CRCCUSTGROUPDTO.cs" />
+    <Compile Include="CreateAsmTargetDto.cs" />
+    <Compile Include="CreateDeliveryDTO.cs" />
+    <Compile Include="CreateDistributorTargetDto.cs" />
+    <Compile Include="CreateExpenceRptDTO.cs" />
+    <Compile Include="CreateExpenseReportDTO.cs" />
+    <Compile Include="CreateForecastDTO.cs" />
+    <Compile Include="CreateMyHolidayDTO.cs" />
+    <Compile Include="CreateNationalTargetDto.cs" />
+    <Compile Include="CreditNoteDTO.cs" />
+    <Compile Include="CSTDTO.cs" />
+    <Compile Include="CustomerGroupDTO.cs" />
+    <Compile Include="CustomerMasterDTO.cs" />
+    <Compile Include="CustomerMasterUpload\CustomerMasterDetailsDTO.cs" />
+    <Compile Include="CustomerMasterUpload\CustomerMasterUploadDTO.cs" />
+    <Compile Include="CustomerReturnDTO.cs" />
+    <Compile Include="CustomerTypeDTO.cs" />
+    <Compile Include="Customer_360DTO.cs" />
+    <Compile Include="DealerAccountStatementDTO.cs" />
+    <Compile Include="DealerContactPersonDTO.cs" />
+    <Compile Include="DealerDiscountMatrixDTO.cs" />
+    <Compile Include="DealerE1MarginDTO.cs" />
+    <Compile Include="DealerE1PriceDTO.cs" />
+    <Compile Include="DealerMarginMasterDTO.cs" />
+    <Compile Include="DealerMaster2DTO.cs" />
+    <Compile Include="DealerPOPaymentDTO.cs" />
+    <Compile Include="DealerProductAllocationDTO.cs" />
+    <Compile Include="DealerReplenishmentDTO.cs" />
+    <Compile Include="Dealer_360DTO.cs" />
+    <Compile Include="DebitNoteDTO.cs" />
+    <Compile Include="DebitNoteMasterDTO.cs" />
+    <Compile Include="DeligationMatrixDTO.cs" />
+    <Compile Include="DesignationDataDTO.cs" />
+    <Compile Include="DesignationhierarchyDTO.cs" />
+    <Compile Include="DiscountMatrixMasterDTO.cs" />
+    <Compile Include="DiscountRequestDTO.cs" />
+    <Compile Include="DistributorAppointmentDTO.cs" />
+    <Compile Include="DistributorAppointmentNewDTO.cs" />
+    <Compile Include="DistributorMonthlyBreakupDto.cs" />
+    <Compile Include="ExcelUploadType.cs" />
+    <Compile Include="ExcelUpoad\ExcelUploadDTO.cs" />
+    <Compile Include="ExpenseAccountStatementDTO.cs" />
+    <Compile Include="ExpenseApproveRejectDTO.cs" />
+    <Compile Include="ExpMgmntAdminDTO.cs" />
+    <Compile Include="FoodLimitsDTO.cs" />
+    <Compile Include="FreightDTO.cs" />
+    <Compile Include="FreightlistExcel\FreightlistExcelDTO.cs" />
+    <Compile Include="FrequentlyUsedTransactionsDTO.cs" />
+    <Compile Include="FunctionalTeamDTO.cs" />
+    <Compile Include="GoodsIssueDTO.cs" />
+    <Compile Include="GoodsIssueReversalDTO.cs" />
+    <Compile Include="GoodsReceiptDTO.cs" />
+    <Compile Include="GoodsReceiptReversalDTO.cs" />
+    <Compile Include="GRListDTO.cs" />
+    <Compile Include="IncoTermsDTO.cs" />
+    <Compile Include="IndustryTypeDTO.cs" />
+    <Compile Include="InstrumentBalanceDTO.cs" />
+    <Compile Include="InvoiceListDTO.cs" />
+    <Compile Include="InvoiceUploadReportDTO.cs" />
+    <Compile Include="Invoice\InvoiceDto.cs" />
+    <Compile Include="Invoice\InvoiceDetailsDto.cs" />
+    <Compile Include="Invoice\InvoiceHeaderDto.cs" />
+    <Compile Include="ItemPriceDTO.cs" />
+    <Compile Include="LeaveBalanceDTO.cs" />
+    <Compile Include="Leave_ApplicationDTO.cs" />
+    <Compile Include="Leave_ApprovalDTO.cs" />
+    <Compile Include="LocalVatDTO.cs" />
+    <Compile Include="LodgingLimitsDTO.cs" />
+    <Compile Include="LodingTypeDTO.cs" />
+    <Compile Include="LoginDTO.cs" />
+    <Compile Include="MFPLAccountStatementDTO.cs" />
+    <Compile Include="MFPLAllClaimsDTO.cs" />
+    <Compile Include="MFPLNewsDto.cs" />
+    <Compile Include="ModeofTransferDTO.cs" />
+    <Compile Include="MonthlyEntitleMentLimitsDTO.cs" />
+    <Compile Include="MonthlyEntitlementsDTO.cs" />
+    <Compile Include="MRPDTO.cs" />
+    <Compile Include="MyExpenseDTO.cs" />
+    <Compile Include="MyHolidayReportDTO.cs" />
+    <Compile Include="MyLeaveRequestDTO.cs" />
+    <Compile Include="NumberRangeDTO.cs" />
+    <Compile Include="OtherTaxesDTO.cs" />
+    <Compile Include="PaymentForAdvanceRequestDTO.cs" />
+    <Compile Include="PaymentNotificationReportDTO.cs" />
+    <Compile Include="PaymentTermsDTO.cs" />
+    <Compile Include="PhyInventoryListDTO.cs" />
+    <Compile Include="PhysicalInventoryApprovalDTO.cs" />
+    <Compile Include="PhysicalInventoryCountDTO.cs" />
+    <Compile Include="PhysicalInventoryDTO.cs" />
+    <Compile Include="PJPAdminDTO.cs" />
+    <Compile Include="PODownloadReportDTO.cs" />
+    <Compile Include="POItemListDTO.cs" />
+    <Compile Include="POPaymentDTO.cs" />
+    <Compile Include="POPriceDeterminationDTO.cs" />
+    <Compile Include="POReplinishmentDTO.cs" />
+    <Compile Include="PriceGroupDTO.cs" />
+    <Compile Include="PricingMasterExcel\PricingMasterUploadDTO.cs" />
+    <Compile Include="ProductMasterDTO.cs" />
+    <Compile Include="ProductsAllReportsDTO.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PurchaseOrderDTO.cs" />
+    <Compile Include="PurchaseOrderItemListDTO.cs" />
+    <Compile Include="PurchaseOrderListDTO.cs" />
+    <Compile Include="PurchaseOrderType.cs" />
+    <Compile Include="QuickSaleUpload\Quickdto.cs" />
+    <Compile Include="QuickSaleUpload\QuickSaleDto.cs" />
+    <Compile Include="QuickSaleUpload\QuickSalePriceDTO.cs" />
+    <Compile Include="QuickSaleUpload\QuickSalesHeader.cs" />
+    <Compile Include="ReasonMasterDTO.cs" />
+    <Compile Include="RegionMasterDTO.cs" />
+    <Compile Include="RoleMasterDTO.cs" />
+    <Compile Include="SalesOrderDTO.cs" />
+    <Compile Include="SalesOrderListDTO.cs" />
+    <Compile Include="SalesOrderUpload\SODatadto.cs" />
+    <Compile Include="SalesOrderUpload\SOdto.cs" />
+    <Compile Include="SampleApprovalDTO.cs" />
+    <Compile Include="SampleRequestDTO.cs" />
+    <Compile Include="SampleRequestForSalesEmployeeDTO.cs" />
+    <Compile Include="SchemesDTO.cs" />
+    <Compile Include="SEGMENT2DTO.cs" />
+    <Compile Include="SEGMENTDTO.cs" />
+    <Compile Include="ShipmentTrackingDTO.cs" />
+    <Compile Include="ShiptoDTO.cs" />
+    <Compile Include="SOInstrumentAmountDTO.cs" />
+    <Compile Include="SoPackingDTO.cs" />
+    <Compile Include="SOPaymentDTO.cs" />
+    <Compile Include="StateMasterDTO.cs" />
+    <Compile Include="StateRegionMappingDTO.cs" />
+    <Compile Include="StockAndSalesForDealersDTO.cs" />
+    <Compile Include="StockAndSalesReportDTO.cs" />
+    <Compile Include="StockDisplayDTO.cs" />
+    <Compile Include="StockDispositionApprovalDTO.cs" />
+    <Compile Include="StockDispositionRequestDTO.cs" />
+    <Compile Include="StockListingDTO.cs" />
+    <Compile Include="StockMovementDTO.cs" />
+    <Compile Include="StockMovementReportDTO.cs" />
+    <Compile Include="StockUploadDTO.cs" />
+    <Compile Include="StockVarianceDTO.cs" />
+    <Compile Include="SummaryReportDTO.cs" />
+    <Compile Include="SurveyAssignDTO.cs" />
+    <Compile Include="TasksDTO.cs" />
+    <Compile Include="TaxTypeMasterDTO.cs" />
+    <Compile Include="TermsAndConditionsDTO.cs" />
+    <Compile Include="TourLimitsDTO.cs" />
+    <Compile Include="TourPlanApprovalDTO.cs" />
+    <Compile Include="TourPlanDTO.cs" />
+    <Compile Include="TourTypeDTO.cs" />
+    <Compile Include="TransactionType.cs" />
+    <Compile Include="TransportTypeDTO.cs" />
+    <Compile Include="UOMConversionDTO.cs" />
+    <Compile Include="UOMMasterDTO.cs" />
+    <Compile Include="UpdateSettlementDTO.cs" />
+    <Compile Include="UploadSODTO.cs" />
+    <Compile Include="UserMasterDTO.cs" />
+    <Compile Include="WareHouseMasterDTO.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Utility\CEMS.Utility.csproj">
+      <Project>{1a98bd05-3171-48f9-8c49-c6a64b459064}</Project>
+      <Name>CEMS.Utility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Release\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\CEMS.DTO.dll" />
+    <Content Include="bin\Debug\CEMS.DTO.pdb" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

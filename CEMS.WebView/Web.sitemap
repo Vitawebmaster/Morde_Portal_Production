@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+    <siteMapNode url="LandingPage.aspx" title="Home"  description="">
+        <siteMapNode url="StockListing.aspx" title="Stock List"  description="" />
+        <siteMapNode url="StockDispositionRequest.aspx" title="Stock Disposition Request"  description="" />
+        <siteMapNode url="StockMovementList.aspx" title="Stock Movement List"  description="" />
+      <siteMapNode url="StockMovementMaster.aspx" title="Stock Movement"  description="" />
+      <siteMapNode url="SampleRequest.aspx" title="Sample Request"  description="" />
+    </siteMapNode>
+</siteMap>

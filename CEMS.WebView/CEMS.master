@@ -1,0 +1,299 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="CEMS.master.cs" Inherits="CEMS_Revamp" %>
+
+<%@ Register Src="~/UserControls/ctrlMyMenu.ascx" TagPrefix="uc1" TagName="ctrlMyMenu" %>
+<%@ Register Src="~/UserControls/CtrlNotification.ascx" TagPrefix="uc1" TagName="CtrlNotification" %>
+
+<!DOCTYPE html>
+<html >
+<head runat="server">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1024">
+    <title>MFPL</title>
+
+    <!-- Placed js at the end of the document so the pages load faster -->
+    <!--icheck-->
+    <%--<link rel="stylesheet" href="https://code.jquery.com/ui/1.10.4/themes/smoothness/jquery-ui.css" />--%>
+    <link href="js/iCheck/skins/minimal/minimal.css" rel="stylesheet">
+    <link href="js/iCheck/skins/square/square.css" rel="stylesheet">
+    <link href="js/iCheck/skins/square/red.css" rel="stylesheet">
+    <link href="js/iCheck/skins/square/blue.css" rel="stylesheet">
+
+    <!--dashboard calendar-->
+    <link href="css/clndr.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="js/bootstrap-datepicker/css/datepicker-custom.css" />
+
+    <!--dynamic table-->
+    <link href="js/advanced-datatable/css/demo_page.css" rel="stylesheet" />
+    <link href="js/advanced-datatable/css/demo_table.css" rel="stylesheet" />
+    <link rel="stylesheet" href="js/data-tables/DT_bootstrap.css" />
+
+    <!--common-->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/tempStyleSheet.css" rel="stylesheet">
+
+    <link href="css/style-responsive.css" rel="stylesheet">
+    <script src="js/jquery-1.10.2.min.js"></script>
+    <script src="js/jquery.cookies.js"></script>
+    <script src="js/PreventCopyPast.js"></script>
+
+    <link href="../CSS/datepicker/jquery.datepick.css" rel="stylesheet" />
+
+    <script src="../js/plugins/datepicker/jquery.plugin.js"></script>
+
+    <script src="../js/plugins/datepicker/jquery.datepick.js"></script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+</head>
+<body class="sticky-header" onkeypress="return disableCtrlKeyCombination(event);" onkeydown="return disableCtrlKeyCombination(event);">
+    <form id="form1" runat="server" autocomplete="off">
+        <section>
+
+            <div class="left-side sticky-left-side">
+
+                <!--logo and iconic logo start-->
+                <%--  <div class="logo">
+                    <a href="LandingPage.aspx">
+                        <img src="images/copia-logo.png" alt=""></a>
+                </div>
+
+                <div class="logo-icon text-center">
+                    <a href="LandingPage.aspx">
+                        <img src="images/copia-logo-icon.png" alt=""></a>
+                </div>--%>
+                <!--logo and iconic logo end-->
+
+                <div class="left-side-inner">
+
+                    <!-- visible to small devices only -->
+
+
+
+                    <uc1:ctrlMyMenu runat="server" ID="ctrlMyMenu" />
+                    <!--sidebar nav end-->
+
+                </div>
+            </div>
+            <!-- left side end-->
+
+            <!-- main content start-->
+            <div class="main-content fix-box">
+
+                <!-- header section start-->
+                <div class="header-section">
+
+                    <!--toggle button start-->
+                    <a class="toggle-btn"><i class="fa fa-bars"></i></a>
+                    <div class="page-title">
+                        <h3>
+                            <asp:Label ID="lblPagetitle" runat="server" />
+
+                        </h3>
+                    </div>
+                    <!--toggle button end-->
+
+                    <!--notification menu start -->
+                
+
+                    <div class="menu-right">
+                        <ul class="notification-menu">
+                            <%-- <li>
+                                <a href="#" class="btn btn-default dropdown-toggle info-number" data-toggle="dropdown">
+                                    <i class="fa fa-tasks"></i>
+                                    <span class="badge">7</span>
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-head pull-right">
+                                    <h5 class="title">You have 7 pending task</h5>
+                                    <ul class="dropdown-list user-list">
+                                        <li class="new">
+                                            <a href="#">
+                                                <div class="task-info">
+                                                    <div>Discount update</div>
+                                                </div>
+                                                <div class="progress progress-striped">
+                                                    <div style="width: 40%" aria-valuemax="100" aria-valuemin="0" aria-valuenow="40" role="progressbar" class="progress-bar progress-bar-warning">
+                                                        <span class="">40%</span>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="new">
+                                            <a href="#">
+                                                <div class="task-info">
+                                                    <div>Leave request</div>
+                                                </div>
+                                                <div class="progress progress-striped">
+                                                    <div style="width: 90%" aria-valuemax="100" aria-valuemin="0" aria-valuenow="90" role="progressbar" class="progress-bar progress-bar-success">
+                                                        <span class="">90%</span>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <div class="task-info">
+                                                    <div>Claims</div>
+                                                </div>
+                                                <div class="progress progress-striped">
+                                                    <div style="width: 66%" aria-valuemax="100" aria-valuemin="0" aria-valuenow="66" role="progressbar" class="progress-bar progress-bar-info">
+                                                        <span class="">66% </span>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <div class="task-info">
+                                                    <div>Approvals</div>
+                                                </div>
+                                                <div class="progress progress-striped">
+                                                    <div style="width: 33%" aria-valuemax="100" aria-valuemin="0" aria-valuenow="33" role="progressbar" class="progress-bar progress-bar-danger">
+                                                        <span class="">33% </span>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li class="new"><a href="">See All Pending Task</a></li>
+                                    </ul>
+                                </div>
+                            </li>--%>
+
+                            <li>
+                                <uc1:CtrlNotification runat="server" id="CtrlNotification" />
+                            </li>
+                            <li>
+                                <a href="#" class="btn btn-default dropdown-toggle" data-toggle="dropdown">
+
+                                     <label id="userNameBody"></label>
+                                  <%--  <label><%= Session["UserName"]%></label>--%>
+                                    <%--<%= Session["UserName"]%>--%>
+                                    <span class="caret"></span>
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-usermenu pull-right">
+                                    <%--   <li><a href="#"><i class="fa fa-user"></i>Profile</a></li>
+                                    <li><a href="#"><i class="fa fa-cog"></i>Settings</a></li>--%>
+                                    <li><a href="FrequentlyUsedTransactions.aspx"><i class="fa fa-user"></i>My Profile</a></li>
+                                    <li><a href="Logout.aspx"><i class="fa fa-sign-out"></i>Log Out</a></li>
+                                </ul>
+                            </li>
+
+                        </ul>
+                    </div>
+                    <!--notification menu end -->
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <ul class="breadcrumb panel">
+                                <%-- <li>
+                                    <a href="LandingPage.aspx">Dashboard</a>
+                                </li>
+                                <li class="active">My Dashboard </li>--%>
+
+                                <asp:SiteMapPath ID="SiteMapPath1" runat="server" Font-Names="'Roboto',sans-serif" Font-Size="0.8em" PathSeparator=" > " Visible="true">
+                                    <CurrentNodeStyle ForeColor="Black" />
+                                    <NodeStyle Font-Bold="True" ForeColor="Black" />
+                                    <PathSeparatorStyle Font-Bold="True" ForeColor="Black" />
+                                    <RootNodeStyle Font-Bold="True" ForeColor="Black" />
+                                </asp:SiteMapPath>
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- header section end-->
+
+
+
+                <!--body wrapper start-->
+
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+
+                <!--body wrapper end-->
+
+                <!--footer section start-->
+                <footer class="sticky-footer">
+                </footer>
+                <!--footer section end-->
+
+
+            </div>
+            <!-- main content end-->
+
+        </section>
+    </form>
+
+    <!-- Placed js at the end of the document so the pages load faster -->
+
+    <script src="js/jquery-ui-1.9.2.custom.min.js"></script>
+    <script src="js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/modernizr.min.js"></script>
+    <script src="js/jquery.nicescroll.js"></script>
+
+
+
+
+
+    <!--icheck -->
+    <script src="js/iCheck/jquery.icheck.js"></script>
+    <script src="js/icheck-init.js"></script>
+
+
+    <!--easy pie chart-->
+    <script src="js/easypiechart/jquery.easypiechart.js"></script>
+    <script src="js/easypiechart/easypiechart-init.js"></script>
+    <script src="js/scripts.js"></script>
+    <!--Sparkline Chart-->
+
+    <script src="js/sparkline/jquery.sparkline.js"></script>
+    <script src="/js/sparkline/sparkline-init.js"></script>
+
+
+    <!--dynamic table-->
+    <script type="text/javascript" src="js/advanced-datatable/js/jquery.dataTables.js"></script>
+    <script type="text/javascript" src="js/data-tables/DT_bootstrap.js"></script>
+    <!--dynamic table initialization -->
+    <script src="js/dynamic_table_init.js"></script>
+      <script src="js/classie.js"></script>
+    <script src="js/JavaScript.js"></script>
+  
+    <script>
+        var menuRight = document.getElementById('cbp-spmenu-s2'),
+            body = document.body;
+
+        $("[id$=lnkNavigate]").onclick = function () {
+            classie.toggle(this, 'active');
+            classie.toggle(menuRight, 'cbp-spmenu-open');
+            disableOther($("[id$=lnkNavigate]"));
+        };
+
+        function disableOther(button) {
+            if (button !== $("[id$=lnkNavigate]")) {
+                classie.toggle(showRight, 'disabled');
+            }
+        }
+    </script>
+
+    <!--pickers initialization-->
+    <%--<script src="js/pickers-init.js"></script>--%>
+    <!--pickers plugins-->
+    <%--    <script type="text/javascript" src="js/bootstrap-datepicker/js/bootstrap-datepicker.js"></script>
+    <script type="text/javascript" src="js/bootstrap-daterangepicker/moment.min.js"></script>--%>
+
+    <!--pickers initialization-->
+    <%--<script src="js/pickers-init.js"></script>--%>
+
+    <!--common scripts for all pages-->
+
+        <style type="text/css">
+        .ui-datepicker {
+            font-size: 12px;
+        }
+    </style>
+
+
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\BusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\BusinessComponent.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\CEMS.DataAccessResolver.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\DataAccess.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\IBusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\IDataAccess.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\Utility.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\CEMS.DataAccessResolver.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\DataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\IBusinessComponent.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\IDataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\bin\Release\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\obj\Release\CEMS.BusinessComponent.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\obj\Release\BusinessComponent.dll
+D:\CEMS_2\CEMS_NewUI\BusinessComponent\obj\Release\BusinessComponent.pdb

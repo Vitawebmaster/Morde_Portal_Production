@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B9BB45C8-C8F5-4078-95BD-C0C077E891F5}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BusinessComponent</RootNamespace>
+    <AssemblyName>BusinessComponent</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessModuleMasterBusinessComponent.cs" />
+    <Compile Include="AdavaceRequestPaymentStatusBusinessComponent.cs" />
+    <Compile Include="AdminAddHolidayBusinessComponent.cs" />
+    <Compile Include="AdminLeaveBusinessComponent.cs" />
+    <Compile Include="AdvanceRequestBusinessComponent.cs" />
+    <Compile Include="AdvanseRequestApproveRejectBusinessComponent.cs" />
+    <Compile Include="AssignLeaveBusinessComponent.cs" />
+    <Compile Include="BasicPriceBusinessComponent.cs" />
+    <Compile Include="BasicSalesPriceBusinessComponent.cs" />
+    <Compile Include="BillingListBusinessComponent.cs" />
+    <Compile Include="CityMasterBusinessComponent.cs" />
+    <Compile Include="CityTypeBusinessComponent.cs" />
+    <Compile Include="ClaimsBusinessComponent.cs" />
+    <Compile Include="CompOffBusinessComponent.cs" />
+    <Compile Include="CRCCUSTGROUPBusinessComponent.cs" />
+    <Compile Include="CreateDeliveryBussinesComponent.cs" />
+    <Compile Include="CreateExpenseReportBusinessComponent.cs" />
+    <Compile Include="CreditNoteBuisinessComponent.cs" />
+    <Compile Include="CSTBusinessComponent.cs" />
+    <Compile Include="CustomerGroupBusinessComponent.cs" />
+    <Compile Include="CustomerMasterBusinessComponent.cs" />
+    <Compile Include="CustomerReturnBusinessComponent.cs" />
+    <Compile Include="CustomerTypeBusinessComponent.cs" />
+    <Compile Include="DealerDiscountMatrixBusinessComponent.cs" />
+    <Compile Include="DealerE1MarginBusinessComponent.cs" />
+    <Compile Include="DealerMarginMasterBusinessComponent.cs" />
+    <Compile Include="DealerMaster2BusinessComponent.cs" />
+    <Compile Include="DealerPOPaymentBusinessComponent.cs" />
+    <Compile Include="DealerReplenishmentBusinessComponent.cs" />
+    <Compile Include="DebitNoteBusinessComponent.cs" />
+    <Compile Include="DebitNoteMasterBusinessComponent.cs" />
+    <Compile Include="DesignationDataBusinessComponent.cs" />
+    <Compile Include="DiscountMatrixMasterBusinessComponent.cs" />
+    <Compile Include="ExpenseApproveRejectBusinessComponent.cs" />
+    <Compile Include="ExpMgmntAdminBusinessComponent.cs" />
+    <Compile Include="FoodLimitsBusinessComponent.cs" />
+    <Compile Include="FreightBusinessComponent.cs" />
+    <Compile Include="FunctionalTeamBusinessComponent.cs" />
+    <Compile Include="GoodsIssueBussinessComponent.cs" />
+    <Compile Include="GoodsIssueReversalBusinessComponent.cs" />
+    <Compile Include="GoodsReceiptBusinessComponent.cs" />
+    <Compile Include="GoodsReceiptReversalBusinessComponent.cs" />
+    <Compile Include="GRListBusinessComponent.cs" />
+    <Compile Include="IncoTermsBusinessComponent.cs" />
+    <Compile Include="IndustryTypeBusinessComponent.cs" />
+    <Compile Include="InvoiceListBusinessComponent.cs" />
+    <Compile Include="LeaveBalanceBusinessComponent.cs" />
+    <Compile Include="Leave_ApplicationBusinessComponent.cs" />
+    <Compile Include="Leave_ApprovalBusinessComponent.cs" />
+    <Compile Include="LocalVatBusinessComponent.cs" />
+    <Compile Include="LodgingLimitsBusinessComponent.cs" />
+    <Compile Include="LodingTypeBusinessComponent.cs" />
+    <Compile Include="LoginBusinessComponent.cs" />
+    <Compile Include="ModeofTransportBusinessComponent.cs" />
+    <Compile Include="MonthlyEntitleMentLimitsBusinessComponent.cs" />
+    <Compile Include="MonthlyEntitlementsBusinessComponent.cs" />
+    <Compile Include="MRPBusinessComponent.cs" />
+    <Compile Include="MyExpenseBusinessComponent.cs" />
+    <Compile Include="MyLeaveRequestBusinessComponent.cs" />
+    <Compile Include="NumberRangeBusinessComponent.cs" />
+    <Compile Include="OtherTaxesBusinessComponent.cs" />
+    <Compile Include="PaymentTermsBusinessComponent.cs" />
+    <Compile Include="PhysicalInventoryApprovalBusinessComponent.cs" />
+    <Compile Include="PhysicalInventoryBusinessComponent.cs" />
+    <Compile Include="PhysicalInventoryCountBusinessComponent.cs" />
+    <Compile Include="POItemListBusinessComponent.cs" />
+    <Compile Include="POPaymentBusinessComponent.cs" />
+    <Compile Include="POReplinishmentBusinessComponent.cs" />
+    <Compile Include="PriceGroupBusinessComponent.cs" />
+    <Compile Include="ProductMasterBusinessComponent.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PurchaseOrderBusinessComponent.cs" />
+    <Compile Include="PurchaseOrderListBusinessComponent.cs" />
+    <Compile Include="ReasonMasterBusinessComponent.cs" />
+    <Compile Include="RegionMasterBusinessComponent.cs" />
+    <Compile Include="RoleMasterBusinessComponent.cs" />
+    <Compile Include="SalesOrderBillingBussinessComponent.cs" />
+    <Compile Include="SalesOrderCreationBusinessComponent.cs" />
+    <Compile Include="SampleApprovalBusinessComponent.cs" />
+    <Compile Include="SampleRequestBusinessComponent.cs" />
+    <Compile Include="SEGMENT2BusinessComponent.cs" />
+    <Compile Include="SEGMENTBusinessComponent.cs" />
+    <Compile Include="SOPaymentBusinessComponent.cs" />
+    <Compile Include="StateMasterBusinessComponent.cs" />
+    <Compile Include="StockDespositionApproveBusinessComponent.cs" />
+    <Compile Include="StockDisplayBusinessComponent.cs" />
+    <Compile Include="StockDispositionRequestBusinessComponent.cs" />
+    <Compile Include="StockListingBusinessComponent.cs" />
+    <Compile Include="StockMovementBusinessComponent.cs" />
+    <Compile Include="StockMovementReportBusinessComponent.cs" />
+    <Compile Include="StockVarianceBusinessComponent.cs" />
+    <Compile Include="TaxTypeMasterBusinessComponent.cs" />
+    <Compile Include="TourLimitsBusinessComponent.cs" />
+    <Compile Include="TourTypeBusinessComponent.cs" />
+    <Compile Include="TransportTypeBusinessComponent.cs" />
+    <Compile Include="UOMConversionBusinessComponent.cs" />
+    <Compile Include="UOMMasterBusinessComponent.cs" />
+    <Compile Include="UploadSOBusinessComponent.cs" />
+    <Compile Include="UserMasterBusinessComponent.cs" />
+    <Compile Include="WareHouseMasterBusinessComponent.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CEMS.DataAccessResolver\CEMS.DataAccessResolver.csproj">
+      <Project>{89621b34-504b-4d21-a024-436967a78842}</Project>
+      <Name>CEMS.DataAccessResolver</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CEMS.DTO\CEMS.DTO.csproj">
+      <Project>{308901d9-9950-4359-ba16-675bb25aa11d}</Project>
+      <Name>CEMS.DTO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataAccess\CEMS.DataAccess.csproj">
+      <Project>{fe99fc09-34b0-4652-a93d-0ee3f3a96fc9}</Project>
+      <Name>CEMS.DataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IBusinessComponent\CEMS.IBusinessComponent.csproj">
+      <Project>{15a935f3-673f-42a3-b428-450f15f04844}</Project>
+      <Name>CEMS.IBusinessComponent</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IDataAccess\CEMS.IDataAccess.csproj">
+      <Project>{f99d7d9b-66bf-4230-8269-47cea835a23d}</Project>
+      <Name>CEMS.IDataAccess</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

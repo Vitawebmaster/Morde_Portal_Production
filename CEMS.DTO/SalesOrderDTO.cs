@@ -1,0 +1,315 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CEMS.DTO
+{
+    public class SalesOrderDTO
+    {
+        public int ItemNo { get; set; }
+        public string SalesOrdrNo { get; set; }
+        public string QuotationID { get; set; }
+        public string CustomerId { get; set; }
+        public string UserID { get; set; }
+        public string HeaderComment { get; set; }
+        public string Description { get; set; }
+        public string Quantity { get; set; }
+        public string ShipToID { get; set; }
+        public string RegionID { get; set; }
+        public string SubRegion1ID { get; set; }
+        public string SubRegion2ID { get; set; }
+        public string tncIDs { get; set; }
+        public string TotalPrice { get; set; }
+        public string SalesOrderStatusID { get; set; }
+        public string incotermid { get; set; }
+        public string paymenttermid { get; set; }
+        public string TaxType { get; set; }
+        public string TaxCodeID { get; set; }
+        public string SalesPriceID { get; set; }
+        public string ModelID { get; set; }
+        public string SparePartID { get; set; }
+        public string ItemCode { get; set; }
+        public string WHID { get; set; }
+        public string ItemQuantity { get; set; }
+        public string UOMID { get; set; }
+        public string CurrencyID { get; set; }
+        public string TaxIDs { get; set; }
+        public string DiscountAmount { get; set; }
+        public string SubTotal { get; set; }
+        public string DeliveryDate { get; set; }
+        public string Mode { get; set; }
+        public string TaxPerUnit { get; set; }
+        public int index { get; set; }
+        public string UnitPrice { get; set; }
+        public string ItemPrice { get; set; }
+        public string StatusID { get; set; }
+        public string StateID { get; set; }
+        public decimal MRP { get; set; }
+        public Decimal DealerMargin { get; set; }
+        public Decimal DealerMarginValue { get; set; }
+        public Decimal DealerSellingPrice { get; set; }
+        public decimal LocalVat { get; set; }
+        public string LocalVatValue { get; set; }
+        public string MRPValue { get; set; }
+        public string POItemID { get; set; }
+        public decimal DiscountValuePercent { get; set; }
+        public decimal DiscountvalueINR { get; set; }
+        public decimal Subtotal { get; set; }
+        public decimal CST { get; set; }
+        public decimal CSTPercQty { get; set; }
+        public decimal E1CommissionPerQty { get; set; }
+        public decimal Basicprice { get; set; }
+        public decimal CSTPerc { get; set; }
+        public decimal E1Commission { get; set; }
+        public decimal E1CommissionPer { get; set; }
+        public int DealerID { get; set; }
+        public string BasicPrice { get; set; }
+        public string DealersLandedPrice { get; set; }
+        public string MRPVAlue { get; set; }
+        public string UOM { get; set; }
+        public int SOItemID { get; set; }
+        public Decimal DLP { get; set; }
+        public Decimal DLPQty { get; set; }
+        public decimal BPADE1C { get; set; }
+        public string ShipToCustomerId { get; set; }
+        public Decimal ExciseDuty { get; set; }
+        public decimal BasicPriceForExice { get; set; }
+        public decimal Abatement { get; set; }
+        public decimal AbatementValue { get; set; }
+        public decimal AbatementMRP { get; set; }
+        public decimal EXMRPWithAbatement { get; set; }
+        public decimal Freight { get; set; }
+        public decimal TotExciseDuty { get; set; }
+        public decimal AbateValueQty { get; set; }
+        public decimal AbatementMRPQty { get; set; }
+        public decimal AbatementPercent { get; set; }
+        public bool IsActive { get; set; }
+        public bool IsAddedToCart { get; set; }
+        public decimal DealerE1SalesPrice { get; set; }
+        public string ShipToCustomer { get; set; }
+        public string ShipToaddress { get; set; }
+        ///SalesOrder Billing //////////////
+        public string itemprice { get; set; }
+        public string itemid { get; set; }
+        public string delQty { get; set; }
+        public string discamt { get; set; }
+        public string Taxamt { get; set; }
+        public string TotalAmt { get; set; }
+        public int billNo { get; set; }
+        public Decimal RoundoffDiscount { get; set; }
+        public decimal ItemNetPrice { get; set; }
+        public decimal ItemNetAmount { get; set; }
+        public int SalesType { get; set; }
+        public string TaxPercent { get; set; }
+        public string NetPrice { get; set; }
+        public bool CashSale { get; set; }
+        public string soNo { get; set; }
+        public string custId { get; set; }
+        public decimal totAmt { get; set; }
+        public string devIds { get; set; }
+        public string uID { get; set; }
+        public string SOBilling { get; set; }
+        public int SalesOrderItemID { get; set; }
+        public Decimal BPAD { get; set; }
+        public Decimal TotalDiscount { get; set; }
+        public int DiscountType { get; set; }
+        public Decimal DiscountValue { get; set; }
+        public decimal dISCInINR { get; set; }
+        public Decimal Dealerdisctype { get; set; }
+        public decimal DealerDiscValue { get; set; }
+        public decimal DealerDiscountAmount { get; set; }
+        public int taxtpye { get; set; }
+        public decimal taxvalue { get; set; }
+        public decimal totaltax { get; set; }
+        public decimal TotNetAmt { get; set; }
+        public int MFPLDiscId { get; set; }
+        public decimal ManufacturersTotalDiscount { get; set; }
+        public DateTime? CreationDate { get; set; }
+        public DateTime? DueDate { get; set; }
+        public String PONO { get; set; }
+        public DateTime? PODate { get; set; }
+        public DateTime? BillingDate { get; set; }
+        public string ObjectType { get; set; }
+        public int BillNumber { get; set; }
+        public int Index { get; set; }
+        public int ItemStatusID { get; set; }
+        public string BillToAddress { get; set; }
+        public int SchemeId { get; set; }
+
+        public decimal IGST { get; set; }
+        public decimal CGST { get; set; }
+        public decimal SGST { get; set; }
+        public decimal UGST { get; set; }
+
+        public decimal IGSTQty { get; set; }
+        public decimal CGSTQty { get; set; }
+        public decimal SGSTQty { get; set; }
+        public decimal UGSTQty { get; set; }
+
+        public decimal IGSTValue { get; set; }
+        public decimal CGSTValue { get; set; }
+        public decimal SGSTValue { get; set; }
+        public decimal UGSTValue { get; set; }
+
+        public decimal IGSTValueQty { get; set; }
+        public decimal CGSTValueQty { get; set; }
+        public decimal SGSTValueQty { get; set; }
+        public decimal UGSTValueQty { get; set; }
+
+        public decimal TotalCGSTValue { get; set; }
+        public decimal TotalSGSTValue { get; set; }
+        public decimal TotalIGSTValue { get; set; }
+        public decimal TotalUGSTValue { get; set; }
+
+        public decimal GSTSetoff { get; set; }
+
+    }
+
+    public class SalesOrderDTONew
+    {
+        public int ItemNo { get; set; }
+        public bool AddedFromUI { get; set; }
+        public string SalesOrdrNo { get; set; }
+        public string QuotationID { get; set; }
+        public string CustomerId { get; set; }
+        public string UserID { get; set; }
+        public string HeaderComment { get; set; }
+        public string Description { get; set; }
+        public string Quantity { get; set; }
+        public string ShipToID { get; set; }
+        public string RegionID { get; set; }
+        public string SubRegion1ID { get; set; }
+        public string SubRegion2ID { get; set; }
+        public string tncIDs { get; set; }
+        public string TotalPrice { get; set; }
+        public string SalesOrderStatusID { get; set; }
+        public string incotermid { get; set; }
+        public string paymenttermid { get; set; }
+        public string TaxType { get; set; }
+        public string TaxCodeID { get; set; }
+        public string SalesPriceID { get; set; }
+        public string ModelID { get; set; }
+        public string SparePartID { get; set; }
+        public string ItemCode { get; set; }
+        public string WHID { get; set; }
+        public string ItemQuantity { get; set; }
+        public string UOMID { get; set; }
+        public string CurrencyID { get; set; }
+        public string TaxIDs { get; set; }
+        public string DiscountAmount { get; set; }
+        public string SubTotal { get; set; }
+        public string DeliveryDate { get; set; }
+        public string Mode { get; set; }
+        public string TaxPerUnit { get; set; }
+        public int index { get; set; }
+        public string UnitPrice { get; set; }
+        public string ItemPrice { get; set; }
+        public string StatusID { get; set; }
+        public string StateID { get; set; }
+        public decimal MRP { get; set; }
+        public Decimal DealerMargin { get; set; }
+        public Decimal DealerMarginValue { get; set; }
+        public Decimal DealerSellingPrice { get; set; }
+        public decimal LocalVat { get; set; }
+        public string LocalVatValue { get; set; }
+        public string MRPValue { get; set; }
+        public string POItemID { get; set; }
+        public decimal DiscountValuePercent { get; set; }
+        public decimal DiscountvalueINR { get; set; }
+        public decimal Subtotal { get; set; }
+        public decimal CST { get; set; }
+        public decimal CSTPercQty { get; set; }
+        public decimal E1CommissionPerQty { get; set; }
+        public decimal Basicprice { get; set; }
+        public decimal CSTPerc { get; set; }
+        public decimal E1Commission { get; set; }
+        public decimal E1CommissionPer { get; set; }
+        public int DealerID { get; set; }
+        public string BasicPrice { get; set; }
+        public string DealersLandedPrice { get; set; }
+        public string MRPVAlue { get; set; }
+        public string UOM { get; set; }
+        public int SOItemID { get; set; }
+        public string Taxamt { get; set; }
+        public int SalesOrderItemID { get; set; }
+        public Decimal BPAD { get; set; }
+        public Decimal TotalDiscount { get; set; }
+        public int DiscountType { get; set; }
+        public Decimal DiscountValue { get; set; }
+        public decimal dISCInINR { get; set; }
+        public Decimal DiscAmount { get; set; }
+        public Decimal Dealerdisctype { get; set; }
+        public decimal DealerDiscValue { get; set; }
+        public decimal DealerDiscInINR { get; set; }
+        public decimal DealerDiscountAmount { get; set; }
+        public int taxtpye { get; set; }
+        public decimal taxvalue { get; set; }
+        public decimal totaltax { get; set; }
+        public int SalesType { get; set; }
+        public string TaxPercent { get; set; }
+        public string NetPrice { get; set; }
+        public bool CashSale { get; set; }
+        public decimal ItemNetPrice { get; set; }
+        public decimal ItemNetAmount { get; set; }
+        public decimal TotNetAmt { get; set; }
+        public int MFPLDiscId { get; set; }
+        public decimal ManufacturersTotalDiscount { get; set; }
+        public decimal BPADE1C { get; set; }
+        public string CustomerName { get; set; }
+        public DateTime? CreationDate { get; set; }
+        public DateTime? DueDate { get; set; }
+        public String PONO { get; set; }
+        public DateTime? PODate { get; set; }
+        public Decimal RoundoffDiscount { get; set; }
+        public DateTime? BillingDate { get; set; }
+        public string ObjectType { get; set; }
+        public int BillNumber { get; set; }
+        public string ShipToCustomerId { get; set; }
+        public Decimal ExciseDuty { get; set; }
+        public decimal BasicPriceForExice { get; set; }
+        public decimal Abatement { get; set; }
+        public decimal AbatementValue { get; set; }
+        public decimal AbatementMRP { get; set; }
+        public decimal EXMRPWithAbatement { get; set; }
+        public decimal Freight { get; set; }
+        public decimal TotExciseDuty { get; set; }
+        public decimal AbateValueQty { get; set; }
+        public decimal AbatementMRPQty { get; set; }
+        public decimal AbatementPercent { get; set; }
+        public bool IsActive { get; set; }
+        public bool IsAddedToCart { get; set; }
+        public decimal DealerE1SalesPrice { get; set; }
+        public decimal ARBalance { get; set; }
+        public string ShipToCustomer { get; set; }
+        public string ShipToaddress { get; set; }
+        public int ItemStatusID { get; set; }
+        public string BillToAddress { get; set; }
+        public int SchemeId { get; set; }
+
+        public decimal IGST { get; set; }
+        public decimal CGST { get; set; }
+        public decimal SGST { get; set; }
+        public decimal UGST { get; set; }
+
+        public decimal IGSTQty { get; set; }
+        public decimal CGSTQty { get; set; }
+        public decimal SGSTQty { get; set; }
+        public decimal UGSTQty { get; set; }
+
+        public decimal IGSTValue { get; set; }
+        public decimal CGSTValue { get; set; }
+        public decimal SGSTValue { get; set; }
+        public decimal UGSTValue { get; set; }
+
+        public decimal IGSTValueQty { get; set; }
+        public decimal CGSTValueQty { get; set; }
+        public decimal SGSTValueQty { get; set; }
+        public decimal UGSTValueQty { get; set; }
+
+        public string itemprice { get; set; }
+        public decimal GSTSetoff { get; set; }
+    }
+
+}

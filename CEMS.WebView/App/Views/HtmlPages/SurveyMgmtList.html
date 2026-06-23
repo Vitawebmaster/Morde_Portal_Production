@@ -1,0 +1,116 @@
+﻿        <!--body wrapper start-->
+      <div class="wrapper" ng-controller="CemsAppModule.SurveyControllers.SurveyHeaderController as vm">
+    <!-- Customer Feedback  form start -->
+    <div class="row">
+        <div class="col-md-12">
+            <section class="panel">
+                <header class="panel-heading" style="font-size:20px">
+                    Survey List
+                    <span class="tools pull-right">
+                        <a class="btn btn-primary" ui-sref="NewSurvey">New Survey</a>
+                        <br />
+                    </span>
+                </header>
+                <div class="panel-body">
+                    <div ng-if="vm.checkNull(surveyHeaderList)">
+                        <div id="dynamic-table_wrapper" class="dataTables_wrapper form-inline" role="grid">
+                            <div class="row" style="margin-left: 69px;">
+                                <div class="col-md-7 btn-group pull-right">
+                                    <a ng-init="statusfilter=''" class="btn btn-default" ng-model="statusfilter" uib-btn-radio="''" checkable>All</a>
+                                    <a class="btn btn-default" ng-model="statusfilter" uib-btn-radio="'Created'" checkable>Created</a>
+                                    <a class="btn btn-default" ng-model="statusfilter" uib-btn-radio="'Ready To Assign'" checkable>ReadyToAssign</a>
+                                    <a class="btn btn-default" ng-model="statusfilter" uib-btn-radio="'Assigned'" checkable>Assigned</a>
+                                    <a class="btn btn-default" ng-model="statusfilter" uib-btn-radio="'Survey Sent'" checkable>Survey Sent</a>
+                                    <a class="btn btn-default" ng-model="statusfilter" uib-btn-radio="'Complete'" checkable>Complete</a>
+                                </div>
+                                <div class="col-md-5 info pull-right">
+                                    <span class="pull-right">Filter by Status</span>
+                                </div>
+                            </div>
+                            <div class="row-fluid">
+                                <div class="span6">
+                                    <div id="dynamic-table_length" class="dataTables_length">
+                                        <label>
+                                            <select class="form-control" size="1" aria-controls="dynamic-table" ng-model="numberOfItemsToShow" name="numberofitems" ng-change="vm.setItemsPerPage(numberOfItemsToShow)" ng-options="items as items for items in itemsPerPageList"></select>&nbsp; records per page
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="span6"><div class="dataTables_filter" id="dynamic-table_filter"><label>Search:<input type="text" placeholder="Enter Search Text" ng-model="search" class="form-control" aria-controls="dynamic-table"></label></div></div>
+                            </div>
+                            <table class="table table-bordered table-striped" id="dynamic-table">
+                                <thead>
+                                    <tr>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('Id')" style="color:#808080; text-decoration:none">
+                                                Survey Number<span ng-show="predicate == 'Id' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'Id' && reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('SurveyName')" style="color:#808080; text-decoration:none">
+                                                Survey Name<span ng-show="predicate == 'SurveyName' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show=" predicate == 'SurveyName' &&  reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('WhenEntered')" style="color: #808080; text-decoration: none">
+                                                Created Date<span ng-show="predicate == 'WhenEntered' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'WhenEntered' && reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('StartDate')" style="color: #808080; text-decoration: none">
+                                                Start Date<span ng-show="predicate == 'StartDate' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'StartDate' && reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('EndDate')" style="color:#808080; text-decoration:none">
+                                                End Date<span ng-show="predicate == 'EndDate' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'EndDate' && reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="" ng-click="vm.orderBy('StatusTitle')" style="color:#808080; text-decoration:none">
+                                                Status<span ng-show="predicate == 'StatusTitle' && !reverse" class="fa fa-caret-down"></span>
+                                                <span ng-show="predicate == 'StatusTitle' &&  reverse" class="fa fa-caret-up"></span>
+                                            </a>
+                                        </td>
+                                        <td>Assign</td>
+                                        <td>Edit</td>
+                                        <td>View</td>
+                                        <td>Preview</td>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr dir-paginate="surveyHeader in surveyHeaderList | filter: search | filter:{ StatusTitle: statusfilter } | orderBy:predicate: reverse|itemsPerPage:$parent.itemsPerPage">
+                                        <td>{{surveyHeader.ID}}</td>
+                                        <td>{{surveyHeader.SurveyName}}</td>
+                                        <td>{{surveyHeader.WhenEntered | date:'dd-MMM-yyyy'}}</td>
+                                        <td>{{surveyHeader.StartDate | date:'dd-MMM-yyyy'}}</td>
+                                        <td>{{surveyHeader.EndDate| date:'dd-MMM-yyyy'}}</td>
+                                        <td>{{surveyHeader.StatusTitle}}</td>
+                                        <td> <a href="" ng-init="vm.checkSurveyStatus(surveyHeader.Status)" ng-click="vm.assignSurveyHeader(surveyHeader.ID,surveyHeader.Status)" style="color:#808080; text-decoration:none"><i class="fa fa-users"> </i> </a></td>
+                                        <td> <a href="" ng-init="vm.checkSurveyStatus(surveyHeader.Status)" ng-click="vm.editSurveyHeader(surveyHeader.ID,surveyHeader.Status)" style="color:#808080; text-decoration:none"><i class="fa fa-edit"> </i> </a></td>
+                                        <td><a href=""  ng-click="vm.viewSurveyHeader(surveyHeader.ID)" style="color:#808080; text-decoration:none;"><i class="fa fa-info"> </i></a></td>
+                                        <td><a href="" ng-click="vm.PreviewSurvey(surveyHeader.ID)" style="color:#808080; text-decoration:none;"><i class="fa fa-info"> </i></a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <!-- pager -->
+                            <div class="col-md-12 text-center">
+                                <dir-pagination-controls class="pagination-sm pull-right" max-size="$parent.maxPageNumbers"
+                                                         direction-links="true"
+                                                         boundary-links="true">
+                                </dir-pagination-controls>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="loading-spiner-holder pull-right" style="margin-right: 498px;" data-loading><div class="loading-spiner"><img src="../Images/ajax-loader.gif" /></div></div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <!-- Leave applied list end -->
+</div>
+        <!--body wrapper end-->

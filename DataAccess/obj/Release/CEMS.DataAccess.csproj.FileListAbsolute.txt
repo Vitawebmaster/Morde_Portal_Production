@@ -1,0 +1,11 @@
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\DataAccess.dll
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\DataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\CEMS.DTO.dll
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\IDataAccess.dll
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\Utility.dll
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\CEMS.DTO.pdb
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\IDataAccess.pdb
+D:\CEMS_2\CEMS_NewUI\DataAccess\bin\Release\Utility.pdb
+D:\CEMS_2\CEMS_NewUI\DataAccess\obj\Release\CEMS.DataAccess.csprojResolveAssemblyReference.cache
+D:\CEMS_2\CEMS_NewUI\DataAccess\obj\Release\DataAccess.dll
+D:\CEMS_2\CEMS_NewUI\DataAccess\obj\Release\DataAccess.pdb
